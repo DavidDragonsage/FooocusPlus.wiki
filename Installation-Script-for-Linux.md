@@ -20,13 +20,12 @@ data="UserDir"
 entry="run_fooocus_plus.sh"
 
 clear
-echo "================================================="
+echo "===================================================="
 echo
 echo "            FooocusPlus Installer for Linux"
 echo "            Branch: $branch"
-echo "            Platform: CUDA 12.1
 echo
-echo "================================================="
+echo "===================================================="
 echo
 git clone https://github.com/DavidDragonsage/FooocusPlus.git -b $branch $code
 python -m venv $venv
