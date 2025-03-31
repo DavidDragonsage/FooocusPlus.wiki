@@ -15,7 +15,7 @@ The script has been tested on Ubuntu 22.04 with an NVIDIA video card.
 #!/bin/bash
 branch="main"
 venv="python_embedded"
-code="core_dev"
+code="core"
 data="UserDir"
 entry="run_fooocus_plus.sh"
 
