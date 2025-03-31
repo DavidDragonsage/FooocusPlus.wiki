@@ -38,7 +38,7 @@ if [[ ! -e $data ]]; then
     pip install py7zr huggingface-hub
     mkdir -p $data
     huggingface-cli download --local-dir $data DavidDragonsage/FooocusPlus StarterPack.7z
-    py7zr x $data/StarterPack.7z $data
+    py7zr x --verbose $data/StarterPack.7z $data
 fi
 deactivate
 cat <<EOF > $entry
