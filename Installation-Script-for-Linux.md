@@ -1,4 +1,4 @@
-# # # Installation Script for Linux
+# Installation Script for Linux
 
 To install FooocusPlus on a Linux platform:
 
