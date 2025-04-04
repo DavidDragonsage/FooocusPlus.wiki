@@ -1,6 +1,6 @@
 # Installation Script for Linux
 
-To install the beta version of FooocusPlus on Linux:
+To install FooocusPlus on Linux:
 
 1. Save the script below (installer.sh) to the empty folder where you wish to install FooocusPlus
 2. Make it executable as follows: `chmod +x installer.sh`
