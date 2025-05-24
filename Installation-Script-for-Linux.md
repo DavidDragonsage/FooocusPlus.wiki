@@ -5,9 +5,7 @@ To install FooocusPlus on Linux:
 3. Run installer.sh to install FooocusPlus to that location
 4. Wait while FooocusPlus is installed and the Starter Pack models are downloaded
 
-The script has been tested on Ubuntu 22.04 with an NVIDIA video card.
-
-> NOTE: The script is currently being tested and will become active when version 0.9.8 is released.
+> NOTE: The script has been tested on Ubuntu 22.04 LTS. To use the script on newer Ubuntu versions, please install the `python3.10` package from the [Deadsnakes PPA](https://launchpad.net/~deadsnakes/+archive/ubuntu/ppa).
 
 ```bash
 #!/bin/bash
@@ -21,12 +19,12 @@ clear
 echo "===================================================="
 echo
 echo "            FooocusPlus Installer for Linux"
-echo "            Branch: $branch"
+echo "            Installer Version: 1.1"
 echo
 echo "===================================================="
 echo
 git clone https://github.com/DavidDragonsage/FooocusPlus.git -b $branch $code
-python -m venv $venv
+python3.10 -m venv $venv
 source $venv/bin/activate
 pip install -U pip 'setuptools<70' wheel packaging
 pip install pygit2 torchruntime requests
@@ -36,6 +34,9 @@ if [[ ! -e $data ]]; then
     mkdir -p $data
     huggingface-cli download --local-dir $data DavidDragonsage/FooocusPlus StarterPack.7z
     py7zr x --verbose $data/StarterPack.7z $data
+    # workaround for ./models-StarterPack
+    mv -v $data/models-StarterPack/UserDir/* $data/
+    rm -rf $data/models-StarterPack
 fi
 deactivate
 cat <<EOF > $entry
