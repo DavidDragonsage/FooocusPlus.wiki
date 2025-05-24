@@ -1,5 +1,3 @@
-# Installation Script for Linux
-
 To install FooocusPlus on Linux:
 
 1. Save the script below (installer.sh) to the empty folder where you wish to install FooocusPlus
