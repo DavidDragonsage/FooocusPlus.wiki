@@ -5,7 +5,7 @@ To install FooocusPlus on Linux:
 3. Run installer.sh to install FooocusPlus to that location
 4. Wait while FooocusPlus is installed and the Starter Pack models are downloaded
 
-> NOTE: The script has been tested on Ubuntu 22.04 LTS. To use the script on newer Ubuntu versions, please install the `python3.10` package from the [Deadsnakes PPA](https://launchpad.net/~deadsnakes/+archive/ubuntu/ppa).
+> NOTE: The script has been tested on Ubuntu 22.04 LTS. To use the script on newer Ubuntu versions, please install the `python3.10-venv` package from the [Deadsnakes PPA](https://launchpad.net/~deadsnakes/+archive/ubuntu/ppa).
 
 ```bash
 #!/bin/bash
@@ -16,27 +16,28 @@ data="UserDir"
 entry="run_fooocus_plus.sh"
 
 clear
-echo "===================================================="
+echo "======================================================"
 echo
 echo "            FooocusPlus Installer for Linux"
 echo "            Installer Version: 1.1"
 echo
-echo "===================================================="
+echo "======================================================"
 echo
 git clone https://github.com/DavidDragonsage/FooocusPlus.git -b $branch $code
 python3.10 -m venv $venv
 source $venv/bin/activate
 pip install -U pip 'setuptools<70' wheel packaging
-pip install pygit2 torchruntime requests
+pip install pygit2 torchruntime requests cmake
 pip install -r $code/requirements_patch.txt
 if [[ ! -e $data ]]; then
     pip install py7zr huggingface-hub
     mkdir -p $data
     huggingface-cli download --local-dir $data DavidDragonsage/FooocusPlus StarterPack.7z
     py7zr x --verbose $data/StarterPack.7z $data
-    # workaround for ./models-StarterPack
-    mv -v $data/models-StarterPack/UserDir/* $data/
-    rm -rf $data/models-StarterPack
+    if [[ -d $data/models-StarterPack ]]; then
+        mv -v $data/models-StarterPack/$data/* $data/
+        rm -rf $data/models-StarterPack
+    fi
 fi
 deactivate
 cat <<EOF > $entry
