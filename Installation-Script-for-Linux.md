@@ -31,7 +31,7 @@ git clone https://github.com/DavidDragonsage/FooocusPlus.git -b $branch $code
 python -m venv $venv
 source $venv/bin/activate
 pip install -U pip 'setuptools<70' wheel packaging
-pip install pygit2 torchruntime
+pip install pygit2 torchruntime requests
 pip install -r $code/requirements_patch.txt
 if [[ ! -e $data ]]; then
     pip install py7zr huggingface-hub
