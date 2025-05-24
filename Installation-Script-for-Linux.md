@@ -41,7 +41,7 @@ if [[ ! -e $data ]]; then
 fi
 deactivate
 cat <<EOF > $entry
-!#/bin/bash
+#!/bin/bash
 source $venv/bin/activate
 cd $code
 python entry_with_update.py
