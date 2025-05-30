@@ -32,8 +32,8 @@ pip install -r $code/requirements_patch.txt
 if [[ ! -e $data ]]; then
     pip install py7zr huggingface-hub
     mkdir -p $data
-    huggingface-cli download --local-dir $data DavidDragonsage/FooocusPlus StarterPack.7z
-    py7zr x --verbose $data/StarterPack.7z $data
+    huggingface-cli download --local-dir $data DavidDragonsage/FooocusPlus SupportPack.7z
+    py7zr x --verbose $data/SupportPack.7z $data
     if [[ -d $data/models-StarterPack ]]; then
         mv -v $data/models-StarterPack/$data/* $data/
         rm -rf $data/models-StarterPack
