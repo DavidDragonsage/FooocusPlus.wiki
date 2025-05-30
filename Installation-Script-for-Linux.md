@@ -3,7 +3,7 @@ To install FooocusPlus on Linux:
 1. Save the script below (installer.sh) to the empty folder where you wish to install FooocusPlus
 2. Make it executable as follows: `chmod +x installer.sh`
 3. Run installer.sh to install FooocusPlus to that location
-4. Wait while FooocusPlus is installed and the Starter Pack models are downloaded
+4. Wait while FooocusPlus is installed and the Support Pack files are downloaded
 
 > NOTE: The script has been tested on Ubuntu 22.04 LTS. To use the script on newer Ubuntu versions, please install the `python3.10-venv` package from the [Deadsnakes PPA](https://launchpad.net/~deadsnakes/+archive/ubuntu/ppa).
 
