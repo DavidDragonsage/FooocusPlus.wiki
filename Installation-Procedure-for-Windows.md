@@ -11,15 +11,17 @@ If you were using a pre-release or Beta version of FooocusPlus, please be sure t
 - The [FooocusPlus](https://huggingface.co/DavidDragonsage/FooocusPlus/resolve/main/FooocusPlus1.0.3.7z) program archive
 - If you are using Windows, the [Python library](https://huggingface.co/DavidDragonsage/FooocusPlus/resolve/main/python_embedded.7z) files
 - The FooocusPlus [Support Pack](https://huggingface.co/DavidDragonsage/FooocusPlus/resolve/main/SupportPack.7z) (the Support Pack is optional but will save you a lot of time later)
-<br/><br/>
+<br/>
 1. After your downloads are complete, first install 7-Zip.
 
 2. Next, extract the _program archive_ to create a FooocusPlus folder. The FooocusPlus folder will contain the FooocusPlusAI folder, the UserDir folder and two batch files, as shown below.
+
 ![FooocusPlus Folder Structure](https://github.com/user-attachments/assets/11806178-37d8-4f18-8918-9a624342d49d)
 
 3. Next, extract the _python_embedded_ library archive into the FooocusPlus folder.
 
 4. Lastly, extract the _Support Pack_ to the FooocusPlus folder. These files will be added to the UserDir\models subfolder, as shown below.
+
 ![Extracting the Support Pack](https://github.com/user-attachments/assets/e13ff5b4-4702-4ae9-a0c3-363a2b43760c)
 
 5. Now double-click on the _run_FooocusPlus.bat_ file to load FooocusPlus for the first time. It will download some additional components automatically on the first run.
@@ -27,5 +29,6 @@ If you were using a pre-release or Beta version of FooocusPlus, please be sure t
 Language and optional preset startup files are available in the FooocusPlus\UserDir\batch_startups folder. Please copy whatever you need to the FooocusPlus folder before using them.
 
 The last attachment shows the installation of the customized Torch files the first time that _run_FooocusPlus.bat_ is executed. There will be a delay of at least a minute between the "Installing collected packages: torch, torchvision, torchaudio" and the "Successfully installed" console messages.
+
 ![Successful Install Torch 2 7 1cu128](https://github.com/user-attachments/assets/766d9c4b-89ad-478f-b993-784d073b5e29)
 
