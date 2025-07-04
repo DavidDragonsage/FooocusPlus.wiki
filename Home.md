@@ -1,7 +1,7 @@
 
 ![Welcome Home 1 2025-03-14_22-00-21_3179](https://github.com/user-attachments/assets/8997de98-a4a7-48a3-b611-5bc3e9917166)
 
-# Welcome to the FooocusPlus wiki!
+# Welcome to the FooocusPlus Wiki!
 
 I will take us quite a while to cover all the features and capabilities of FooocusPlus, but now is a good time to start!
 
