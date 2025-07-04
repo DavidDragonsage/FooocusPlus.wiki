@@ -14,5 +14,6 @@ In the video realm, Rodney at [Kleebz Tech AI](https://www.youtube.com/playlist?
 
 There is also a brief [Introduction and Installation Guide](https://github.com/DavidDragonsage/FooocusPlus/blob/main/readme.md#fooocusplus--ai-art-made-simple) to FooocusPlus here at GitHub. Building this Wiki will take some time, but hopefully some of these other resources will help with your Fooocus related discoveries until more content is available in this Wiki. Welcome to the journey, and I hope you enjoy the Fooocus experience as much as I have! ❤️👍
 
+
 ![Welcome Home 2 0 9 6 Beta2 2025-02-17_22-44-52_6451](https://github.com/user-attachments/assets/da89151a-d9bb-412c-b827-2d1a00c68636)
 
