@@ -2,9 +2,7 @@
 ![2025-07-01_21-44-43_4437](https://github.com/user-attachments/assets/9d113143-082e-46ac-8a40-e34404a8fa38)
 
 
-# Linux Installation Script
-
-To install FooocusPlus on Linux:
+# To install FooocusPlus on Linux:
 
 1. Save the script below (installer.sh) to the empty folder where you wish to install FooocusPlus
 2. Make it executable as follows: `chmod +x installer.sh`
