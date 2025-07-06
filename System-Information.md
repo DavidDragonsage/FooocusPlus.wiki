@@ -19,4 +19,5 @@ On the second line, Smart Memory is a feature that allows generative base models
 
 The remainder of the Information lists video card data, installed programs, Torch and Xformer information (used to support the video card) and the current FooocusPlus version. These lines can be helpful for troubleshooting, especially to confirm whether the video card is being properly supported.
 
-![System Information - From Advanced Checkbox](https://github.com/user-attachments/assets/86277728-8312-43a0-8525-6c0ab5d05cb3)
+![System Information - From Advanced Checkbox](https://github.com/user-attachments/assets/1129bffa-b365-4092-bb33-6efc1e687b54)
+
