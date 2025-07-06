@@ -6,11 +6,11 @@
 FooocusPlus started with the SimpleSDXL2 fork of Fooocus. I was happy with Simple until my colleague, Mr. Redmond, discovered [a lot of insecure code](https://github.com/LykosAI/StabilityMatrix/security/advisories/GHSA-qq8j-phpf-c63j). On top of that, the Simple developer released a new version that required you to give out your mobile number to a source in China before you could use features such as Flux.
 
 For example, SimpleSDXL2 collected the following information:
-_Local IP Address_
-_Public IP address_
-_MAC address (unique to each network/WiFi card)_
-_Hard drive partition UUID_
-_GPU memory_
+* _Local IP Address_
+* _Public IP address_
+* _MAC address (unique to each network/WiFi card)_
+* _Hard drive partition UUID_
+* _GPU memory_
 
 ## The First Goal of FooocusPlus
 
