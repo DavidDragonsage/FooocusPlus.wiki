@@ -13,7 +13,7 @@ The first line of the System Information list displays the System RAM and Video 
 
 ## Smart Memory
 
-On the second line, Smart Memory is a feature that allows generative base models and LoRAs to remain in VRAM instead of being flushed out. This may speed up image generation, although there is some debate about that. Smart Memory is automatically enabled if the video card contains 12GB of VRAM or greater. Regardless of VRAM size, Smart Memory can be enabled with the --disable-offload-from-vram command line argument or disabled using the 
+On the second line, Smart Memory is a feature that allows generative base models and LoRAs to remain in VRAM instead of being flushed out. This may speed up image generation, although there is some debate about that. Smart Memory is automatically enabled if the video card contains 12GB of VRAM or greater. Regardless of VRAM size, Smart Memory can be enabled with the "--disable-offload-from-vram" command line argument or disabled using the "--always-offload-from-vram" argument.
 
 ## Video System and Software
 
