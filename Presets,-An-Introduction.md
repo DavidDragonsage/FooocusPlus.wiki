@@ -1,0 +1,23 @@
+
+![Preset Selectors](https://github.com/user-attachments/assets/e32941a5-d1ba-4e6c-ad2f-6ae74014f07e)
+
+# The Power of Presets
+
+For mainline Fooocus, presets were one of the central features that made it an easy to use interface. By selecting a preset, the user automatically selected an specific base model, refiner and LoRAs, with all the appropriate setup details that were required to produce beautiful and artistic results. FooocusPlus continues with this helpful innovation. 
+
+All this preset information is stored in text files, as shown below.
+
+![Preset Default - Upper](https://github.com/user-attachments/assets/82e59b87-e891-462d-86e0-991b5ccb23df)
+
+![Preset Default - Lower](https://github.com/user-attachments/assets/f1742cab-2c8b-4fe8-9c3a-042c296a32f5)
+
+## Preset Selection
+
+One disadvantage of the original selection system was that all presets were collected into one dropdown list, which could become awkward and even overwhelming. FooocusPlus replaces this system with a Preset Bar located above the main canvas and a pair of preset dropdowns - one for Preset Categories and one for specific Presets.
+
+![Preset Catagories](https://github.com/user-attachments/assets/b3993b4c-c871-4e0b-84e9-c3318d1892a1)
+
+There are currently twelve active preset catagories, plus an "All" selection that makes the Presets selector act in an identical way to original Fooocus - showing all presets at once - and a "Random" selection that chooses a preset by chance.
+
+![Preset Dropdown](https://github.com/user-attachments/assets/5892e135-5c56-421e-a6e5-4891c137e027)
+
