@@ -25,6 +25,6 @@ There are currently twelve active preset catagories, plus an "All" selection tha
 
 The Preset Bar at the top of the main FooocusPlus window gives instant access to Favorite presets. In the case of the LowVRAM mode, the Preset Bar displays presets that are appropriate for systems that have a graphics card with less that 6GB of video RAM (VRAM). In either case the Preset Bar allows one button access to presets without selecting the "Advanced" checkbox that reduces the size of the main canvas.
 
-If you would prefer not to use the Preset Bar it can be removed using the Preset Bar checkbox located under the main canvas, or by setting the "enable_preset_bar" option to false in the UserDir\config.txt.
+If you would prefer not to use the Preset Bar it can be removed using the Preset Bar checkbox located under the main canvas, or by setting the "enable_preset_bar" option to false in UserDir\config.txt.
 
 ![Preset Menu Bar](https://github.com/user-attachments/assets/b0d3f512-dbfb-42f4-adad-1a20b67c8215)
