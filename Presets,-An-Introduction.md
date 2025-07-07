@@ -27,4 +27,4 @@ The Preset Bar at the top of the main FooocusPlus window gives instant access to
 
 If you would prefer not to use the Preset Bar it can be removed using the Preset Bar checkbox located under the main canvas, or by setting the "enable_preset_bar" option to false in the UserDir\config.txt.
 
-![Preset Menu Bar](https://github.com/user-attachments/assets/878c3a1d-d898-4bff-9699-33bc0826ae98)
+![Preset Menu Bar](https://github.com/user-attachments/assets/b0d3f512-dbfb-42f4-adad-1a20b67c8215)
