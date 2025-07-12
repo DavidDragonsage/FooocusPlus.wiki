@@ -1,5 +1,6 @@
 
-<img width="1152" height="896" alt="Welcome Home 1 2025-07-12_00-37-51_3294a" src="https://github.com/user-attachments/assets/0129c810-73bd-44f9-a1f3-daf22001bf19" />
+<img width="1152" height="896" alt="Welcome Home 1 2025-07-12_00-37-51_3294" src="https://github.com/user-attachments/assets/49c0ecd9-58c4-4e37-b353-8b1e93e31339" />
+
 
 
 # Welcome to the FooocusPlus Wiki!
