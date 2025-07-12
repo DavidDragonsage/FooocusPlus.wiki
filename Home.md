@@ -1,5 +1,5 @@
 
-![Welcome Home 1 2025-03-14_22-00-21_3179](https://github.com/user-attachments/assets/8997de98-a4a7-48a3-b611-5bc3e9917166)
+<img width="1152" height="896" alt="Welcome Home 1 2025-07-12_00-37-51_3294a" src="https://github.com/user-attachments/assets/360fc38e-9bb4-419b-b122-16d09b28d40f" />
 
 # Welcome to the FooocusPlus Wiki!
 
