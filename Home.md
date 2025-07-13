@@ -5,7 +5,7 @@
 
 I will take us quite a while to cover all the features and capabilities of FooocusPlus, but now is a good time to start!
 
-If you have used the [original Fooocus](https://github.com/lllyasviel/Fooocus?tab=readme-ov-file#fooocus) software you will see many similarities. All features of the original user interface (UI) are available, but many of them are located to more convenient locations and there are also many new features (i.e. the "Plus").
+If you have used the [original Fooocus](https://github.com/lllyasviel/Fooocus?tab=readme-ov-file#fooocus) software you will see many similarities. All features of the original user interface (UI) are available, but many of them are located in more convenient locations and there are also many new features (i.e. the "Plus").
 
 ## Useful Resources
 
