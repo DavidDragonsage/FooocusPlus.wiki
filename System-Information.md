@@ -7,7 +7,7 @@ Whether out of interest or for troubleshooting, the System Information list can 
 The [System Requirements](https://github.com/DavidDragonsage/FooocusPlus/blob/main/readme.md#system-requirements) for FooocusPlus are listed on the general information page, and this list shows the memory you actually have:
 * 6GB of video RAM (8GB recommended for SDXL base models, 12GB for Flux)
 * 16GB of system RAM (32GB recommended for SDXL, 48GB for Flux)
-The first line of the System Information list displays the System RAM and Video RAM values. These numbers are a rough guide to the performance levels you can expect, for FooocusPlus and personal generative AI platforms in general. The greater the amount of Video RAM, the faster image generation will proceed. The amount of System RAM is not as critical but for loading generative base models, 48GB is ideal. My own preference would be for 64GB to allow some headroom and at least RAM upgrades are lower in cost than most other computer enhancements.
+The first line of the System Information list displays the System RAM and Video RAM values. These numbers are a rough guide to the performance levels you can expect, for FooocusPlus and personal generative AI platforms in general. The greater the amount of Video RAM, the faster image generation will proceed. The amount of System RAM is not as critical but for loading generative base models, 48GB is ideal. My own preference would be for 64GB to allow some headroom. At least RAM upgrades are lower in cost than most other computer enhancements.
 
 ![System Information - Closeup](https://github.com/user-attachments/assets/287529a1-6213-4f70-b072-a05f21586839)
 
