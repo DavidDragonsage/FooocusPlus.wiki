@@ -14,6 +14,7 @@ If you were using a pre-release or Beta version of FooocusPlus, please be sure t
 - If you are using Windows, the [Python library](https://huggingface.co/DavidDragonsage/FooocusPlus/resolve/main/python_embedded.7z) files.
 - The FooocusPlus [Support Pack](https://huggingface.co/DavidDragonsage/FooocusPlus/resolve/main/SupportPack.7z). The Support Pack is optional but will save you a lot of time later.
 - The FooocusPlus [Tiny Pack](https://huggingface.co/DavidDragonsage/FooocusPlus/resolve/main/TinyPack.7z). The Tiny Pack is designed for those with graphics cards that have less than 6GB of video RAM (VRAM). The Tiny Pack is completely optional. If not installed now, its files will be downloaded later if needed by a preset.
+- The FooocusPlus [Schnell Pack](https://huggingface.co/DavidDragonsage/FooocusPlus/resolve/main/SchnellPack.7z). Another completely optional pack, it contains four basic Flux1 Schnell models. Schnell models provide high speed - 4 sampling steps per image generation - with reasonably good quality.
 
 ## The Procedure
 
@@ -29,7 +30,7 @@ If you were using a pre-release or Beta version of FooocusPlus, please be sure t
 
 ![Extracting the Support Pack](https://github.com/user-attachments/assets/e13ff5b4-4702-4ae9-a0c3-363a2b43760c)
 
-5. If you decided to download the _Tiny Pack_, extract it to the FooocusPlus folder. These files will also be added to the UserDir\models subfolder.
+5. If you decided to download the _Tiny Pack_ or _Schnell Pack_, extract them to the FooocusPlus folder. Their contents will be added to the UserDir\models subfolder.
 
 6. Now double-click on the _run_FooocusPlus.bat_ file to load FooocusPlus for the first time. It will download some additional components automatically on the first run.
 
