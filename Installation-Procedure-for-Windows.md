@@ -9,10 +9,11 @@ If you were using a pre-release or Beta version of FooocusPlus, please be sure t
 
 ## First, Download the Following Archives:
 
-- The _latest_ version of [7-Zip](https://7-zip.org/) (the installation may fail if the version is not current)
-- The [FooocusPlus](https://huggingface.co/DavidDragonsage/FooocusPlus/resolve/main/FooocusPlus.7z) program archive
-- If you are using Windows, the [Python library](https://huggingface.co/DavidDragonsage/FooocusPlus/resolve/main/python_embedded.7z) files
-- The FooocusPlus [Support Pack](https://huggingface.co/DavidDragonsage/FooocusPlus/resolve/main/SupportPack.7z) (the Support Pack is optional but will save you a lot of time later)
+- The _latest_ version of [7-Zip](https://7-zip.org/). The installation may fail if the version is not current.
+- The [FooocusPlus](https://huggingface.co/DavidDragonsage/FooocusPlus/resolve/main/FooocusPlus.7z) program archive.
+- If you are using Windows, the [Python library](https://huggingface.co/DavidDragonsage/FooocusPlus/resolve/main/python_embedded.7z) files.
+- The FooocusPlus [Support Pack](https://huggingface.co/DavidDragonsage/FooocusPlus/resolve/main/SupportPack.7z). The Support Pack is optional but will save you a lot of time later.
+- The FooocusPlus [Express Pack](https://huggingface.co/DavidDragonsage/FooocusPlus/resolve/main/ExpressPack.7z). The Express Pack is designed for users who are prioritizing fast image generation and for those with graphics cards that have less than 6GB of video RAM (VRAM). The Express Pack is completely optional.
 
 ## The Procedure
 
@@ -28,7 +29,9 @@ If you were using a pre-release or Beta version of FooocusPlus, please be sure t
 
 ![Extracting the Support Pack](https://github.com/user-attachments/assets/e13ff5b4-4702-4ae9-a0c3-363a2b43760c)
 
-5. Now double-click on the _run_FooocusPlus.bat_ file to load FooocusPlus for the first time. It will download some additional components automatically on the first run.
+5. If you decided to download the _Express Pack_, extract it to the FooocusPlus folder. These files will also be added to the UserDir\models subfolder.
+
+6. Now double-click on the _run_FooocusPlus.bat_ file to load FooocusPlus for the first time. It will download some additional components automatically on the first run.
 
 ## Language and Preset Startup Files
 
