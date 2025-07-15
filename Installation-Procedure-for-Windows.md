@@ -25,7 +25,7 @@ If you were using a pre-release or Beta version of FooocusPlus, please be sure t
 
 3. Next, extract the _python_embedded_ library archive into the FooocusPlus folder.
 
-4. Lastly, extract the _Support Pack_ to the FooocusPlus folder. These files will be added to the UserDir\models subfolder, as shown below.
+4. Next, extract the _Support Pack_ to the FooocusPlus folder. These files will be added to the UserDir\models subfolder, as shown below.
 
 ![Extracting the Support Pack](https://github.com/user-attachments/assets/e13ff5b4-4702-4ae9-a0c3-363a2b43760c)
 
