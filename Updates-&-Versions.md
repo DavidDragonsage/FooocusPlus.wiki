@@ -46,7 +46,7 @@ The versioning system is tracked in the [FooocusPlus log](https://github.com/Dav
 
 There may be times when for reason or another, FooocusPlus cannot auto-update and fails with an error. If this happens try restarting the program and see if if fails again. If there is still a failure, it is worth opening a Bug Report in the [Issues section](https://github.com/DavidDragonsage/FooocusPlus/issues) or if you are a Facebook user, visit the [Pure Fooocus](https://www.facebook.com/groups/fooocus) group.
 
-If you are reasonably sure that the problem is with the updating system - especially if the failure is almost immediate - current users can try installing this [Program Archive](https://huggingface.co/DavidDragonsage/FooocusPlus/resolve/main/support/FooocusPlusAI.7z). This file only contains the FooocusPlus coding and not the supporting model files. The archive is only 671MB in size and typically downloads in less than a minute.
+If you are reasonably sure that the problem is with the updating system - especially if the failure is almost immediate - current users can try installing this [Program Archive](https://huggingface.co/DavidDragonsage/FooocusPlus/resolve/main/support/FooocusPlusAI.7z). The file only contains the FooocusPlus coding and not the supporting model files. This archive is only 671MB in size and typically downloads in less than a minute.
 
 <img width="1576" height="999" alt="Updates   Versions Program Archive" src="https://github.com/user-attachments/assets/ec394225-4a1f-43a0-b5bd-91ce079168f6" />
 
