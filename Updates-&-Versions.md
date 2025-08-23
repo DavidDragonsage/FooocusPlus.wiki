@@ -34,7 +34,7 @@ FooocusPlus uses a system of Version identification based on a three groups of d
 > FooocusPlus 1.0.7.09
 means the program is running with Version 1.0.7 and Hotfix 9.
 
-Program versions are planned releases that contain several more or less significant changes, usually combining new features with bug fixes. Each version is also described as a "Project", as listed [text](https://github.com/DavidDragonsage/FooocusPlus/projects?query=is%3Aopen).
+Program versions are planned releases that contain several more or less significant changes, usually combining new features with bug fixes. Each version is also described as a "Project", as listed [here](https://github.com/DavidDragonsage/FooocusPlus/projects?query=is%3Aopen).
 
 Hotfixes are small, interim and unplanned releases containing from one to three new items. Hotfixes contain bug fixes and/or minor new features.
 
