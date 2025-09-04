@@ -7,7 +7,7 @@
 | | Basque      |  eu  | | Basque      |  bn  | | Bulgarian   |  bg  | |
 | | Catalan     |  ca  | | Chinese (Simplified)|  zh  | | Chinese (Traditional)|  zt  | |
 | | Czech       |  cs  | | Danish      |  da  | | Dutch       |  nl  | |
-| | English     |  en  | | Esperanto   |  eo  | | Estonian    |  et  | |
+| | English (UK & US)    |  en  | | Esperanto   |  eo  | | Estonian    |  et  | |
 | | Finnish     |  fi  | | French      |  fr  | | Galician    |  gl  | |
 | | German      |  de  | | Greek       |  el  | | Hebrew      |  he  | |
 | | Hindi       |  hi  | | Hungarian   |  hu  | | Indonesian  |  id  | |
