@@ -27,20 +27,15 @@ While the built-in Torchruntime module generally makes an optimal setup for Torc
 
 FooocusPlus is typically started with a batch file similar to this one:
 
-> @echo off
-
-> python_embedded\python.exe -s FooocusPlusAI\entry_with_update.py --language en  %*
-
+> @echo off</br>
+> python_embedded\python.exe -s FooocusPlusAI\entry_with_update.py --language en  %*</br>
 > pause
 
 In this example, the command line argument, "--language en", configures FooocusPlus to run the user interface (UI) with English language text. But to control the GPU type, use this syntax:
 
-> @echo off
-
-> :: Please copy this file to the FooocusPlus directory to run it
-
-> .\python_embedded\python.exe -s FooocusPlusAI\entry_with_update.py --language en --gpu-type cu124 %*
-
+> @echo off</br>
+> :: Please copy this file to the FooocusPlus directory to run it</br>
+> .\python_embedded\python.exe -s FooocusPlusAI\entry_with_update.py --language en --gpu-type cu124 %*</br>
 > pause
 
 In this example, the gpu-type is set for "cu124", which uses Torch 2.4.1. This file is available as run_FooocusPlus_cu124.bat in the FooocusPlus/UserDir/batch_startups directory. It needs to be copied  to the FooocusPlus directory to run it.
