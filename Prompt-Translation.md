@@ -3,9 +3,7 @@
 FooocusPlus is normally started with a batch file such as this one, **run_FooocusPlus.bat**:
 
 > @echo off
-
 > python_embedded\python.exe -s FooocusPlusAI\entry_with_update.py --language en  %*
-
 > pause
 
 In this batch file "--language en", configures FooocusPlus to use the English language. To select a different language, edit this file or a copy of it, and change the language code - "en" - to one of the other codes in the Language Packs table below.
