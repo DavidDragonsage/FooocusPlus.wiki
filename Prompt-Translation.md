@@ -1,3 +1,5 @@
+<img width="1183" height="609" alt="Language Hindi Batch File in batch_startups" src="https://github.com/user-attachments/assets/17178035-dc80-4012-b8b8-63b68c761ae2" />
+
 #  Language Batch Files
 
 FooocusPlus is normally started with a batch file such as this one, **run_FooocusPlus.bat**:
@@ -6,10 +8,11 @@ FooocusPlus is normally started with a batch file such as this one, **run_Fooocu
 > python_embedded\python.exe -s FooocusPlusAI\entry_with_update.py --language en  %*<br/>
 > pause
 
-In this batch file, "--language en" configures FooocusPlus to use the English language. To select a different language, edit this file or a copy of it, and change the language code - "en" - to one of the other codes in the Language Packs table below.
+In this batch file, "--language en" configures FooocusPlus to use the English language. To select a different language, edit the file or a copy of it, and change the language code - "en" - to one of the other codes in the Language Packs table below.
 
 There are also a few example language batch files in the FooocusPlus/UserDir/batch_startups directory. To use one of these, please copy it to the FooocusPlus directory.
 
+<img width="1177" height="514" alt="Language Hindi Batch File in FooocusPlus" src="https://github.com/user-attachments/assets/d94adf37-e1ba-4587-ab09-50e8ceac1a79" />
 
 ## Language Packs
 
