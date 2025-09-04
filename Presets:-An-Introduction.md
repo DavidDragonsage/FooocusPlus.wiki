@@ -17,7 +17,7 @@ One disadvantage of the original selection system was that all presets were coll
 
 ![Preset Catagories](https://github.com/user-attachments/assets/b3993b4c-c871-4e0b-84e9-c3318d1892a1)
 
-There are currently twelve active preset catagories, plus an "All" selection that makes the Presets selector act in an identical way to original Fooocus - showing all presets at once - and a "Random" selection that chooses a preset by chance.
+At the time these illustrations were made, there were twelve active preset catagories, plus an "All" selection that makes the Presets selector act in an identical way to original Fooocus - showing all presets at once - and a "Random" selection that chooses a preset by chance.
 
 ![Preset Dropdown](https://github.com/user-attachments/assets/5892e135-5c56-421e-a6e5-4891c137e027)
 
