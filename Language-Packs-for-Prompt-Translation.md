@@ -14,7 +14,7 @@ There are also a few example language batch files in the FooocusPlus/UserDir/bat
 
 <img width="1177" height="514" alt="Language Hindi Batch File in FooocusPlus" src="https://github.com/user-attachments/assets/d94adf37-e1ba-4587-ab09-50e8ceac1a79" />
 
-## Language Packs
+## Language Pack Codes
 
 The selected language pack will be installed automatically when you start FooocusPlus.
 
