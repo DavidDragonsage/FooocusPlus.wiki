@@ -1,6 +1,6 @@
 <img width="1120" height="996" alt="Language Spanish - En una noche obscura - cropped" src="https://github.com/user-attachments/assets/1130b2d8-1761-44c7-8a6e-aae0dab3c6af" />
 
-Unlike the precise translation tables created by hand for the User Interface, the Prompt Translator is not as accurate. While often good enough for the translation of conversational text it is not as reliable with specialist wording and with poetic or archaic language.
+Unlike the precise translation tables created by hand for the User Interface, the Prompt Translator is not as accurate. While often good enough for the translation of conversational text it is not as reliable with specialist wording and with poetic or archaic language.<br/>
 
 In the example shown, the first verse of [_La Noche Oscura Del Alma_](https://josvg.home.xs4all.nl/cits/lm/stjohn01.html) (The Dark Night of the Soul) by St. John of the Cross, the Prompt Translator had difficulty. This caused a degree of randomness to occur and the auto-translate prompt text did not match the text created with the Translate button.
 
@@ -22,7 +22,7 @@ The auto-translator produced this text, as shown in the console window and the I
 
 `On a dark night, with an eagerness in imflamed love, O blissful uentura! I went out without being noticed, my house being already calm`
 
-The resulting image is quite effective.  
+The resulting image is quite effective. <br/> 
 
 <img width="942" height="849" alt="Language Spanish Translate to English 2" src="https://github.com/user-attachments/assets/82d3ee08-ea6e-40d6-94f4-2d7e20f24fb1" />
 <br/>
