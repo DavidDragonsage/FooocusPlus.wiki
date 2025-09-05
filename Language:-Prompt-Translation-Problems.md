@@ -18,11 +18,10 @@ And this is an acceptable English translation:
 > I went forth without being observed,  
 > My house being now at rest;
 
-The auto-translator produced this text, as shown in the console window and the Image Log:
+Resulting in quite an effective image, the auto-translator produced the following text, as shown in the console window and the Image Log:
 
 `On a dark night, with an eagerness in imflamed love, O blissful uentura! I went out without being noticed, my house being already calm`
 
-The resulting image is quite effective. <br/> 
 
 <img width="942" height="849" alt="Language Spanish Translate to English 2" src="https://github.com/user-attachments/assets/82d3ee08-ea6e-40d6-94f4-2d7e20f24fb1" />
 <br/>
