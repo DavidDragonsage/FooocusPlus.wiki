@@ -10,7 +10,7 @@ FooocusPlus is normally started with a batch file such as this one, **run_Fooocu
 
 In this batch file, "--language en" configures FooocusPlus to use the English language. To select a different language, edit the file or a copy of it, and change the language code - "en" - to one of the other codes in the Language Packs table below.
 
-There are also a few example language batch files in the FooocusPlus/UserDir/batch_startups directory. To use one of these, please copy it to the FooocusPlus directory.
+There are also a few example language batch files in the FooocusPlus/UserDir/batch_startups directory. To use one of these, please copy it to the FooocusPlus directory. In this example, the Hindi startup file has been placed in the FooocusPlus location where is can be used.
 
 <img width="1177" height="514" alt="Language Hindi Batch File in FooocusPlus" src="https://github.com/user-attachments/assets/d94adf37-e1ba-4587-ab09-50e8ceac1a79" />
 
