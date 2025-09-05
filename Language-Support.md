@@ -1,6 +1,8 @@
 
 <img width="935" height="849" alt="Language Spanish UI" src="https://github.com/user-attachments/assets/d75044db-ebeb-45f4-b5ce-f94b8a2ee35c" />
 
+# Translation & Localization
+
 FooocusPlus has two language systems to assist international users:
 
 > 1. User Interface (UI) Support that depends on custom language files created by volunteers. Internally, FooocusPlus calls this system "Localization".
@@ -11,7 +13,9 @@ In the illustration above, we see both systems at work. Not only is the whole us
 
 As an option, the user can press the Translate button to immediately convert the prompt to English. This is essential for the use of Wildcards, which are in English and must be inserted into English language text. Typically, the auto-translate function and the Translate button will produce identical results, as they did in this case. This example uses unofficial words for the chorus to the Spanish National Anthem.
 
-❗❗❗ IMPORTANT: When using any of the prompt boxes in English (including the Negative Prompt and Inpainting prompts), always put at initial space at the front of the text. This will prevent the program trying from to auto-translate English _into English_. The Translate button does this automatically. If you use the Translate button with English text marked in this way, it will do a reverse translation - translating English into the selected language.
+## IMPORTANT: Enter English with an Initial Space!
+
+When the Translation service is activated and you type English text into any of the prompt boxes (including the Negative Prompt and Inpainting prompts), always put an initial space at the front of the text. This will prevent the program trying from to auto-translate English _into English_. The Translate button adds this initial space automatically. And if you use the Translate button with English text marked in this way, it will do a reverse translation - translating English into the selected language.
 
 Unlike most other language services, Argos Translate does not operate online. This enhances privacy and security and is suitable for locations with intermittent or restricted Internet access. The only time that Argos Translate needs to go online is to install or update the selected Language Packs.
 
@@ -19,11 +23,13 @@ The image below shows the automatic activation of the Spanish Language Pack:
 
 <img width="835" height="457" alt="Language Activate Spanish Pack" src="https://github.com/user-attachments/assets/480677c6-802f-4a35-8fd9-595b0d36e930" />
 
-The Prompt Translator has two other functions besides translating the prompt to and from the supported language to English. The Interpret function not only converts most of the messages in the console window into the supported languages, but the status updates shown in the User Interface are also "Interpreted" into the chosen language. In the attachment below, "Paso de muestereo 14/30, imagen 1/1" is Spanish for "Sampling step 14/30, image 1/1".
+## Translator & Interpreter
+
+The Prompt Translator has two other functions besides translating the prompt to and from the supported language and English. The Interpret function not only converts most of the messages in the console window into the supported languages, but the status updates shown in the User Interface are also "Interpreted" into the chosen language. In the attachment below, "Paso de muestereo 14/30, imagen 1/1" is Spanish for "Sampling step 14/30, image 1/1".
 
 <img width="921" height="245" alt="Language Spanish Status Messages" src="https://github.com/user-attachments/assets/5599894c-20b4-4386-bc9f-94d6d3db82ad" />
 
-** Language Selection
+## Language Selection
 
 Language selection depends on Language Batch Files and Language Pack Codes, as described in the FooocusPlus Wiki article [Language Packs for Prompt Translation](https://github.com/DavidDragonsage/FooocusPlus/wiki/Language-Packs-for-Prompt-Translation).
 
