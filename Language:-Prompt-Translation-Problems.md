@@ -29,10 +29,12 @@ Leading to the creation of the effective image above, the auto-translator produc
 
 ## A Misleading Translation
 
-Pressing the Translate button led to the result shown in the image above, which is not only quite different but not nearly as good an interpretation of the Spanish text. This is the English translation in this case:
+As shown above, pressing the Translate button produced the following English translation:
 
 `On a dark night, with desire in imflamed love, O blessed uentura! I left without being noticed, I'm already in a quiet house`
 
-I think the key difference is in that last line. In the auto-translation, "my house being already calm" is close to the original and suggests that the lady is successful in sneaking out to see her lover. With the second text, "I'm already in a quiet house" seems to create confusion as to whether the lady left the house after all.
+This led to the result shown in the image above, which is not only quite different but not nearly as good an interpretation of the Spanish text.
+
+I think the key difference is in that last phrase. In the auto-translation, "my house being already calm" is close to the original and implies that the lady is successful in sneaking out to see her lover. With the second text, "I'm already in a quiet house" seems to create confusion as to whether the lady left the house after all.
 
 With less demanding tasks, the two results will be identical and there is little point in taking the extra step to preview the English translation. But if the resulting images are not what you are looking for, a minor edit to the English translation might do the trick. The only reason I would typically use the Translate button is if I wanted to use Wildcards. Since Wildcards are in English, they must be used with English text.
