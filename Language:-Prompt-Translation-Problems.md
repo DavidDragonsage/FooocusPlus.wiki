@@ -18,7 +18,7 @@ And this is an acceptable English translation:
 > I went forth without being observed,  
 > My house being now at rest;
 
-Leading to quite an effective image, the auto-translator used the following text, as shown in the console window and the Image Log:
+Leading to quite an effective image, the auto-translator created the following text, as recorded in the console window and the Image Log:
 
 `On a dark night, with an eagerness in imflamed love, O blissful uentura! I went out without being noticed, my house being already calm`
 
