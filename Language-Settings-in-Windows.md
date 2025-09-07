@@ -4,7 +4,7 @@
 
 If the selected language is not displaying properly, it can be added to Windows. The attachment above illustrates the procedure to add a language in Windows 10, accessed from the Settings option.
 
-But even after installing a language here, the FooocusPlus console (also called the Command Line Interface or CLI) may display garbage characters, as shown below.
+But even after installing a language in Windows, the FooocusPlus console (also called the Command Line Interface or CLI) may display garbage characters, as shown below.
 
 <img width="697" height="434" alt="Language Old Console" src="https://github.com/user-attachments/assets/1ba18ea6-5ed9-464d-8193-de8e7d26e7c4" />
 
