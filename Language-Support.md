@@ -29,6 +29,14 @@ The Prompt Translator has two other functions besides translating the prompt to 
 
 <img width="921" height="245" alt="Language Spanish Status Messages" src="https://github.com/user-attachments/assets/5599894c-20b4-4386-bc9f-94d6d3db82ad" />
 
+## Prompt Translator Enable
+
+By default the Prompt Translator is active if a supported language has been selected. If you would prefer to prompt in English use the Prompt Translator control - located under the Extras tab (as shown below) - and deselect it.
+
+To change this option on a more permanent basis, set the "default_prompt_translator_enable" option in config.txt to "false". If new option cannot be found, the easiest way to initiate it is to make a copy of UserDir/config.txt (to preserve your current edits, if any) and then delete config.txt. It will be rebuilt automatically the next time you start FooocusPlus.
+
+<img width="470" height="761" alt="Language Enable Prompt Translator" src="https://github.com/user-attachments/assets/a7f34618-0031-43c9-94b9-1e60a7593da2" />
+
 ## Language Selection
 
 Language selection depends on Language Batch Files and Language Pack Codes, as described in the FooocusPlus Wiki article [Language Packs for Prompt Translation](https://github.com/DavidDragonsage/FooocusPlus/wiki/Language-Packs-for-Prompt-Translation).
