@@ -1,4 +1,4 @@
-<img width="1120" height="996" alt="Language Spanish - En una noche obscura - cropped" src="https://github.com/user-attachments/assets/1130b2d8-1761-44c7-8a6e-aae0dab3c6af" />
+<img width="1120" height="996" alt="Language Spanish - En una noche obscura" src="https://github.com/user-attachments/assets/10bd2525-24bd-4b56-bdf1-de55a6cd71f7" />
 
 # An Effective Translation
 
@@ -24,8 +24,7 @@ Leading to the creation of the effective image above, the auto-translator produc
 
 `On a dark night, with an eagerness in imflamed love, O blissful uentura! I went out without being noticed, my house being already calm`<br/>
 
-
-<img width="942" height="849" alt="Language Spanish Translate to English 2" src="https://github.com/user-attachments/assets/82d3ee08-ea6e-40d6-94f4-2d7e20f24fb1" />
+<img width="942" height="849" alt="Language Spanish Translate to English" src="https://github.com/user-attachments/assets/7fd53707-071e-41c4-9ec0-d627590989da" />
 
 ## A Misleading Translation
 
