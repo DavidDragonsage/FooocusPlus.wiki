@@ -36,3 +36,5 @@ The selected language pack will be installed automatically when you start Fooocu
 | | Slovak      |  sk  | | Slovenian   |  sl  | | Spanish     |  es  | |
 | | Swedish     |  sv  | | Tagalog     |  tl  | | Thai        |  th  | |
 | | Turkish     |  tr  | | Ukranian    |  uk  | | Urdu        |  ur  | |
+
+<img width="1520" height="932" alt="Language Hindi Translation" src="https://github.com/user-attachments/assets/97d3f876-b9e9-43f8-98f9-7f0d6c9a8cca" />
