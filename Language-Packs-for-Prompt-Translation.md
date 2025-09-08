@@ -37,4 +37,8 @@ The selected language pack will be installed automatically when you start Fooocu
 | | Swedish     |  sv  | | Tagalog     |  tl  | | Thai        |  th  | |
 | | Turkish     |  tr  | | Ukranian    |  uk  | | Urdu        |  ur  | |
 
+## Language Pack Without a Localization File
+
+By itself, the Language Packs support Prompt Translation, user interface status messages and the console window in the selected language. However, without a language localization file - created by a volunteer - the majority of the user interface (UI) remains in English, as shown below. If you are interested in creating a specific language file, please see the FooocusPlus Wiki article: [Language Localization File Editing](https://github.com/DavidDragonsage/FooocusPlus/wiki/Language-Localization-File-Editing)
+
 <img width="1011" height="931" alt="Language Hindi Translation - cropped" src="https://github.com/user-attachments/assets/6b443e85-26b6-46e6-bc49-bfb31fe0999e" />
