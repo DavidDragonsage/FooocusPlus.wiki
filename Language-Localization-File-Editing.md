@@ -1,4 +1,4 @@
-<img width="1270" height="384" alt="Language - the supported language" src="https://github.com/user-attachments/assets/5d18b079-833d-4316-9f8e-0cce87c6a514" />
+<img width="1269" height="348" alt="Language - the supported language" src="https://github.com/user-attachments/assets/ee9abf6c-5445-4c1c-8587-a3e7ea78d877" />
 
 👷🚧 UNDER CONSTRUCTION!
 
