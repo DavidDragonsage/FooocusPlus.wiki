@@ -2,5 +2,6 @@
 
 👷🚧 UNDER CONSTRUCTION!
 
-<img width="1269" height="348" alt="Language - the supported language" src="https://github.com/user-attachments/assets/ee9abf6c-5445-4c1c-8587-a3e7ea78d877" />
+<img width="1139" height="314" alt="Language - the supported language" src="https://github.com/user-attachments/assets/1ad3729f-eb8e-410a-bfd7-28befa873928" />
+
 
