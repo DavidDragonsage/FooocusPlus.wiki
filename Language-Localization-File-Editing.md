@@ -1,4 +1,4 @@
-<img width="1661" height="950" alt="Language Full Spanish UI" src="https://github.com/user-attachments/assets/2696e418-73f2-4742-8b5a-dd6196154305" />
+<img width="1085" height="947" alt="Language Full Spanish UI - cropped" src="https://github.com/user-attachments/assets/f8cab98b-eb35-4263-bd51-1ff687b5b5f5" />
 
 👷🚧 UNDER CONSTRUCTION!
 
