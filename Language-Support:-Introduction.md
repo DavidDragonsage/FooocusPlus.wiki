@@ -24,7 +24,7 @@ The image below shows the automatic activation of the Spanish Language Pack:
 
 ## Translator & Interpreter
 
-The Prompt Translator has two other functions besides translating the prompt to and from the supported language and English. The Interpret function not only converts most of the messages in the console window into the supported languages, but the status updates shown in the User Interface are also "Interpreted" into the chosen language. In the attachment below, "Paso de muestereo 14/30, imagen 1/1" is Spanish for "Sampling step 14/30, image 1/1".
+The Prompt Translator has three other functions besides translating the prompt to and from the supported language and English. The Interpret function not only converts most of the messages in the console window into the supported languages, but the Wildcards and the status updates shown in the User Interface are also "Interpreted" into the chosen language. In the attachment below, the status update "Paso de muestereo 14/30, imagen 1/1" is Spanish for "Sampling step 14/30, image 1/1".
 
 <img width="921" height="245" alt="Language Spanish Status Messages" src="https://github.com/user-attachments/assets/9a82c996-9b10-4e45-bf9d-8594d7bd239b" />
 
