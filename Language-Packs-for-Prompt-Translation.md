@@ -39,6 +39,6 @@ The selected language pack will be installed automatically when you start Fooocu
 
 ## Language Pack Without a Localization File
 
-By itself, a Language Pack supports Prompt Translation, user interface (UI) status messages, UI wildcards and the console window in the selected language. However, without a language localization file - created by a volunteer - the majority of the UI remains in English, as shown below. If you are interested in creating a specific language file, please see the FooocusPlus Wiki article: [Language Localization File Editing](https://github.com/DavidDragonsage/FooocusPlus/wiki/Language-Localization-File-Editing)
+By itself, a Language Pack supports Prompt Translation, user interface (UI) status messages, UI wildcards and the console window in the selected language. However, without a language localization file - created by a volunteer - the majority of the UI remains in English, as shown below. If you are interested in creating a specific localization file, please see the FooocusPlus Wiki article: [Language Localization File Editing](https://github.com/DavidDragonsage/FooocusPlus/wiki/Language-Localization-File-Editing)
 
 <img width="1011" height="931" alt="Language Hindi Translation - cropped" src="https://github.com/user-attachments/assets/6b443e85-26b6-46e6-bc49-bfb31fe0999e" />
