@@ -36,3 +36,5 @@ And this setting can be made semi-permanent by adjusting
 `"wildcard_lines_to_interpret": 50,`
 
 in UserDir/config.txt. If this entry is not there it can be added manually, or simply delete config.txt to add the line automatically (backing up any changes you may have made to config.txt first).
+
+<img width="539" height="351" alt="Language Wildcard Lines to Interpret in Config txt" src="https://github.com/user-attachments/assets/84fc224d-2f3f-46d7-8f26-d8acbdcebff8" />
