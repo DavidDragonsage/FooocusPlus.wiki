@@ -26,7 +26,7 @@ For example, the "Use via API" row (line 624 above) is translated to "", i.e. to
 
 When building or editing a localization file, always use the second column as the source for translation, _not_ the original keywords in the first column!
 
-### Other characteristics to note:
+### Other characteristics to note
 
 1. Both the keyword and translated sections of each line are enclosed in double quotation marks, **""**
 2. The keyword and translation columns are separated by a full colon **:**
