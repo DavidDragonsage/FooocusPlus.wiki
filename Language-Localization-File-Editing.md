@@ -10,7 +10,7 @@ For any given language, the degree of effort required is variable. These were ex
 2. There are several localization files available for original Fooocus that were never used but could be expanded for FooocusPlus - German for example.
 3. And for Hindi and many other languages that are supported by Argos Translate, there are no localization files at all
 
-Regardless of which category a language falls into, the FooocusPlus developers will ensure that an up-to-date localization template is available for a language volunteer to work with.
+Regardless of which category a language falls into, the FooocusPlus developers will ensure that an up-to-date localization template is available for a language volunteer to work with. It is best to save this work file to UserDir/user_language where it will override the current master file, if any.
 
 <img width="1466" height="445" alt="Language Localization File" src="https://github.com/user-attachments/assets/35d19b43-7605-43ec-b476-1d30dc8f628c" />
 
