@@ -2,7 +2,23 @@
 
 The Spanish User Interface (UI), shown above, was the first supported language localization file to be completed. Without a localization file, most of the UI - apart from the Prompt Translator, Wildcards and Status Updates - would remain in English. The language localization file is therefore an essential component in supporting alternate language use.
 
-Unlike the Prompt Translator, a localization file reaches a much higher standard of translation, with the ideal that every word and phrase should exactly convey the meaning of each FooocusPlus function and description. This relies on the language skills and dedication of volunteer translators.
+Unlike the Prompt Translator, a localization file reaches a much higher standard of translation, with the ideal that each word and phrase should exactly convey the meaning of each FooocusPlus function and description. This relies on the language skills and dedication of volunteer translators.
+
+For any given language, the degree of effort required is variable. These were examples at the time this article was first written:
+
+1. The French and Simplified Chinese localization files already exist in FooocusPlus but need updating for changes and expansions to the UI
+2. There are several localization files available for original Fooocus that were never used but could be expanded for FooocusPlus - German for example.
+3. And for Hindi and many other languages that are supported by Argos Translate, there are no localization files at all
+
+Regardless of which category a language falls into, the FooocusPlus developers will ensure that an up-to-date localization template is available for a language volunteer to work with.
+
+<img width="1466" height="445" alt="Language Localization File" src="https://github.com/user-attachments/assets/35d19b43-7605-43ec-b476-1d30dc8f628c" />
+
+The image above depicts a portion of en_master.json, the basic startup file for languages that currently do not have any localization files. The column on the left represents the keywords as they actually exist in the UI. The second column represents the translation. Note that all languages, including English, are actually translated from the keywords to the translation. And even in English, there are a few differences between the two.
+
+For example, the "Use via API" row (line 624 above) is translated to "", i.e. to nothing. This is a way to suppress messages that are built-in to the UI but are not actually true. In this case FooocusPlus is intentionally not available via an API (connectivity to another program) so the UI should not advertise that this is the case.
+
+When building or editing a localization file, always use the second column as the source for translation, _not_ the original keywords in the first column!
 
 <img width="1139" height="314" alt="Language - the supported language" src="https://github.com/user-attachments/assets/1ad3729f-eb8e-410a-bfd7-28befa873928" />
 
