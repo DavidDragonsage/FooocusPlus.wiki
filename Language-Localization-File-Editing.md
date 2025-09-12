@@ -20,18 +20,32 @@ For example, the "Use via API" row (line 624 above) is translated to "", i.e. to
 
 When building or editing a localization file, always use the second column as the source for translation, _not_ the original keywords in the first column!
 
+Other characteristics to note:
+
+1. Both the keyword and translated sections of each line are enclosed in double quotation marks, **""**
+2. The keyword and translation columns are separated by a full colon **:**
+3. Apart from the last line of text, each line must end with a comma **,**
+4. When quotations are included within text, they are preceded by a backslash **\\"**  In the example, \\"Fooocus"\ illustrates this point.
+5. While different languages use different amounts of words to express meaning, the translation should be as concise as possible.
+
 <img width="1139" height="314" alt="Language - the supported language" src="https://github.com/user-attachments/assets/1ad3729f-eb8e-410a-bfd7-28befa873928" />
 
+The attachment above could be an example of a localization file that someone is working on. In this case no translated words appear because they started at the beginning of the file - which is usually they way I work on preliminary versions. However, note that "Use via API" is not visible at the bottom of the window. This indicates that there are no errors in the localization file, it is working properly.
+
 <img width="1034" height="323" alt="Language - Failed Localization" src="https://github.com/user-attachments/assets/cc184e3a-6a43-42c8-a409-02bb57ce48bd" />
+
+In contrast, this attachment shows localization file with at least one error, typically a missing quotation mark or comma at the end of a line. If even just one error exists in the file it will revert to the raw untranslated UI, and so the "Use via API" message appears at the bottom.
+
+The console will show the line at fault:
 
 `[UI]初始化用户界面.`
 `Expecting ',' delimiter: line 18 column 22 (char 1328)`
 `model_type EPS`
 `UNet ADM Dimension 2816`
 
-
-<img width="600" height="400" alt="JSON Validator" src="https://github.com/user-attachments/assets/1478d815-cd82-40bb-8215-0bc753a10578" />
+Or use TaffyCarl's JSON Validator, attached below:
+[json_validator.zip](https://github.com/user-attachments/files/22240678/json_validator.zip)
 
 In this case the error was actually in the previous line: the portion of the line that was intended to be translated was completely missing. Note that both the console window and the JSON Validator will only identify one error at a time.
 
-[json_validator.zip](https://github.com/user-attachments/files/22240678/json_validator.zip)
+<img width="600" height="400" alt="JSON Validator" src="https://github.com/user-attachments/assets/1478d815-cd82-40bb-8215-0bc753a10578" />
