@@ -3,7 +3,7 @@
 
 # What is a Wildcard?
 
-Wildcards are text files used by FooocusPlus to add randomness to a prompt. The example above shows the contents of the handheld Wildcard. Each line in a Wildcard file represents a possible entry that will be insert at random. Wildcards are inserted in the prompt by surrounding the Wildcard name with two underscores on either side. For example:
+Wildcards are text files used by FooocusPlus to add randomness to a prompt. The example above shows the contents of the handheld Wildcard. Each line in a Wildcard file represents a possible entry that will be inserted at random. Wildcards are placed into the prompt by surrounding the Wildcard name with two underscores on either side. For example:
 
 > The Empress holds a small **\_\_handheld\_\_** delicately in her hand while looking over the balcony.
 
@@ -15,7 +15,7 @@ During the generation process a random line from the **handheld** Wildcard will 
 
 ## The FooocusPlus Wildcard Display
 
-As shown in the attachment above, FooocusPlus displays all available Wildcards in the Wildcard accordion panel. If you select a particular Wildcard - "handheld" in this case - it inserts it into the prompt and also displays all possible entries in the Wildcard Contents panel.
+As shown in the attachment above, FooocusPlus displays all available Wildcards in the Wildcard accordion panel. If you select a particular Wildcard - "handheld" in this case - it inserts it into the prompt and also displays all its possible entries in the Wildcard Contents panel.
 
 If you are running FooocusPlus in an alternative language, it interprets the names of the Wildcards and their contents, as shown in Hindi below:
 
@@ -23,7 +23,7 @@ If you are running FooocusPlus in an alternative language, it interprets the nam
 
 ## Wildcard Interpretation Settings
 
-But the interpretation of Wildcard contents can take a significant amount of time. Under the Extras tab, the number of Wildcard Lines to Interpret is adjustable.
+But the interpretation of Wildcard contents can take a significant amount of time. Under the Extras tab, the number of "Wildcard Lines to Interpret" is adjustable.
 
 <img width="511" height="333" alt="Language Wildcard Lines to Interpret" src="https://github.com/user-attachments/assets/7b37f9a9-5866-4250-89a2-ca155bdf7035" />
 
