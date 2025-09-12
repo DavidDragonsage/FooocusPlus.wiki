@@ -34,7 +34,7 @@ The attachment above could be an example of a localization file that someone is 
 
 <img width="1034" height="323" alt="Language - Failed Localization" src="https://github.com/user-attachments/assets/cc184e3a-6a43-42c8-a409-02bb57ce48bd" />
 
-In contrast, this attachment shows localization file with at least one error, typically a missing quotation mark or comma at the end of a line. If even just one error exists in the file it will revert to the raw untranslated UI, and so the "Use via API" message appears at the bottom.
+In contrast, this attachment the result of a localization file with at least one error, typically a missing quotation mark or comma at the end of a line. If even just one error exists in the file it will revert to the raw untranslated UI, and so the "Use via API" message appears at the bottom of the window.
 
 The console will show the line at fault:
 
@@ -43,8 +43,8 @@ The console will show the line at fault:
 `model_type EPS`
 `UNet ADM Dimension 2816`
 
-Or use TaffyCarl's JSON Validator, attached below:
-[json_validator.zip](https://github.com/user-attachments/files/22240678/json_validator.zip)
+Or use TaffyCarl's JSON Validator, attached here:
+[json_validator.zip](https://github.com/user-attachments/files/22240678/json_validator.zip) and shown below.
 
 In this case the error was actually in the previous line: the portion of the line that was intended to be translated was completely missing. Note that both the console window and the JSON Validator will only identify one error at a time.
 
