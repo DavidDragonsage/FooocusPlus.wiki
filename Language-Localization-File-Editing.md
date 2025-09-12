@@ -30,7 +30,7 @@ Other characteristics to note:
 
 <img width="1139" height="314" alt="Language - the supported language" src="https://github.com/user-attachments/assets/1ad3729f-eb8e-410a-bfd7-28befa873928" />
 
-The attachment above could be an example of a localization file that someone is working on. In this case no translated words appear because they started at the beginning of the file - which is usually they way I work on preliminary versions. However, note that "Use via API" is not visible at the bottom of the window. This indicates that there are no errors in the localization file, it is working properly.
+The attachment above could be an example of a localization file that someone is working on. In this case no translated words appear because the translator started at the beginning of the file - which is usually the way I work on preliminary versions. However, note that "Use via API" is not visible at the bottom of the window. This indicates that there are no errors in the localization file, it is working properly.
 
 <img width="1034" height="323" alt="Language - Failed Localization" src="https://github.com/user-attachments/assets/cc184e3a-6a43-42c8-a409-02bb57ce48bd" />
 
