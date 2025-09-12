@@ -1,10 +1,12 @@
 <img width="1085" height="947" alt="Language Full Spanish UI - cropped" src="https://github.com/user-attachments/assets/f8cab98b-eb35-4263-bd51-1ff687b5b5f5" />
 
-# Localization Files Provide Alternative Language User Interfaces
+# Localization Files Provide Alternative Language Interfaces
 
 The Spanish User Interface (UI), shown above, was the first supported language localization file to be completed. Without a localization file, most of the UI - apart from the Prompt Translator, Wildcards and Status Updates - would remain in English. The language localization file is therefore an essential component in supporting alternate language use.
 
 Unlike the Prompt Translator, a localization file reaches a much higher standard of translation, with the ideal that each word and phrase should exactly convey the meaning of each FooocusPlus function and description. This relies on the language skills and dedication of volunteer translators.
+
+## The Three Phases of Localization Development
 
 For any given language, the degree of effort required is variable. These were examples at the time this article was first written:
 
