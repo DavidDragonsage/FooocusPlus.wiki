@@ -1,5 +1,7 @@
 <img width="1085" height="947" alt="Language Full Spanish UI - cropped" src="https://github.com/user-attachments/assets/f8cab98b-eb35-4263-bd51-1ff687b5b5f5" />
 
+# Localization Files Provide Alternative Language User Interfaces
+
 The Spanish User Interface (UI), shown above, was the first supported language localization file to be completed. Without a localization file, most of the UI - apart from the Prompt Translator, Wildcards and Status Updates - would remain in English. The language localization file is therefore an essential component in supporting alternate language use.
 
 Unlike the Prompt Translator, a localization file reaches a much higher standard of translation, with the ideal that each word and phrase should exactly convey the meaning of each FooocusPlus function and description. This relies on the language skills and dedication of volunteer translators.
@@ -14,13 +16,15 @@ Regardless of which category a language falls into, the FooocusPlus developers w
 
 <img width="1466" height="445" alt="Language Localization File" src="https://github.com/user-attachments/assets/35d19b43-7605-43ec-b476-1d30dc8f628c" />
 
+## A Look at a Localization File
+
 The image above depicts a portion of en_master.json, the basic startup file for languages that currently do not have any localization files. The column on the left represents the keywords as they actually exist in the UI. The second column represents the translation. Note that all languages, including English, are actually translated from the keywords to the translation. And even in English, there are a few differences between the two.
 
 For example, the "Use via API" row (line 624 above) is translated to "", i.e. to nothing. This is a way to suppress messages that are built-in to the UI but are not actually true. In this case FooocusPlus is intentionally not available via an API (connectivity to another program) so the UI should not advertise that this is the case.
 
 When building or editing a localization file, always use the second column as the source for translation, _not_ the original keywords in the first column!
 
-Other characteristics to note:
+### Other characteristics to note:
 
 1. Both the keyword and translated sections of each line are enclosed in double quotation marks, **""**
 2. The keyword and translation columns are separated by a full colon **:**
@@ -30,9 +34,13 @@ Other characteristics to note:
 
 <img width="1139" height="314" alt="Language - the supported language" src="https://github.com/user-attachments/assets/1ad3729f-eb8e-410a-bfd7-28befa873928" />
 
+## A Working Localization File
+
 The attachment above could be an example of a localization file that someone is working on. In this case no translated words appear because the translator started at the beginning of the file - which is usually the way I work on preliminary versions. However, note that "Use via API" is not visible at the bottom of the window. This indicates that there are no errors in the localization file, it is working properly.
 
 <img width="1034" height="323" alt="Language - Failed Localization" src="https://github.com/user-attachments/assets/cc184e3a-6a43-42c8-a409-02bb57ce48bd" />
+
+## What to Do When Localization Fails
 
 In contrast, this attachment is the result of a localization file with at least one error, typically a missing quotation mark or comma at the end of a line. If even just one error exists in the file it will revert to the raw untranslated UI, and so the "Use via API" message appears at the bottom of the window.
 
