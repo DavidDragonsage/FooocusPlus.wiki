@@ -17,7 +17,7 @@ During the generation process a random line from the **handheld** Wildcard will 
 
 As shown in the attachment above, FooocusPlus displays all available Wildcards in the Wildcard accordion panel. If you select a particular Wildcard - "handheld" in this case - it inserts it into the prompt and also displays all its possible entries in the Wildcard Contents panel.
 
-If you are running FooocusPlus in an alternative language, it interprets the names of the Wildcards and their contents, as shown in Hindi below:
+If you are running FooocusPlus in an alternative language, it interprets the names of the Wildcards and their contents, as shown in Hindi below. If you are working in an alternate language, the prompt should be translated into English before inserting the Wildcards. If you try to insert Wildcards into non-English text the Wildcard name will simply be translated and not processed as a Wildcard.
 
 <img width="1514" height="578" alt="Language wildcard translations in Hindi" src="https://github.com/user-attachments/assets/51cd30c9-dc08-4e74-8f6f-35bd8b43d24c" />
 
