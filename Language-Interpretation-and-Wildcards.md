@@ -27,7 +27,7 @@ If you are working in an alternate language, the prompt should be translated int
 
 ## Wildcard Interpretation Settings
 
-But the interpretation of Wildcard contents can take a significant amount of time. Under the Extras tab, the number of "Wildcard Lines to Interpret" is adjustable.
+But the interpretation of Wildcard Contents can take a significant amount of time. Under the Extras tab, the number of "Wildcard Lines to Interpret" is adjustable. If set to 0, none of the Wildcard Contents will be translated.
 
 <img width="511" height="333" alt="Language Wildcard Lines to Interpret" src="https://github.com/user-attachments/assets/7b37f9a9-5866-4250-89a2-ca155bdf7035" />
 
