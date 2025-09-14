@@ -1,6 +1,6 @@
 <img width="935" height="849" alt="Language Spanish UI" src="https://github.com/user-attachments/assets/2647e38e-0f18-469f-8cd7-8d2d567f92a2" />
 
-# Translation & Localization
+# Translation & Localization Support
 
 FooocusPlus has two language systems to assist international users:
 
