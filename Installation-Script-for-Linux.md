@@ -36,7 +36,7 @@ pip install -r $code/requirements_patch.txt
 if [[ ! -e $data ]]; then
     pip install py7zr huggingface-hub
     mkdir -p $data
-    huggingface-cli download --local-dir $core DavidDragonsage/FooocusPlus SupportPack.7z
+    huggingface-cli download --local-dir $core DavidDragonsage/FooocusPlus/support FooocusPlus_Linux.7z
     py7zr x --verbose $data/SupportPack.7z $core
 fi
 deactivate
