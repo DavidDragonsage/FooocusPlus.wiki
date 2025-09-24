@@ -24,15 +24,15 @@ This attachment shows a typical startup screen for `--preset Flux1Krea_8GGUF` (a
 
 ## Seven Mutually Exclusive Technical Sets
 
-* --all-in-fp16
+* --all-in-fp16<br>
 * --all-in-fp32
 
-* --attention-pytorch
-* --attention-quad
-* --attention-split
+* --attention-pytorch<br>
+* --attention-quad<br>
+* --attention-split<br>
 
-* --async-cuda-allocation
-* --disable-async-cuda-allocation
+* --async-cuda-allocation<br>
+* --disable-async-cuda-allocation<br>
 
 * --clip-in-fp8-e4m3fn
 * --clip-in-fp8-e5m2
