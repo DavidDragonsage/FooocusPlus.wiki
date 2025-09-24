@@ -7,7 +7,7 @@ FooocusPlus has two methods for adjusting the startup configuration, config.txt 
 The `FooocusPlus/UserDir/batch_startups` directory has a collection of these startup files, including those for several languages, custom presets (as shown in the attachment above) and technical configurations. As listed below, there are many more options available. The majority of them are used rarely, if ever, so only the most popular are explained.
 
 * --user-dir - this specifies location of the user directory. It defaults to `FooocusPlus/UserDir`
-* --config - the location of config.txt. By default it found in `FooocusPlus/UserDir`
+* --config - the location of config.txt. By default it is found in `FooocusPlus/UserDir`
 * --models-root - the primary location of generative models. Typically set by the config.txt "path_models_root" option.
 * --output-path - the storage location for generated images. This can also be set with the config.txt "path_outputs" option.
 * --disable-image-log - Prevent writing image logs to the Outputs folder.<br><br>
