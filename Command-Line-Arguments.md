@@ -32,25 +32,25 @@ This attachment shows a custom welcome image on a typical startup screen for `--
 > --attention-split<br>
 
 > --async-cuda-allocation<br>
-> --disable-async-cuda-allocation<br>
+> --disable-async-cuda-allocation
 
-> --clip-in-fp8-e4m3fn
-> --clip-in-fp8-e5m2
-> --clip-in-fp16
+> --clip-in-fp8-e4m3fn<br>
+> --clip-in-fp8-e5m2<br>
+> --clip-in-fp16<br>
 > --clip-in-fp32
 
-> --unet-in-fp8-e4m3fn
-> --unet-in-fp8-e5m2
-> --unet-in-bf16
+> --unet-in-fp8-e4m3fn<br>
+> --unet-in-fp8-e5m2<br>
+> --unet-in-bf16<br>
 > --unet-in-fp16
 
-> --vae-in-bf16
-> --vae-in-fp16
+> --vae-in-bf16<br>
+> --vae-in-fp16<br>
 > --vae-in-fp32
 
-> --always-cpu
-> --always-gpu
-> --always-high-vram
-> --always-normal-vram
-> --always-low-vram
+> --always-cpu<br>
+> --always-gpu<br>
+> --always-high-vram<br>
+> --always-normal-vram<br>
+> --always-low-vram<br>
 > --always-no-vram
