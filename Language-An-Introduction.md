@@ -32,7 +32,7 @@ The Prompt Translator has three other functions besides translating the prompt t
 
 ## Prompt Translator Enable
 
-By default the Prompt Translator is active if a supported language has been selected. If you would prefer to always prompt in English, uncheck the Prompt Translator control (located under the Extras tab as shown below).
+By default the Prompt Translator is active if a supported language has been selected. If you would prefer to always prompt in English, uncheck the Prompt Translator Enable control (located under the Extras tab as shown below).
 
 To change this option on a more permanent basis, set the "default_prompt_translator_enable" option in config.txt to "false". If this new option cannot be found, the easiest way to initiate it is to make a copy of UserDir/config.txt (to preserve your current edits, if any) and then delete config.txt. It will be rebuilt automatically the next time you start FooocusPlus.
 
