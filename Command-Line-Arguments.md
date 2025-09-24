@@ -23,6 +23,7 @@ This attachment shows a custom welcome image on a typical startup screen for `--
 <img width="1104" height="959" alt="Flux1Krea Startup Screen" src="https://github.com/user-attachments/assets/c1d66b72-7d0e-4c9b-af1a-3f420971cb25" />
 
 ## Seven Mutually Exclusive Technical Sets
+_all are Boolean selectors: true or false_
 
 > --all-in-fp16<br>
 > --all-in-fp32
