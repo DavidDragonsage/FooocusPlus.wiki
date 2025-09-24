@@ -18,14 +18,20 @@ The `FooocusPlus/UserDir/batch_startups` directory has a collection of these sta
 * --language - set to any of the two letter codes in the [Language Pack Codes](https://github.com/DavidDragonsage/FooocusPlus/wiki/Language-Packs-for-Prompt-Translation#language-pack-codes) table. Defaults to "en" (US English).
 * --hf-mirror - an alternate source for Hugging Face downloads, for use in East Asia. Set to https://hf-mirror.com/ to activate.<br><br>
 
-* --in-browser - these two browser related arguments determine whether FooocusPlus will use a user interface
-* --disable-in-browser - either or both of these arguments may be removed in the future
-
-* --disable-attention-upcast
 
 This attachment shows a custom welcome image on a typical startup screen for the `--preset Flux1Krea_8GGUF` argument (as included in run_Flux1Krea8.bat).
 
 <img width="1104" height="959" alt="Flux1Krea Startup Screen" src="https://github.com/user-attachments/assets/c1d66b72-7d0e-4c9b-af1a-3f420971cb25" />
+
+## Technical Arguments
+
+* --in-browser - these two browser related arguments determine whether FooocusPlus will use a user interface
+* --disable-in-browser - either or both of these browser arguments may be removed in the future
+
+* --disable-attention-upcast
+
+
+<img width="1108" height="971" alt="Portuguese User Interface" src="https://github.com/user-attachments/assets/6ea182fa-d29d-4163-9ef5-c083bcec1b4b" />
 
 ## Seven Mutually Exclusive Technical Sets
 _Only one item in each group can be active._
