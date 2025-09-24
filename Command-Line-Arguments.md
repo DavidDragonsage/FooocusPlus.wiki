@@ -6,9 +6,9 @@ FooocusPlus has two methods for adjusting the startup configuration, config.txt 
 
 The `FooocusPlus/UserDir/batch_startups` directory has a collection of these startup files, including those for several languages, custom presets (as shown in the attachment above) and technical configurations. As listed below, there are many more options available. The majority of them are used rarely, if ever, so only the most popular are explained.
 
-* --user-dir - this specifies where the user directory is located. It defaults to FooocusPlus/UserDir
+* --user-dir - this specifies where the user directory is located. It defaults to `FooocusPlus/UserDir`
 * --output-path - the storage location for generated images. This can also be set with the config.txt "path_outputs" option.
-* --disable-image-log - Prevent writing image logs to the Outputs folder.<br>
+* --disable-image-log - Prevent writing image logs to the Outputs folder.<br><br>
 
 * --temp-path - the location for temporary files. Also set by config.txt "temp_path". Command line arguments always take priority.
 * --cache-path - the storage location for the Gradio cache.
