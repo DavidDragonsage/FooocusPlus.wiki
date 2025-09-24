@@ -18,7 +18,7 @@ The FooocusPlus/UserDir/batch_startups directory has a collection of these start
 
 * --disable-attention-upcast
 
-This attachment shows a typical startup screen for **--preset Flux1Krea_8GGUF** (as listed in run_Flux1Krea8.bat).
+This attachment shows a typical startup screen for `--preset Flux1Krea_8GGUF` (as listed in run_Flux1Krea8.bat).
 
 <img width="1104" height="959" alt="Flux1Krea Startup Screen" src="https://github.com/user-attachments/assets/c1d66b72-7d0e-4c9b-af1a-3f420971cb25" />
 
