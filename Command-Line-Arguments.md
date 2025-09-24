@@ -24,33 +24,33 @@ This attachment shows a custom welcome image on a typical startup screen for `--
 
 ## Seven Mutually Exclusive Technical Sets
 
-* --all-in-fp16<br>
-* --all-in-fp32
+> --all-in-fp16<br>
+> --all-in-fp32
 
-* --attention-pytorch<br>
-* --attention-quad<br>
-* --attention-split<br>
+> --attention-pytorch<br>
+> --attention-quad<br>
+> --attention-split<br>
 
-* --async-cuda-allocation<br>
-* --disable-async-cuda-allocation<br>
+> --async-cuda-allocation<br>
+> --disable-async-cuda-allocation<br>
 
-* --clip-in-fp8-e4m3fn
-* --clip-in-fp8-e5m2
-* --clip-in-fp16
-* --clip-in-fp32
+> --clip-in-fp8-e4m3fn
+> --clip-in-fp8-e5m2
+> --clip-in-fp16
+> --clip-in-fp32
 
-* --unet-in-fp8-e4m3fn
-* --unet-in-fp8-e5m2
-* --unet-in-bf16
-* --unet-in-fp16
+> --unet-in-fp8-e4m3fn
+> --unet-in-fp8-e5m2
+> --unet-in-bf16
+> --unet-in-fp16
 
-* --vae-in-bf16
-* --vae-in-fp16
-* --vae-in-fp32
+> --vae-in-bf16
+> --vae-in-fp16
+> --vae-in-fp32
 
-* --always-cpu
-* --always-gpu
-* --always-high-vram
-* --always-normal-vram
-* --always-low-vram
-* --always-no-vram
+> --always-cpu
+> --always-gpu
+> --always-high-vram
+> --always-normal-vram
+> --always-low-vram
+> --always-no-vram
