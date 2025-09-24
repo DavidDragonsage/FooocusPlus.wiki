@@ -6,24 +6,26 @@ FooocusPlus has two methods for adjusting the startup configuration, config.txt 
 
 The `FooocusPlus/UserDir/batch_startups` directory has a collection of these startup files, including those for several languages, custom presets (as shown in the attachment above) and technical configurations. As listed below, there are many more options available. The majority of them are used rarely, if ever, so only the most popular are explained.
 
-* --hf-mirror - an alternate location for Hugging Face downloads, for use in East Asia. Set to https://hf-mirror.com/ to activate.
+* --user-dir - this specifies where the user directory is located. It defaults to FooocusPlus/UserDir
 * --output-path - the storage location for generated images. This can also be set with the config.txt "path_outputs" option.
+* --disable-image-log - Prevent writing image logs to the Outputs folder.<br>
+
 * --temp-path - the location for temporary files. Also set by config.txt "temp_path". Command line arguments always take priority.
 * --cache-path - the storage location for the Gradio cache.
 
-
+* --hf-mirror - an alternate source for Hugging Face downloads, for use in East Asia. Set to https://hf-mirror.com/ to activate.
 
 * --in-browser - these two browser related arguments determine whether FooocusPlus will use a user interface
 * --disable-in-browser - either or both of these arguments may be removed in the future
 
 * --disable-attention-upcast
 
-This attachment shows a custom welcome image on a typical startup screen for `--preset Flux1Krea_8GGUF` (as included in run_Flux1Krea8.bat).
+This attachment shows a custom welcome image on a typical startup screen for the `--preset Flux1Krea_8GGUF` argument (as included in run_Flux1Krea8.bat).
 
 <img width="1104" height="959" alt="Flux1Krea Startup Screen" src="https://github.com/user-attachments/assets/c1d66b72-7d0e-4c9b-af1a-3f420971cb25" />
 
 ## Seven Mutually Exclusive Technical Sets
-_all are Boolean selectors: true or false_
+_Only one item in each group can be active._
 
 > --all-in-fp16<br>
 > --all-in-fp32
