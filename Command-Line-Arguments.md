@@ -15,8 +15,8 @@ The `FooocusPlus/UserDir/batch_startups` directory has a collection of these sta
 * --temp-path - the location for temporary files. Also set by config.txt "temp_path". Arguments always take priority.
 * --cache-path - the storage location for the Gradio cache.<br><br>
 
-* --language - set to any of the two letter codes in the [Language Pack Codes](https://github.com/DavidDragonsage/FooocusPlus/wiki/Language-Packs-for-Prompt-Translation#language-pack-codes) table. Defaults to "en".
-* --hf-mirror - an alternate source for Hugging Face downloads, for use in East Asia. Set to https://hf-mirror.com/ to activate.
+* --language - set to any of the two letter codes in the [Language Pack Codes](https://github.com/DavidDragonsage/FooocusPlus/wiki/Language-Packs-for-Prompt-Translation#language-pack-codes) table. Defaults to "en" (US English).
+* --hf-mirror - an alternate source for Hugging Face downloads, for use in East Asia. Set to https://hf-mirror.com/ to activate.<br>
 
 * --in-browser - these two browser related arguments determine whether FooocusPlus will use a user interface
 * --disable-in-browser - either or both of these arguments may be removed in the future
