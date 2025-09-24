@@ -2,7 +2,7 @@
 
 # Startup Batch Files
 
-FooocusPlus has two methods of adjusting the startup configuration, config.txt and command line arguments. The [GPU‐Type, Torch & the Command Line](https://github.com/DavidDragonsage/FooocusPlus/wiki/GPU%E2%80%90Type,-Torch-&-the-Command-Line#command-line-arguments)  Wiki article discusses the basics of command line arguments in FooocusPlus startup batch files.
+FooocusPlus has two methods for adjusting the startup configuration, config.txt and command line arguments. The [GPU‐Type, Torch & the Command Line](https://github.com/DavidDragonsage/FooocusPlus/wiki/GPU%E2%80%90Type,-Torch-&-the-Command-Line#command-line-arguments)  Wiki article discusses the basics of command line arguments in FooocusPlus startup batch files.
 
 The FooocusPlus/UserDir/batch_startups directory has a collection of these startup files, including those for several languages, custom presets (as shown in the attachment above) and technical configurations. As listed below, there are many more options available. The majority of them are used rarely, if ever, so only the most popular are explained.
 
@@ -18,6 +18,9 @@ The FooocusPlus/UserDir/batch_startups directory has a collection of these start
 
 * --disable-attention-upcast
 
+This attachment shows a typical startup screen for "--preset Flux1Krea_8GGUF" (as listed in run_Flux1Krea8.bat).
+
+<img width="1104" height="959" alt="Flux1Krea Startup Screen" src="https://github.com/user-attachments/assets/c1d66b72-7d0e-4c9b-af1a-3f420971cb25" />
 
 ## Seven Mutually Exclusive Technical Sets
 
