@@ -12,6 +12,8 @@ In the illustration above, we see both systems at work. Not only is the whole us
 
 As an option, the user can press the Translate button to immediately convert the prompt to English. This is essential for the use of Wildcards, which are in English and must be inserted into English language text. Typically, the auto-translate function and the Translate button will produce identical results, as they did in this case. This example uses unofficial words for the chorus to the Spanish National Anthem.
 
+Note that on some computers it is necessary to press the Translate button twice to activate it.
+
 ## IMPORTANT: Enter English with an Initial Space!
 
 When the Translation service is activated and you type English text into any of the prompt boxes (including the Negative Prompt and Inpainting prompts), always put an initial space at the front of the text. This will prevent the program trying from to auto-translate English _into English_. The Translate button adds this initial space automatically. And if you use the Translate button with English text marked in this way, it will do a reverse translation - translating English into the selected language.
@@ -30,7 +32,7 @@ The Prompt Translator has three other functions besides translating the prompt t
 
 ## Prompt Translator Enable
 
-By default the Prompt Translator is active if a supported language has been selected. If you would prefer to always prompt in English use the Prompt Translator control - located under the Extras tab as shown below - and deselect it.
+By default the Prompt Translator is active if a supported language has been selected. If you would prefer to always prompt in English use the Prompt Translator control (located under the Extras tab as shown below) and deselect it.
 
 To change this option on a more permanent basis, set the "default_prompt_translator_enable" option in config.txt to "false". If this new option cannot be found, the easiest way to initiate it is to make a copy of UserDir/config.txt (to preserve your current edits, if any) and then delete config.txt. It will be rebuilt automatically the next time you start FooocusPlus.
 
