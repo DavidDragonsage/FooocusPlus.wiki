@@ -4,7 +4,7 @@
 
 FooocusPlus has two methods for adjusting the startup configuration, config.txt and command line arguments. The [GPU‐Type, Torch & the Command Line](https://github.com/DavidDragonsage/FooocusPlus/wiki/GPU%E2%80%90Type,-Torch-&-the-Command-Line#command-line-arguments)  Wiki article discusses the basics of command line arguments in FooocusPlus startup batch files.
 
-The FooocusPlus/UserDir/batch_startups directory has a collection of these startup files, including those for several languages, custom presets (as shown in the attachment above) and technical configurations. As listed below, there are many more options available. The majority of them are used rarely, if ever, so only the most popular are explained.
+The `FooocusPlus/UserDir/batch_startups` directory has a collection of these startup files, including those for several languages, custom presets (as shown in the attachment above) and technical configurations. As listed below, there are many more options available. The majority of them are used rarely, if ever, so only the most popular are explained.
 
 * --hf-mirror - an alternate location for Hugging Face downloads, for use in East Asia. Set to https://hf-mirror.com/ to activate.
 * --output-path - the storage location for generated images. This can also be set with the config.txt "path_outputs" option.
