@@ -6,12 +6,12 @@ FooocusPlus has two methods for adjusting the startup configuration, config.txt 
 
 In cases where the same option is duplicated in both config.txt and the command line arguments, likely the argument method will be removed in the future. Command line arguments can rapidly become overwhelming if several are present in a startup batch file. We will likely continue the trend that started in original Fooocus of moving arguments to config.txt where it makes sense to do so.
 
-The `FooocusPlus/UserDir/batch_startups` directory has a collection of these startup files, including those for several languages, custom presets (as shown in the attachment above) and technical configurations.
+The `FooocusPlus/UserDir/batch_startups` directory has a collection of these startup files, including those for several languages, custom presets (as shown in the attachment above) and technical configurations.<br><br>
 
 
-## Command Line Argument Details
+## Command Line Arguments Detailed
 
-As listed below, there are many more options available. The majority of them are used rarely, if ever, so only the most popular are explained.
+As listed below, there are many more options available. The majority of them are used rarely, if ever, so only the most popular arguments are explained.
 
 * --user-dir - this specifies the location of the user directory. It defaults to `FooocusPlus/UserDir`
 * --config - the location of config.txt. By default it is found in `FooocusPlus/UserDir`
