@@ -4,11 +4,18 @@
 
 FooocusPlus has two methods for adjusting the startup configuration, config.txt and command line arguments. The [GPU‐Type, Torch & the Command Line](https://github.com/DavidDragonsage/FooocusPlus/wiki/GPU%E2%80%90Type,-Torch-&-the-Command-Line#command-line-arguments)  Wiki article discusses the basics of command line arguments in FooocusPlus startup batch files.
 
-The `FooocusPlus/UserDir/batch_startups` directory has a collection of these startup files, including those for several languages, custom presets (as shown in the attachment above) and technical configurations. As listed below, there are many more options available. The majority of them are used rarely, if ever, so only the most popular are explained.
+In cases where the same option is duplicated in both config.txt and the command line arguments, likely the argument method will be removed in the future. Command line arguments can rapidly become overwhelming if several are present. We will likely continue the trend that started in original Fooocus of moving arguments to config.txt where it makes sense to do so.
 
-* --user-dir - this specifies location of the user directory. It defaults to `FooocusPlus/UserDir`
+The `FooocusPlus/UserDir/batch_startups` directory has a collection of these startup files, including those for several languages, custom presets (as shown in the attachment above) and technical configurations.
+
+
+## Command Line Argument Details
+
+As listed below, there are many more options available. The majority of them are used rarely, if ever, so only the most popular are explained.
+
+* --user-dir - this specifies the location of the user directory. It defaults to `FooocusPlus/UserDir`
 * --config - the location of config.txt. By default it is found in `FooocusPlus/UserDir`
-* --models-root - the primary location of generative models. Typically set by the config.txt "path_models_root" option.
+* --models-root - the primary location for generative AI models. Typically set by the config.txt "path_models_root" option.
 * --output-path - the storage location for generated images. This can also be set with the config.txt "path_outputs" option.
 * --disable-image-log - Prevent writing image logs to the Outputs folder.<br><br>
 
@@ -29,7 +36,7 @@ This attachment shows a custom welcome image on a typical startup screen for the
 * --disable-in-browser - either or both of these browser arguments may be removed in the future
 * --disable-attention-upcast
 
-This attachment demonstrates the Portuguese user interface, activated by the `--language pt` (included in run_FooocusPlus_Português.bat).
+This attachment demonstrates the Portuguese user interface, activated by the `--language pt` argument (included in run_FooocusPlus_Português.bat).
 
 <img width="1108" height="971" alt="Portuguese User Interface" src="https://github.com/user-attachments/assets/6ea182fa-d29d-4163-9ef5-c083bcec1b4b" />
 
