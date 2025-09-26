@@ -3,11 +3,11 @@
 
 # What is a Wildcard?
 
-Wildcards are text files used by FooocusPlus to add randomness to a prompt. The example above shows the contents of the handheld Wildcard. Each line in a Wildcard file represents a possible entry that will be inserted at random. Wildcards are placed into the prompt by surrounding the Wildcard name with two underscores on either side. For example:
+Wildcards are text files used by FooocusPlus to add randomness to a prompt. The example above shows the contents of the handheld Wildcard. Each line in a wildcard file represents a possible entry that will be inserted at random. Wildcards are placed into the prompt by surrounding the wildcard name with two underscores on either side. For example:
 
 > The Empress holds a small **\_\_handheld\_\_** delicately in her hand while looking over the balcony.
 
-During the generation process a random line from the **handheld** Wildcard will be inserted into the prompt, for example:
+During the generation process a random line from the **handheld** wildcard will be inserted into the prompt, for example:
 
 > The Empress holds a small **musical instrument** delicately in her hand while looking over the balcony.
 
@@ -15,13 +15,13 @@ During the generation process a random line from the **handheld** Wildcard will 
 
 ## The FooocusPlus Wildcard Display
 
-As shown in the attachment above, FooocusPlus displays all available Wildcards in the Wildcard accordion panel. If you select a particular Wildcard - "handheld" in this case - it inserts it into the prompt and also displays all its possible entries in the Wildcard Contents panel.
+As shown in the attachment above, FooocusPlus displays all available wildcards in the Wildcard accordion panel. If you select a particular wildcard - "handheld" in this case - it inserts it into the prompt and also displays all its possible entries in the Wildcard Contents panel.
 
-If you are running FooocusPlus in an alternative language, it interprets the names of the Wildcards and their contents, as shown in Hindi below.
+If you are running FooocusPlus in an alternative language, it interprets the names of the wildcards and their contents, as shown in Hindi below.
 
 ### Important Note: Wildcards Must be Used with English Text
 
-If you are working in an alternate language, the prompt should be translated into English before inserting the Wildcards. If you try to insert Wildcards into non-English text the Wildcard name will simply be translated and not processed as a Wildcard.
+If you are working in an alternate language, the prompt should be translated into English before inserting the wildcards. If you try to insert wildcards into non-English text the wildcard name will simply be translated and it will not be processed as a wildcard.
 
 <img width="1514" height="578" alt="Language wildcard translations in Hindi" src="https://github.com/user-attachments/assets/51cd30c9-dc08-4e74-8f6f-35bd8b43d24c" />
 
