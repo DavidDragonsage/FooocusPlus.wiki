@@ -16,11 +16,10 @@ As listed below, there are many more options available. The majority of them are
 * --user-dir - this specifies the location of the user directory. It defaults to `FooocusPlus/UserDir`
 * --config - the location of config.txt. By default it is found in `FooocusPlus/UserDir`
 * --models-root - the primary location for generative AI models. Typically set by the config.txt "path_models_root" option.
-* --output-path - the storage location for generated images. This can also be set with the config.txt "path_outputs" option.
-* --disable-image-log - Prevent writing image logs to the Outputs folder.<br><br>
-
 * --temp-path - the location for temporary files. Also set by config.txt "temp_path". Arguments always take priority.
-* --cache-path - the storage location for the Gradio cache.<br><br>
+* --output-path - the storage location for generated images. This can also be set with the config.txt "path_outputs" option.
+* --disable-image-log - Prevent writing image logs to the Outputs folder.
+* --disable-metadata - do not save metadata info. to images. Also set by config.txt "default_save_metadata_to_images"<br><br>
 
 * --language - set to any of the two letter codes in the [Language Pack Codes](https://github.com/DavidDragonsage/FooocusPlus/wiki/Language-Packs-for-Prompt-Translation#language-pack-codes) table. Defaults to "en" (US English).
 * --hf-mirror - an alternate source for Hugging Face downloads, for use in East Asia. Set to https://hf-mirror.com/ to activate.<br><br>
