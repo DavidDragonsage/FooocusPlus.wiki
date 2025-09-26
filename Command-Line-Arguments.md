@@ -35,6 +35,7 @@ This attachment shows a custom welcome image on a typical startup screen for the
 * --disable-in-browser - either or both of these browser arguments may be removed in the future<br><br>
 
 * --disable-attention-upcast - reduces stability during attention calculations. Only used for debugging.
+* --disable_server_info - used with external images in ldm_patched, function unknown
 
 This attachment demonstrates the Portuguese user interface, activated by the `--language pt` argument (included in run_FooocusPlus_Português.bat).
 
