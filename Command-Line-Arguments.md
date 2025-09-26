@@ -35,6 +35,7 @@ This attachment shows a custom welcome image on a typical startup screen for the
 * --disable-in-browser - either or both of these browser arguments may be removed in the future<br><br>
 
 * --disable-attention-upcast - reduces stability during attention calculations. Only used for debugging.
+* --disable-ipex-hijack - an option used with Intel XPUs.
 * --disable_server_info - used with external images in ldm_patched, function unknown.
 * --disable-xformers - disable the xformers library for debugging purposes. Rarely used.
 * --pytorch-deterministic, produces identical results but somewhat reduces image generation speed.
