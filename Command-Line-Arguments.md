@@ -24,12 +24,19 @@ As listed below, there are many more options available. The majority of them are
 * --language - set to any of the two letter codes in the [Language Pack Codes](https://github.com/DavidDragonsage/FooocusPlus/wiki/Language-Packs-for-Prompt-Translation#language-pack-codes) table. Defaults to "en" (US English).
 * --hf-mirror - an alternate source for Hugging Face downloads, for use in East Asia. Set to https://hf-mirror.com/ to activate.<br><br>
 
+* --preset - start FooocusPlus with a specific preset.
+* --disable-preset-selection - do not allow presets to be changed in the user interface (UI).
+* --always-download-new-model - allow presets to download new models when required.
+* --disable-preset-download - prevent presets from downloading new models.<br><br>
 
 This attachment shows a custom welcome image on a typical startup screen for the `--preset Flux1Krea_8GGUF` argument (as included in run_Flux1Krea8.bat).
 
 <img width="1104" height="959" alt="Flux1Krea Startup Screen" src="https://github.com/user-attachments/assets/c1d66b72-7d0e-4c9b-af1a-3f420971cb25" />
 
 ## Technical Arguments
+
+* --always-offload-from-vram - unload VRAM whenever possible. May be necessary for video interfaces with limited video memory.
+* --disable-offload-from-vram - operate in Smart Memory mode: VRAM will be unloaded only when necessary<br><br>
 
 * --gpu-type - overrides automatic detection of the video interface. See [GPU Type](https://github.com/DavidDragonsage/FooocusPlus/wiki/GPU%E2%80%90Type,-Torch-&-the-Command-Line#the-gpu-type) for details
 * --gpu-device-id - sets the device ID if you have more than one NVIDIA GPU
@@ -38,12 +45,18 @@ This attachment shows a custom welcome image on a typical startup screen for the
 * --in-browser - these two browser related arguments determine whether FooocusPlus will use a user interface
 * --disable-in-browser - either or both of these browser arguments may be removed in the future<br><br>
 
+
+
 * --disable-attention-upcast - reduces stability during attention calculations. Only used for debugging.
 * --disable-ipex-hijack - an option used with Intel XPUs.
 * --disable_server_info - used with external images in ldm_patched, function unknown.
 * --disable-xformers - disable the xformers library for debugging purposes. Rarely used.
 * --pytorch-deterministic, produces identical results but somewhat reduces image generation speed.
 * --vae-in-cpu - reduces VRAM usage but significantly slows down image generation<br><br>
+
+* --dev - use the developer branch, if available.
+* --disable-comfyd - do not auto-start the Comfy server at launch
+* --preview-option - 
 
 This attachment demonstrates the Portuguese user interface, activated by the `--language pt` argument (included in run_FooocusPlus_Português.bat).
 
