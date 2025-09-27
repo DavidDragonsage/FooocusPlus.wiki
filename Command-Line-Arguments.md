@@ -31,6 +31,10 @@ This attachment shows a custom welcome image on a typical startup screen for the
 
 ## Technical Arguments
 
+* --gpu-type - overrides automatic detection of the video interface. See [GPU Type](https://github.com/DavidDragonsage/FooocusPlus/wiki/GPU%E2%80%90Type,-Torch-&-the-Command-Line#the-gpu-type) for details
+* --gpu-device-id - sets the device ID if you have more than one NVIDIA GPU
+* --directml - specifies the device ID for DirectML compatible GPUs, if you have more than one
+
 * --in-browser - these two browser related arguments determine whether FooocusPlus will use a user interface
 * --disable-in-browser - either or both of these browser arguments may be removed in the future<br><br>
 
