@@ -13,10 +13,10 @@ In FooocusPlus, the Torchruntime program library analyzes the GPU and the comput
 
 While the built-in Torchruntime module generally makes an optimal setup for Torch and its related components, there may be times when a manual override is desireable or necessary. The GPU-Type command line argument gives FooocusPlus users this ability, as follows:
 
-* "amd64" uses Torch version "2.2.2"
+* "amd64" uses Torch version "2.3.1"
 * "cu124" uses Torch 2.4.1+cu124
 * "cu128" uses Torch 2.7.1+cu128
-* "directml" uses Torch version "2.2.2" (the same as "amd64")
+* "directml" uses Torch version "2.4.1"
 * "rocm5.2" uses Torch 1.13.1
 * "rocm5.7" uses Torch 2.3.1
 
