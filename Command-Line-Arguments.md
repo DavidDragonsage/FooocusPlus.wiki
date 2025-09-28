@@ -37,7 +37,7 @@ This attachment shows a custom welcome image on a typical startup screen for the
 
 ## Technical Arguments
 
-* --always-offload-from-vram - unload VRAM whenever possible. May be necessary for video interfaces with limited video memory.
+* --always-offload-from-vram - unload VRAM whenever possible. May be needed if there is limited video memory (VRAM).
 * --disable-offload-from-vram - operate in Smart Memory mode: VRAM will be unloaded only when necessary<br><br>
 
 * --gpu-type - overrides automatic detection of the video interface. See [GPU Type](https://github.com/DavidDragonsage/FooocusPlus/wiki/GPU%E2%80%90Type,-Torch-&-the-Command-Line#the-gpu-type) for details
