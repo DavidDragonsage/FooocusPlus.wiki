@@ -29,6 +29,8 @@ As listed below, there are many more options available. The majority of them are
 * --always-download-new-model - allow presets to download new models when required.
 * --disable-preset-download - prevent presets from downloading new models.<br><br>
 
+* --theme - launch FooocusPlus with a light or dark theme. Defaults to dark.<br><br>
+
 This attachment shows a custom welcome image on a typical startup screen for the `--preset Flux1Krea_8GGUF` argument (as included in run_Flux1Krea8.bat).
 
 <img width="1104" height="959" alt="Flux1Krea Startup Screen" src="https://github.com/user-attachments/assets/c1d66b72-7d0e-4c9b-af1a-3f420971cb25" />
@@ -42,21 +44,18 @@ This attachment shows a custom welcome image on a typical startup screen for the
 * --gpu-device-id - sets the device ID if you have more than one NVIDIA GPU
 * --directml - specifies the device ID for DirectML compatible GPUs, if you have more than one<br><br>
 
-* --in-browser - these two browser related arguments determine whether FooocusPlus will use a user interface
-* --disable-in-browser - either or both of these browser arguments may be removed in the future<br><br>
-
-
-
 * --disable-attention-upcast - reduces stability during attention calculations. Only used for debugging.
-* --disable-ipex-hijack - an option used with Intel XPUs.
+* --disable-ipex-hijack - an option used with some Intel XPUs.
 * --disable_server_info - used with external images in ldm_patched, function unknown.
 * --disable-xformers - disable the xformers library for debugging purposes. Rarely used.
 * --pytorch-deterministic, produces identical results but somewhat reduces image generation speed.
-* --vae-in-cpu - reduces VRAM usage but significantly slows down image generation<br><br>
+* --vae-in-cpu - reduces VRAM usage but significantly slows down image generation.<br><br>
 
-* --dev - use the developer branch, if available.
-* --disable-comfyd - do not auto-start the Comfy server at launch
-* --preview-option - 
+* --dev - use the developer branch, if available. FooocusPlus typically does not deploy a developer branch.
+* --disable-comfyd - do not auto-start the Comfy server at launch.
+* --in-browser - these two browser related arguments determine whether FooocusPlus will use a user interface.
+* --disable-in-browser - either or both of these browser arguments may be removed in the future.
+* --rebuild-hash-cache - generates missing model and LoRA hashes. This is normally an automatic function.<br><br>
 
 This attachment demonstrates the Portuguese user interface, activated by the `--language pt` argument (included in run_FooocusPlus_Português.bat).
 
