@@ -40,4 +40,6 @@ In this example, the command line argument, "--language en", configures FooocusP
 
 In this example, the gpu-type is set for "cu124", which uses Torch 2.4.1. This file is available as run_FooocusPlus_cu124.bat in the FooocusPlus/UserDir/batch_startups directory. It needs to be copied  to the FooocusPlus directory to run it.
 
+This article lists all available [Command Line Arguments](https://github.com/DavidDragonsage/FooocusPlus/wiki/Command-Line-Arguments).
+
 <img width="921" height="506" alt="GPU-Type Batch Folder" src="https://github.com/user-attachments/assets/3b145035-2c55-4192-84de-b42ddfa9b5df" />
