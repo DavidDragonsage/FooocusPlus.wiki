@@ -22,8 +22,6 @@ Regardless of which category a language falls into, the FooocusPlus developers w
 
 The image above depicts a portion of en_master.json, the basic startup file for languages that currently do not have any localization files. The column on the left represents the keywords as they actually exist in the UI. The second column represents the translation. Note that all languages, including English, are actually translated from the keywords to the translation. And even in English, there are a few differences between the two.
 
-For example, the "Use via API" row (line 624 above) is translated to "", i.e. to nothing. This is a way to suppress messages that are built-in to the UI but are not actually true. In this case FooocusPlus is intentionally not available via an API (connectivity to another program) so the UI should not advertise that this is the case.
-
 When building or editing a localization file, always use the second column as the source for translation, _not_ the original keywords in the first column!
 
 ### Other characteristics to note
