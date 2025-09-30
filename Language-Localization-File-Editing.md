@@ -10,9 +10,9 @@ Unlike the Prompt Translator, a localization file reaches a much higher standard
 
 For any given language, the degree of effort required is variable. These were examples at the time this article was first written:
 
-1. The French and Simplified Chinese localization files already exist in FooocusPlus but need updating for changes and expansions to the UI
+1. The Simplified Chinese localization file already exists in FooocusPlus but need updating for changes and expansions to the UI
 2. There are several localization files available for original Fooocus that were never used but could be expanded for FooocusPlus - German for example.
-3. And for Hindi and many other languages that are supported by Argos Translate, there are no localization files at all
+3. And for Hindi and many other languages that are supported by Argos Translate, there currently there are no localization files at all
 
 Regardless of which category a language falls into, the FooocusPlus developers will ensure that an up-to-date localization template is available for a language volunteer to work with. It is best to save this work file to UserDir/user_language where it will override the current master file, if any.
 
@@ -20,9 +20,9 @@ Regardless of which category a language falls into, the FooocusPlus developers w
 
 ## A Look at a Localization File
 
-The image above depicts a portion of en_master.json, the basic startup file for languages that currently do not have any localization files. The column on the left represents the keywords as they actually exist in the UI. The second column represents the translation. Note that all languages, including English, are actually translated from the keywords to the translation. And even in English, there are a few differences between the two.
+The image above depicts a portion of en_master.json, the basic startup file for languages that currently do not have any localization files. The column on the left represents the keywords as they actually exist in the UI. The second column represents the translation. Note that all languages, including English, are actually translated from the keywords to the translation. And even in English, there are a few differences between the two. For example, Line 624 above shows that "Use Via API" is not translated because this feature is not available and is therefore made invisible.
 
-When building or editing a localization file, always use the second column as the source for translation, _not_ the original keywords in the first column!
+**IMPORTANT NOTE:** When building or editing a localization file, _always use the second column as the source for translation,_ _not_ the original keywords in the first column!
 
 ### Other characteristics to note
 
@@ -32,17 +32,17 @@ When building or editing a localization file, always use the second column as th
 4. When quotations are included within text, they are preceded by a backslash **\\"**  In the example, \\"Fooocus"\ illustrates this point.
 5. While different languages use different amounts of words to express meaning, the translation should be as concise as possible.
 
-<img width="1139" height="314" alt="Language - the supported language" src="https://github.com/user-attachments/assets/1ad3729f-eb8e-410a-bfd7-28befa873928" />
+<img width="1062" height="314" alt="Language - Partial Translation" src="https://github.com/user-attachments/assets/fd00fcf6-927d-4ba7-ac8a-1ab808100a61" />
 
 ## A Working Localization File
 
-The attachment above could be an example of a localization file that someone is working on. In this case no translated words appear because the translator started at the beginning of the file - which is usually the way I work on preliminary versions. However, note that "Use via API" is not visible at the bottom of the window. This indicates that there are no errors in the localization file, it is working properly.
+The attachment above could be an example of a localization file that someone is working on. The fact that some words appear in the translated language show that there are no errors in the localization file, it is working properly.
 
-<img width="1034" height="323" alt="Language - Failed Localization" src="https://github.com/user-attachments/assets/cc184e3a-6a43-42c8-a409-02bb57ce48bd" />
+<img width="832" height="238" alt="Language - Failed Localization" src="https://github.com/user-attachments/assets/49c0cf19-66cd-4c1c-9ced-73f4e302e58f" />
 
 ## What to Do When Localization Fails
 
-In contrast, this attachment is the result of a localization file with at least one error, typically a missing quotation mark or comma at the end of a line. If even just one error exists in the file it will revert to the raw untranslated UI, and so the "Use via API" message appears at the bottom of the window.
+In contrast, this attachment is the result of a localization file with at least one error, typically a missing quotation mark or comma at the end of a line. If even just one error exists in the file it will revert to the raw untranslated UI, and so the "Type the main prompt here or paste parameters" message appears at the bottom of the window, instead of the extended message starting with "Type your prompt in the supported language or English".
 
 The console will show the line at fault:
 
