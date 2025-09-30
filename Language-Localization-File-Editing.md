@@ -42,9 +42,9 @@ The attachment above could be an example of a localization file that someone is 
 
 ## What to Do When Localization Fails
 
-In contrast, this attachment is the result of a localization file with at least one error, typically a missing quotation mark or comma at the end of a line. If even just one error exists in the file it will revert to the raw untranslated UI, and so the "Type the main prompt here or paste parameters" message appears at the bottom of the window, instead of the extended message starting with "Type your prompt in the supported language or English".
+In contrast, this attachment is the result of a localization file with at least one error, typically a missing quotation mark or comma at the end of a line. If even just one error exists in the file it will revert to the raw untranslated UI, and so the "Type the main prompt here or paste parameters" message appears in the prompt box, instead of the extended message starting with "Type your prompt in the supported language or English".
 
-The console will show the line at fault:
+The console window will show the line at fault:
 
 `[UI]初始化用户界面.`
 `Expecting ',' delimiter: line 18 column 22 (char 1328)`
