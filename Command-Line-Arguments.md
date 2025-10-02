@@ -16,7 +16,7 @@ As listed below, there are many more options available. The majority of them are
 * --user-dir - this specifies the location of the user directory. It defaults to `FooocusPlus/UserDir`
 * --config - the location of config.txt. By default it is found in `FooocusPlus/UserDir`
 * --models-root - the primary location for generative AI models. Typically set by the config.txt "path_models_root" option.
-* --temp-path - the location for temporary files. Also set by config.txt "temp_path". Arguments always take priority.
+* --temp-path - the location for temporary image files. Also set by config.txt "temp_path". Arguments always take priority.
 * --output-path - the storage location for generated images. This can also be set with the config.txt "path_outputs" option.
 * --disable-metadata - do not save metadata info. to images. Also set by config.txt "default_save_metadata_to_images"<br><br>
 
