@@ -47,7 +47,7 @@ This attachment shows a custom welcome image on a typical startup screen for the
 * --disable-ipex-hijack - an option used with some Intel XPUs.
 * --disable_server_info - used with external images in ldm_patched, function unknown.
 * --disable-xformers - disable the xformers library for debugging purposes. Rarely used.
-* --pytorch-deterministic - produces identical results but somewhat reduces image generation speed.
+* --pytorch-deterministic - can produce identical results but reduces image generation speed.
 * --vae-in-cpu - reduces VRAM usage but significantly slows down image generation.<br><br>
 
 * --dev - use the developer branch, if available. FooocusPlus typically does not deploy a developer branch.
