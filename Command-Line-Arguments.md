@@ -37,17 +37,17 @@ This attachment shows a custom welcome image on a typical startup screen for the
 ## Technical Arguments
 
 * --always-offload-from-vram - unload video memory (VRAM) whenever possible. May be needed if there is limited VRAM.
-* --disable-offload-from-vram - operate in Smart Memory mode: VRAM will be unloaded only when necessary<br><br>
+* --disable-offload-from-vram - operate in Smart Memory mode: VRAM will be unloaded only when necessary.<br><br>
 
-* --gpu-type - overrides automatic detection of the video interface. See [GPU Type](https://github.com/DavidDragonsage/FooocusPlus/wiki/GPU%E2%80%90Type,-Torch-&-the-Command-Line#the-gpu-type) for details
-* --gpu-device-id - sets the device ID if you have more than one NVIDIA GPU
-* --directml - specifies the device ID for DirectML compatible GPUs, if you have more than one<br><br>
+* --gpu-type - overrides automatic detection of the video interface. See [GPU Type](https://github.com/DavidDragonsage/FooocusPlus/wiki/GPU%E2%80%90Type,-Torch-&-the-Command-Line#the-gpu-type) for details.
+* --gpu-device-id - sets the device ID if you have more than one NVIDIA GPU.
+* --directml - specifies the device ID for DirectML compatible GPUs, if you have more than one.<br><br>
 
 * --disable-attention-upcast - reduces stability during attention calculations. Only used for debugging.
 * --disable-ipex-hijack - an option used with some Intel XPUs.
 * --disable_server_info - used with external images in ldm_patched, function unknown.
 * --disable-xformers - disable the xformers library for debugging purposes. Rarely used.
-* --pytorch-deterministic, produces identical results but somewhat reduces image generation speed.
+* --pytorch-deterministic - produces identical results but somewhat reduces image generation speed.
 * --vae-in-cpu - reduces VRAM usage but significantly slows down image generation.<br><br>
 
 * --dev - use the developer branch, if available. FooocusPlus typically does not deploy a developer branch.
