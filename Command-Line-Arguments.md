@@ -51,7 +51,7 @@ This attachment shows a custom welcome image on a typical startup screen for the
 * --vae-in-cpu - reduces VRAM usage but significantly slows down image generation.<br><br>
 
 * --dev - use the developer branch, if available. FooocusPlus typically does not deploy a developer branch.
-* --disable-comfyd - do not auto-start the Comfy server at launch.
+* --disable-comfyd - prevent FooocusPlus from using Comfy.
 * --in-browser - these two browser related arguments determine whether FooocusPlus will use a user interface.
 * --disable-in-browser - either or both of these browser arguments may be removed in the future.
 * --rebuild-hash-cache - generates missing model and LoRA hashes. This is normally an automatic function.<br><br>
