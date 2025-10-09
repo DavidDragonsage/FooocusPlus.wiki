@@ -14,7 +14,9 @@ This rather non-intuitive path can be changed using the --temp_path [Command Lin
 ## Temporary File Cleanup
 In the case of original Fooocus and earlier versions of FooocusPlus, the contents of this temporary directory was cleared automatically during program startup. This is necessary, otherwise your boot drive could be overrun by perhaps hundreds of large temporary files. But if a crash to desktop occurred and you restarted Fooocus then all those temporary images were gone.
 
-Instead, FooocusPlus clears out the temporary files only at the start of each generative cycle - not when you are trying to restart after a crash. This increases program efficiency and stability, especially when boot drive space is limited as it is for many people, including myself. But it is important that the user _recover those images as soon as possible,_ as shown below.
+Instead, FooocusPlus clears out the temporary files only at the start of each generative cycle - not when you are trying to restart after the excitement of a crash. This increases program efficiency and stability, especially when boot drive space is limited as it is for many people, including myself.
+
+But it is important that the user _recover those images as soon as possible,_ as shown below.
 
 <img width="606" height="529" alt="Recover Images" src="https://github.com/user-attachments/assets/c7d27d32-9de5-4ee1-939b-ebcdd95e43ca" />
 
