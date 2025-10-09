@@ -42,6 +42,13 @@ The versioning system is tracked in the [FooocusPlus log](https://github.com/Dav
 
 <img width="510" height="274" alt="System Information" src="https://github.com/user-attachments/assets/0c3f7a3a-4ceb-4c05-90c6-724ef5b5a19d" />
 
+## Updating Messages
+
+When an automatic updates occur there are status messages, both in the console window and the user interface. While the log holds complete information on the update, these update messages provide a one line summary of the changes, as shown in the somewhat fictitious example below:
+
+<img width="820" height="505" alt="Update Info" src="https://github.com/user-attachments/assets/a8032cbb-c549-40e4-8018-71c54a243c69" />
+
+
 ## What if Automatic Updating Fails?
 
 There may be times when for reason or another, FooocusPlus cannot auto-update and fails with an error. If this happens try restarting the program and see if if fails again. If there is still a failure, it is worth opening a Bug Report in the [Issues section](https://github.com/DavidDragonsage/FooocusPlus/issues) or if you are a Facebook user, visit the [Pure Fooocus](https://www.facebook.com/groups/fooocus) group.
