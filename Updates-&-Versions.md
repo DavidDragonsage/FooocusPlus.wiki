@@ -46,7 +46,8 @@ The versioning system is tracked in the [FooocusPlus log](https://github.com/Dav
 
 When an automatic updates occur there are status messages, both in the console window and the user interface. While the log holds complete information on the update, these multilingual update messages provide a one line summary of the changes, as shown in the somewhat fictitious example below:
 
-<img width="820" height="505" alt="Update Info" src="https://github.com/user-attachments/assets/a8032cbb-c549-40e4-8018-71c54a243c69" />
+<img width="812" height="536" alt="Update Info" src="https://github.com/user-attachments/assets/b48d4e89-8086-4aa0-a007-c40edf98457f" />
+<img width="634" height="198" alt="Update Console Info" src="https://github.com/user-attachments/assets/46ed9cfd-45b7-407e-8d08-07e27ba65db5" />
 
 
 ## What if Automatic Updating Fails?
