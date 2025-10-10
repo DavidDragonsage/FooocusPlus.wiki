@@ -4,7 +4,7 @@
 
 I think that most Fooocus users have encountered the loss of perfectly good images that were seen in preview but due to a software bug or a hardware problem those images were never saved. It is also possible to lose images due to human error. Fortunately those preview images actually are available in a temporary directory and they can be easily recovered.
 
-In Windows, by default the FooocusPlus temporary images are located in the Users directory located in the root of the boot or system drive, typically the C: drive. In my case the user name is "buyer" and this is the full path to the temporary files:
+In Windows, by default the FooocusPlus temporary images are found in the Users directory located in the root of the boot or system drive, typically the C: drive. In my case the user name is "buyer" and this is the full path to the temporary files:
 `C:\Users\buyer\AppData\Local\Temp\fooocusplus`
 
 This rather non-intuitive path can be changed using the --temp_path [Command Line Argument](https://github.com/DavidDragonsage/FooocusPlus/wiki/Command-Line-Arguments) or with the "temp_path" config.txt option. Wherever the temporary directory may be located, the image below shows a typical folder listing after FooocusPlus has generated a batch of images.
