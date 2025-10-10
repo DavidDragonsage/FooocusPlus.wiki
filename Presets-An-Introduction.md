@@ -1,5 +1,4 @@
-
-![Preset Selectors](https://github.com/user-attachments/assets/e32941a5-d1ba-4e6c-ad2f-6ae74014f07e)
+<img width="890" height="243" alt="Preset Selectors" src="https://github.com/user-attachments/assets/9474ec44-2553-44d7-a3c1-642188b87f62" />
 
 # The Power of Presets
 
