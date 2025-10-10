@@ -1,4 +1,4 @@
-<img width="920" height="231" alt="Startup Batch File - Flux1Krea8" src="https://github.com/user-attachments/assets/d9c8ae93-bea4-41b1-9580-878d2020521a" />
+<img width="890" height="223" alt="Startup Batch File - Flux1Krea8" src="https://github.com/user-attachments/assets/299f97f2-a861-492f-aa0b-6a913555be7b" />
 
 # Startup Batch Files
 
@@ -32,7 +32,7 @@ As listed below, there are many more options available. The majority of them are
 
 This attachment shows a custom welcome image on a typical startup screen for the `--preset Flux1Krea_8GGUF` argument (as included in run_Flux1Krea8.bat).
 
-<img width="1104" height="959" alt="Flux1Krea Startup Screen" src="https://github.com/user-attachments/assets/c1d66b72-7d0e-4c9b-af1a-3f420971cb25" />
+<img width="890" height="773" alt="Flux1Krea Startup Screen" src="https://github.com/user-attachments/assets/90d61b68-7ae5-49b5-82dc-a398ebe2d8a0" />
 
 ## Technical Arguments
 
@@ -58,7 +58,7 @@ This attachment shows a custom welcome image on a typical startup screen for the
 
 This attachment demonstrates the Portuguese user interface, activated by the `--language pt` argument (included in run_FooocusPlus_Português.bat).
 
-<img width="1108" height="971" alt="Portuguese User Interface" src="https://github.com/user-attachments/assets/6ea182fa-d29d-4163-9ef5-c083bcec1b4b" />
+<img width="890" height="780" alt="Portuguese User Interface" src="https://github.com/user-attachments/assets/5dc6a88c-4ee5-456a-9b80-2be1672eb781" />
 
 ## Seven Mutually Exclusive Technical Sets
 _Only one item in each group can be active._
