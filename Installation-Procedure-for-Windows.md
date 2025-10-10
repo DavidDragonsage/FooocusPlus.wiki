@@ -1,5 +1,4 @@
-
-![FooocusPlus1 0 0-Default Startup](https://github.com/user-attachments/assets/594bd869-06a6-46c4-818b-3bc65838add5)
+<img width="890" height="659" alt="FooocusPlus1 0 0-Default Startup" src="https://github.com/user-attachments/assets/c76def90-b933-475f-b717-e37c7516b12f" />
 
 # Installing FooocusPlus
 
@@ -22,13 +21,13 @@ If you were using a pre-release or Beta version of FooocusPlus, please be sure t
 
 2. Next, extract the _program archive_ to create a FooocusPlus folder in the root of the drive, E:\ for example. The FooocusPlus folder will contain the FooocusPlusAI folder, the UserDir folder and two batch files, as shown below.
 
-![FooocusPlus Folder Structure](https://github.com/user-attachments/assets/11806178-37d8-4f18-8918-9a624342d49d)
+<img width="890" height="285" alt="FooocusPlus Folder Structure" src="https://github.com/user-attachments/assets/ed38919d-0d3e-43b0-89bb-d9240969c531" />
 
 3. Next, extract the _python_embedded_ library archive into the FooocusPlus folder.
 
 4. Next, extract the _Support Pack_ to the FooocusPlus folder. These files will be added to the UserDir\models subfolder, as shown below.
 
-![Extracting the Support Pack](https://github.com/user-attachments/assets/e13ff5b4-4702-4ae9-a0c3-363a2b43760c)
+<img width="890" height="677" alt="Extracting the Support Pack" src="https://github.com/user-attachments/assets/1f3e7a5b-7d3c-4b06-a011-dc48b56889bd" />
 
 5. If you decided to download the _Tiny Pack_ or _Schnell Pack_, extract them to the FooocusPlus folder. Their contents will be added to the UserDir\models subfolder.
 
@@ -40,5 +39,4 @@ Language and optional preset startup files are available in the FooocusPlus\User
 
 The last attachment shows the installation of the customized Torch files the first time that _run_FooocusPlus.bat_ is executed. There will be a delay of at least a minute between the "Installing collected packages: torch, torchvision, torchaudio" and the "Successfully installed" console messages.
 
-![Successful Install Torch 2 7 1cu128](https://github.com/user-attachments/assets/766d9c4b-89ad-478f-b993-784d073b5e29)
-
+<img width="890" height="528" alt="Installing Torch" src="https://github.com/user-attachments/assets/f92a8fb0-fcb2-41b3-8b83-303e4eb0aee1" />
