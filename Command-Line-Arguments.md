@@ -8,6 +8,9 @@ In cases where the same option is duplicated in both config.txt and the command 
 
 The `FooocusPlus/UserDir/batch_startups` directory has a collection of these startup files, including those for several languages, custom presets (as shown in the attachment above) and technical configurations.<br><br>
 
+This attachment shows a custom welcome image on a typical startup screen for the --preset Flux1Krea_8GGUF argument (as included in run_Flux1Krea8.bat).
+
+<img width="890" height="773" alt="Flux1Krea Startup Screen" src="https://github.com/user-attachments/assets/3181e040-7992-4810-8803-493cf843f794" />
 
 ## Command Line Arguments Detailed
 
@@ -30,9 +33,9 @@ As listed below, there are many more options available. The majority of them are
 
 * --theme - launch FooocusPlus with a light or dark theme. Defaults to dark.<br><br>
 
-This attachment shows a custom welcome image on a typical startup screen for the `--preset Flux1Krea_8GGUF` argument (as included in run_Flux1Krea8.bat).
+The attachment below show the startup batch file for the Portuguese language, which includes the `--language pt` argument.
 
-<img width="890" height="773" alt="Flux1Krea Startup Screen" src="https://github.com/user-attachments/assets/90d61b68-7ae5-49b5-82dc-a398ebe2d8a0" />
+<img width="890" height="211" alt="Startup Batch File - Portuguese" src="https://github.com/user-attachments/assets/b76095d1-3121-463d-b46f-61222df9f7f4" />
 
 ## Technical Arguments
 
@@ -58,7 +61,7 @@ This attachment shows a custom welcome image on a typical startup screen for the
 
 This attachment demonstrates the Portuguese user interface, activated by the `--language pt` argument (included in run_FooocusPlus_Português.bat).
 
-<img width="890" height="780" alt="Portuguese User Interface" src="https://github.com/user-attachments/assets/5dc6a88c-4ee5-456a-9b80-2be1672eb781" />
+<img width="890" height="780" alt="Portuguese User Interface" src="https://github.com/user-attachments/assets/8616eb53-5007-4568-95b2-ad9113eb8bb1" />
 
 ## Seven Mutually Exclusive Technical Sets
 _Only one item in each group can be active._
