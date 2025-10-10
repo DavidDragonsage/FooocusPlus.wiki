@@ -9,7 +9,7 @@ In Windows, by default the FooocusPlus temporary images are located in the Users
 
 This rather non-intuitive path can be changed using the --temp_path [Command Line Argument](https://github.com/DavidDragonsage/FooocusPlus/wiki/Command-Line-Arguments) or with the "temp_path" config.txt option. Wherever the temporary directory may be located, the image below shows a typical folder listing after FooocusPlus has generated a batch of images.
 
-<img width="858" height="608" alt="FooocusPlus temp directory" src="https://github.com/user-attachments/assets/9709ef5b-5bca-4caf-98f1-78c86d104a0d" />
+<img width="890" height="631" alt="FooocusPlus temp directory" src="https://github.com/user-attachments/assets/c147b921-b2b6-432b-91d5-258690bea89c" />
 
 ## Temporary File Cleanup
 In the case of original Fooocus and earlier versions of FooocusPlus, the contents of this temporary directory was cleared automatically during program startup. This is necessary, otherwise your boot drive could be overrun by perhaps hundreds of large temporary files. But if a crash to desktop occurred and you restarted Fooocus then all those temporary images were gone.
