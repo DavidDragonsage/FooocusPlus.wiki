@@ -16,7 +16,5 @@ When ready, simply press Generate and IC-Light will create a freshly lit image -
 
 <img width="890" height="498" alt="IC-Light Output 2025-07-01_17-45-31_6355" src="https://github.com/user-attachments/assets/ab8299cd-3807-4243-97b8-26909fdbe144" />
 
-
-
 <img width="890" height="498" alt="IC-Light Input 2025-06-29_16-19-06_9075" src="https://github.com/user-attachments/assets/09ec65ee-40c5-49cc-be6c-60f917252827" />
 
