@@ -1,4 +1,4 @@
-![System Information - Location](https://github.com/user-attachments/assets/e0a5b92a-6116-44c2-abb9-e21448be95ec)
+<img width="890" height="1150" alt="System Information - Location" src="https://github.com/user-attachments/assets/bd4c68cf-0ccd-4691-b375-a6e58ada1e2c" />
 
 # The System Information List
 
@@ -9,7 +9,7 @@ The [System Requirements](https://github.com/DavidDragonsage/FooocusPlus/blob/ma
 * 16GB of system RAM (32GB recommended for SDXL, 48GB for Flux)
 The first line of the System Information list displays the System RAM and Video RAM values. These numbers are a rough guide to the performance levels you can expect, for FooocusPlus and personal generative AI platforms in general. The greater the amount of Video RAM, the faster image generation will proceed. The amount of System RAM is not as critical but for loading generative base models, 48GB is ideal. My own preference would be for 64GB to allow some headroom. At least RAM upgrades are lower in cost than most other computer enhancements.
 
-![System Information - Closeup](https://github.com/user-attachments/assets/287529a1-6213-4f70-b072-a05f21586839)
+<img width="700" height="295" alt="System Information - Closeup" src="https://github.com/user-attachments/assets/a49af4f6-2f47-4e62-ba57-5d4aa7c925c7" />
 
 ## Smart Memory
 
@@ -17,7 +17,7 @@ On the second line, Smart Memory is a feature that allows generative base models
 
 ## Video System and Software
 
-The remainder of the Information lists video card data, installed programs, Gradio User Interface version (not shown in these images), Torch and Xformer information (used to support the video card) and the current FooocusPlus version. These lines can be helpful for troubleshooting, especially to confirm whether the video card is being properly supported.
+The remainder of the Information lists video card data, installed programs, Gradio User Interface version, Torch and Xformer information (used to support the video card) and the current FooocusPlus version. These lines can be helpful for troubleshooting, especially to confirm whether the video card is being properly supported.
 
-![System Information - From Advanced Checkbox](https://github.com/user-attachments/assets/1129bffa-b365-4092-bb33-6efc1e687b54)
+<img width="1380" height="253" alt="System Information - From Advanced Checkbox" src="https://github.com/user-attachments/assets/23c69a84-3204-40ed-bb33-f5dec0393794" />
 
