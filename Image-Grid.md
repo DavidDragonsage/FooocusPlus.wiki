@@ -14,10 +14,11 @@ Image grids are saved with the generated images in the Outputs directory within 
 
 The remainder of this article demonstrates different grid layouts. 
 
-<img width="1728" height="1152" alt="2025-10-09_13-57-22_9896" src="https://github.com/user-attachments/assets/d9fc8faf-7c03-4a4b-aed3-1b5086626e85" />
+<img width="570" height="380" alt="2025-10-09_13-57-22_9896 one third" src="https://github.com/user-attachments/assets/39370a4c-6f7d-47d0-a113-4e660eb68a54" />
 
 ## Two Portrait Style Images
 
 This grid made of two portrait images placed side by side. Both portrait aspect ratio and square images are grouped this way when there is only two of them.
 
-<img width="1728" height="1152" alt="2025-10-09_13-57-22_9896" src="https://github.com/user-attachments/assets/d6f36f0a-1840-4022-8eb5-ae2de9393eb1" />
+<img width="1344" height="1504" alt="2025-10-09_13-54-14_3637" src="https://github.com/user-attachments/assets/209e0719-0363-4bfe-9b33-4df6196fa3d0" />
+
