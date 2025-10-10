@@ -1,4 +1,4 @@
-<img width="890" height="243" alt="Preset Selectors" src="https://github.com/user-attachments/assets/9474ec44-2553-44d7-a3c1-642188b87f62" />
+<img width="890" height="355" alt="FooocusPlus Preset Selection" src="https://github.com/user-attachments/assets/cb82fb3e-23f7-40df-b2d3-c08268ea597b" />
 
 # The Power of Presets
 
