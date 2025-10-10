@@ -16,10 +16,12 @@ The remainder of this article demonstrates different grid layouts.
 
 <img width="890" height="593" alt="2025-10-09_13-57-22_9896 -890" src="https://github.com/user-attachments/assets/d6c81e84-b328-475c-b1af-7dbc9f83c831" />
 
-## Two Portrait Style Images
+## Image Grid for Two Portrait Style Images
 
 This grid made of two portrait images placed side by side. Both portrait aspect ratio and square images are grouped this way when there is only two of them.
 
 <img width="890" height="996" alt="2025-10-09_13-54-14_3637 890" src="https://github.com/user-attachments/assets/dc2c6973-5092-496f-ab9d-2a58f37e1298" />
 
+## Image Grid for Two Landscape Style Images
 
+For two images with a landscape style aspect ratio - in which the width is greater than the height - they are stacked in one column containing two rows, as shown above.
