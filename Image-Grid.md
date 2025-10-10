@@ -1,6 +1,6 @@
 <img width="890" height="498" alt="2025-10-09_12-26-49_9179 - 890" src="https://github.com/user-attachments/assets/a4be1547-66c2-4ec7-941f-b6190fd06a49" />
 
-# Generate Image Grid for Each Batch
+# "Generate Image Grid for Each Batch"
 
 While original Fooocus did have the option to produce an image grid, unfortunately the grid was only available as a preview and it could not be saved. Reflecting the fact that the grids were not intended to be saved, the layouts often looked awkward if they diverged from a 4x4 layout, which represents a batch count of four images. For example, if there was an odd number of images the grid would contain a half-row.
 
