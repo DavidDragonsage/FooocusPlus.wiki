@@ -18,7 +18,7 @@ The remainder of this article demonstrates different grid layouts.
 
 ## Image Grid for Two Portrait Style Images
 
-This grid made of two portrait images placed side by side. Both portrait aspect ratio and square images are grouped this way when there is only two of them.
+In the image shown above, the grid is made of two portrait images placed side by side. Both images with a portrait style aspect ratio - in which the height is greater than the width - and square images are grouped this way when there are only two of them.
 
 <img width="890" height="996" alt="2025-10-09_13-54-14_3637 890" src="https://github.com/user-attachments/assets/dc2c6973-5092-496f-ab9d-2a58f37e1298" />
 
