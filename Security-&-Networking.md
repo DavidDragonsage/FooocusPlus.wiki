@@ -1,5 +1,4 @@
-
-![2025-01-03_22-31-02_9186](https://github.com/user-attachments/assets/ec8e18d3-6f11-42a2-99c0-2e3fcc44b57f)
+<img width="890" height="692" alt="2025-01-03_22-31-02_9186" src="https://github.com/user-attachments/assets/dba15b30-9c20-4447-ae3f-dfb75f8da222" />
 
 # Security Concerns
 
@@ -26,4 +25,4 @@ While FooocusPlus is not really a high security program, at least we have made a
 
 So with my apologies, I must say that FooocusPlus is not and never will be a networking product.
 
-![2024-12-18_10-36-19_3322](https://github.com/user-attachments/assets/ba4c240e-ea67-43cc-a93a-f4b21721dc58)
+<img width="890" height="498" alt="2024-12-18_10-36-19_3322" src="https://github.com/user-attachments/assets/34218b36-224b-4291-ace5-cfa5535a26e2" />
