@@ -25,3 +25,24 @@ In the image shown above, the grid is made of two portrait images placed side by
 ## Image Grid for Two Landscape Style Images
 
 For two images with a landscape style aspect ratio - in which the width is greater than the height - they are stacked in one column containing two rows, as shown above.
+
+<img width="890" height="396" alt="2025-10-09_16-38-37_6937" src="https://github.com/user-attachments/assets/b5a160e2-7dac-4fec-92e1-e5889baff4c5" />
+
+## Image Grid for Three Portrait Style Images
+
+For all image grids with an odd number of images in which the height is greater than the width, all images are placed side-by-side in one row.
+
+<img width="890" height="1494" alt="2025-10-09_13-55-44_8328" src="https://github.com/user-attachments/assets/0d27395b-8b94-4251-bb7e-8ef5136a6ff9" />
+
+## Image Grid for Three Landscape Style Images
+
+And for all image grids with an odd number of images in which the width is greater than the height, all images are stacked in one column.
+
+<img width="890" height="1483" alt="2025-10-09_11-25-23_1985" src="https://github.com/user-attachments/assets/e6b2345f-a492-4046-87f4-1e92e435878b" />
+
+## Image Grid for an Even Number of Images, Starting with Four
+
+Once there are at least four images in the grid, and for all even quantities greater than four, the images are always grouped in a grid that is as square as possible - regardless of aspect ratio. For example if there are six images they will be grouped in three columns and two rows.
+
+<img width="890" height="791" alt="2025-10-10_00-51-46_3041" src="https://github.com/user-attachments/assets/0c2a7616-10c1-40f4-97dc-cbfe696b1047" />
+
