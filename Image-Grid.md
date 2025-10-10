@@ -1,5 +1,4 @@
-
-<img width="1075" height="602" alt="2025-10-09_12-26-49_9179 - 40 percent" src="https://github.com/user-attachments/assets/cd36ffdd-afad-4859-b8ea-737c743c4871" />
+<img width="806" height="451" alt="2025-10-09_12-26-49_9179 - 30 percent" src="https://github.com/user-attachments/assets/1c498f36-0bc2-4a0b-9d0b-fd8e55f1c797" />
 
 # Generate Image Grid for Each Batch
 
