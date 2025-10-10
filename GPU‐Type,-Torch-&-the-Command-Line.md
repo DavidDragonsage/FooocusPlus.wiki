@@ -1,4 +1,4 @@
-<img width="1344" height="752" alt="GPU-Type 1 2025-07-28_09-31-20_1806" src="https://github.com/user-attachments/assets/dfdb888f-7887-4dc0-9758-c1a03fdd9ddf" />
+<img width="890" height="498" alt="GPU-Type 1 2025-07-28_09-31-20_1806" src="https://github.com/user-attachments/assets/14cc6871-74dd-4cea-bb77-408f787af8cc" />
 
 # The GPU and the Torch Library
 
@@ -20,8 +20,7 @@ While the built-in Torchruntime module generally makes an optimal setup for Torc
 * "rocm5.2" uses Torch 1.13.1
 * "rocm5.7" uses Torch 2.3.1
 
-
-<img width="1344" height="752" alt="GPU-Type 2 2025-07-28_09-32-55_6948" src="https://github.com/user-attachments/assets/d88eef09-d661-46c8-b870-ab160c7da926" />
+<img width="890" height="498" alt="GPU-Type 2 2025-07-28_09-32-55_6948" src="https://github.com/user-attachments/assets/e7bf619d-8adf-4d8c-ae68-0da9f27fc771" />
 
 ##  Command Line Arguments
 
@@ -42,4 +41,4 @@ In this example, the gpu-type is set for "cu124", which uses Torch 2.4.1. This f
 
 This article lists all available [Command Line Arguments](https://github.com/DavidDragonsage/FooocusPlus/wiki/Command-Line-Arguments).
 
-<img width="921" height="506" alt="GPU-Type Batch Folder" src="https://github.com/user-attachments/assets/3b145035-2c55-4192-84de-b42ddfa9b5df" />
+<img width="890" height="489" alt="GPU-Type Batch Folder" src="https://github.com/user-attachments/assets/6e5beb9f-34b2-48ee-a584-5210a537e00a" />
