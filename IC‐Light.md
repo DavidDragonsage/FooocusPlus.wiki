@@ -1,4 +1,4 @@
-![IC-Light Controls](https://github.com/user-attachments/assets/11b0396a-b8f0-4ac1-b98c-b207f7280d5c)
+<img width="890" height="668" alt="IC-Light Controls" src="https://github.com/user-attachments/assets/9de7b298-8ffe-4b79-9379-6ae52ff775ad" />
 
 # The IC-Light Control Panel
 
@@ -14,6 +14,9 @@ If you wish to keep the resulting image close to the original, try using the ori
 
 When ready, simply press Generate and IC-Light will create a freshly lit image - in fact as many images as you have selected using the Image Quantity slider. The resulting example is shown below, followed by the original. In this case there has been a shift towards green hues and indeed the subject's face is more effectively lit.
 
-![IC-Light Output 2025-07-01_17-45-31_6355](https://github.com/user-attachments/assets/564c86da-db1a-4b49-9864-bded3554cb79)
+<img width="890" height="498" alt="IC-Light Output 2025-07-01_17-45-31_6355" src="https://github.com/user-attachments/assets/ab8299cd-3807-4243-97b8-26909fdbe144" />
 
-![IC-Light Input 2025-06-29_16-19-06_9075](https://github.com/user-attachments/assets/a6c867d1-f54d-465c-acd6-6805308bc5be)
+
+
+<img width="890" height="498" alt="IC-Light Input 2025-06-29_16-19-06_9075" src="https://github.com/user-attachments/assets/09ec65ee-40c5-49cc-be6c-60f917252827" />
+
