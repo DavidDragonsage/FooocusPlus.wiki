@@ -1,5 +1,5 @@
 
-<img width="2688" height="1504" alt="2025-10-09_10-50-52_3585" src="https://github.com/user-attachments/assets/8caa8489-c9d9-4192-bb6d-a60fbc5bda0c" />
+<img width="672" height="376" alt="2025-10-09_12-26-49_9179 Quarter Size" src="https://github.com/user-attachments/assets/63bc17db-b48c-4909-bf25-8e77688c7e71" />
 
 # Generate Image Grid for Each Batch
 
