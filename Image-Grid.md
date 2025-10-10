@@ -1,4 +1,4 @@
-<img width="887" height="496" alt="2025-10-09_12-26-49_9179 - third size" src="https://github.com/user-attachments/assets/ddc68f18-4fd6-457e-9654-b9a2a19600e3" />
+<img width="890" height="498" alt="2025-10-09_12-26-49_9179 - 890" src="https://github.com/user-attachments/assets/a4be1547-66c2-4ec7-941f-b6190fd06a49" />
 
 # Generate Image Grid for Each Batch
 
@@ -14,11 +14,12 @@ Image grids are saved with the generated images in the Outputs directory within 
 
 The remainder of this article demonstrates different grid layouts. 
 
-<img width="570" height="380" alt="2025-10-09_13-57-22_9896 one third" src="https://github.com/user-attachments/assets/39370a4c-6f7d-47d0-a113-4e660eb68a54" />
+<img width="890" height="593" alt="2025-10-09_13-57-22_9896 -890" src="https://github.com/user-attachments/assets/d6c81e84-b328-475c-b1af-7dbc9f83c831" />
 
 ## Two Portrait Style Images
 
 This grid made of two portrait images placed side by side. Both portrait aspect ratio and square images are grouped this way when there is only two of them.
 
-<img width="1344" height="1504" alt="2025-10-09_13-54-14_3637" src="https://github.com/user-attachments/assets/209e0719-0363-4bfe-9b33-4df6196fa3d0" />
+<img width="890" height="996" alt="2025-10-09_13-54-14_3637 890" src="https://github.com/user-attachments/assets/dc2c6973-5092-496f-ab9d-2a58f37e1298" />
+
 
