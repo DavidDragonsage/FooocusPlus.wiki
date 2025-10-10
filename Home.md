@@ -1,5 +1,4 @@
-
-<img width="1152" height="696" alt="Welcome Home 1 2025-07-12_00-37-51_3294z" src="https://github.com/user-attachments/assets/cf30a9d6-7831-4f1b-8125-5a4aaa9607a7" />
+<img width="890" height="692" alt="Welcome Home 1 2025-07-12_00-37-51_3294 final" src="https://github.com/user-attachments/assets/5c52399a-498a-4b49-9fe2-12f869798c43" />
 
 # Welcome to the FooocusPlus Wiki!
 
@@ -16,6 +15,6 @@ In the video realm, Rodney at [Kleebz Tech AI](https://www.youtube.com/playlist?
 
 There is also a brief [Introduction and Installation Guide](https://github.com/DavidDragonsage/FooocusPlus/blob/main/readme.md#fooocusplus--ai-art-made-simple) to FooocusPlus here at GitHub. Building this Wiki will take some time, but hopefully some of these other resources will help with your Fooocus related discoveries until more content is available in the Wiki. Welcome to the journey, and I hope you enjoy the Fooocus experience as much as I have! ❤️👍
 
+<img width="890" height="692" alt="Welcome Home 2 0 9 6 Beta2 2025-02-17_22-44-52_6451" src="https://github.com/user-attachments/assets/eee384d4-81e6-47a0-bd74-dfd1b93fb635" />
 
-![Welcome Home 2 0 9 6 Beta2 2025-02-17_22-44-52_6451](https://github.com/user-attachments/assets/da89151a-d9bb-412c-b827-2d1a00c68636)
 
