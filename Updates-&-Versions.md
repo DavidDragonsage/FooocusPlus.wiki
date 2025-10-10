@@ -1,6 +1,4 @@
-
-<img width="750" height="203" alt="Updates   Versions Spanish Startup" src="https://github.com/user-attachments/assets/92098d34-abea-449c-901a-33db52a6005a" />
-
+<img width="890" height="241" alt="Updates   Versions Spanish Startup" src="https://github.com/user-attachments/assets/c802d7a5-468e-487b-96bf-082e69503f26" />
 
 # Updates and Versions
 
@@ -26,7 +24,7 @@ To disable auto-updates, change "entry_with_update" to "entry_without_update", a
 
 > pause
 
-<img width="750" height="203" alt="Updates   Versions Spanish Startup No Update" src="https://github.com/user-attachments/assets/4a2bbed2-4e44-4d03-acb3-0d0271e78489" />
+<img width="890" height="241" alt="Updates   Versions Spanish Startup No Update" src="https://github.com/user-attachments/assets/1d17c324-f669-4c63-b06c-b5d94d41c1e4" />
 
 ## The Version and Hotfix System
 
@@ -40,15 +38,14 @@ Hotfixes are small, interim and unplanned releases containing from one to three 
 
 The versioning system is tracked in the [FooocusPlus log](https://github.com/DavidDragonsage/FooocusPlus/blob/main/fooocusplus_log.md). When running FooocusPlus, a link to this log file is provided at the bottom of the Extras tab, underneath System Information.
 
-<img width="510" height="274" alt="System Information" src="https://github.com/user-attachments/assets/0c3f7a3a-4ceb-4c05-90c6-724ef5b5a19d" />
+<img width="750" height="403" alt="Updates   Versions System Information" src="https://github.com/user-attachments/assets/49fea902-bf9e-4a95-96ca-cfbfc02b813b" />
 
 ## Updating Messages
 
 When an automatic updates occur there are status messages, both in the console window and the user interface. While the log holds complete information on the update, these multilingual update messages provide a one line summary of the changes, as shown in the somewhat fictitious example below:
 
-<img width="812" height="536" alt="Update Info" src="https://github.com/user-attachments/assets/b48d4e89-8086-4aa0-a007-c40edf98457f" />
-<img width="634" height="198" alt="Update Console Info" src="https://github.com/user-attachments/assets/46ed9cfd-45b7-407e-8d08-07e27ba65db5" />
-
+<img width="890" height="587" alt="Update Info" src="https://github.com/user-attachments/assets/71332800-8fec-46b8-ab06-85abee36eaef" />
+<img width="750" height="234" alt="Update Console Info" src="https://github.com/user-attachments/assets/dbcacba6-0b3c-400d-b216-3ed47bdf5d75" />
 
 ## What if Automatic Updating Fails?
 
@@ -56,7 +53,7 @@ There may be times when for reason or another, FooocusPlus cannot auto-update an
 
 If you are reasonably sure that the problem is with the updating system - especially if the failure is almost immediate - current users can try installing this [Program Archive](https://huggingface.co/DavidDragonsage/FooocusPlus/resolve/main/support/FooocusPlusAI.7z). The file only contains the FooocusPlus coding and not the supporting model files. This archive is only 671MB in size and typically downloads in less than a minute.
 
-<img width="1576" height="999" alt="Updates   Versions Program Archive" src="https://github.com/user-attachments/assets/ec394225-4a1f-43a0-b5bd-91ce079168f6" />
+<img width="890" height="564" alt="Updates   Versions Program Archive" src="https://github.com/user-attachments/assets/56fde5c3-b4f6-4609-94f4-a52d92f6d1d3" />
 
 
 
