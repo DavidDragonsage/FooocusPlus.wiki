@@ -1,6 +1,4 @@
-
-![2025-07-01_21-44-43_4437](https://github.com/user-attachments/assets/9d113143-082e-46ac-8a40-e34404a8fa38)
-
+<img width="890" height="498" alt="Installation Script for Linux 2025-07-01_21-44-43_4437" src="https://github.com/user-attachments/assets/0eb810ea-e438-4c1e-b294-b73c9297ea72" />
 
 # To install FooocusPlus on Linux
 
