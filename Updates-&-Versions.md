@@ -36,7 +36,7 @@ Program versions are planned releases that contain several more or less signific
 
 Hotfixes are small, interim and unplanned releases containing from one to three new items. Hotfixes contain bug fixes and/or minor new features.
 
-FooocusPlus version information is shown as an overlay in the bottom left corner of the canvas, as shown below.
+FooocusPlus version information is shown as an overlay in the bottom left corner of the canvas, as shown below. This display fades out after the first 60 seconds.
 
 <img width="700" height="520" alt="Name and Version Overlay" src="https://github.com/user-attachments/assets/775635e0-3fc1-46b3-b544-6fe75178c81d" />
 
