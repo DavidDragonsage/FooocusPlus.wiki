@@ -1,4 +1,4 @@
-<img width="1017" height="673" alt="Image Quantity   Batch Generate" src="https://github.com/user-attachments/assets/dc80a047-4303-4c22-aa72-a665bbcf472c" />
+<img width="890" height="592" alt="Image Quantity   Batch Generate" src="https://github.com/user-attachments/assets/53fcbfbe-b6e9-4ecb-b70d-1023ec54a752" />
 
 # Images are Generated in Batches
 
