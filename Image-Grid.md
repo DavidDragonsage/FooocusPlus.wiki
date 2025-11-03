@@ -1,6 +1,6 @@
 <img width="890" height="498" alt="2025-10-09_12-26-49_9179 - 890" src="https://github.com/user-attachments/assets/a4be1547-66c2-4ec7-941f-b6190fd06a49" />
 
-# "Generate an Image Grid for Each Batch"
+# Generate an Image Grid for Each Batch
 
 While original Fooocus did have the option to produce an image grid, unfortunately the grid was only available as a preview and it could not be saved. Reflecting the fact that the grids were not intended to be saved, the layouts often looked awkward if they diverged from a 4x4 layout, which represents a batch count of four images. For example, if there was an odd number of images the grid would contain a half-row.
 
@@ -10,13 +10,26 @@ FooocusPlus not only saves the grid but the layouts are improved, adjusting for 
 
 ## Image Grids are Saved with the Generated Images
 
-Image grids are saved with the generated images in the Outputs directory within the current day's subdirectory, for example "2025-10-19". An image grid can be viewed within the FooocusPlus Generated Images Catalog but it does not form part of the log because it is not actually a generated image. Both the area in pixels and the filesize of image grids can become quite large because the original images are simply "stuck together" to created one large picture.
+Image grids are saved with the generated images in the Outputs directory within the current day's subdirectory, for example "2025-10-19". An image grid can be viewed within the FooocusPlus Generated Images Catalog but it does not form part of the log because it is not actually a generated image. Both the area in pixels and the filesize of image grids can become quite large because the original images are simply "stuck together" to created one large picture, varying in size from between about 22MB to 27MB.
 
 Original Fooocus had this warning about Image Grids:
 `(Experimental) This may cause performance problems on some computers and certain internet conditions.`
-This warning would be equally valid for FooocusPlus, although I have not encountered any significant problems with an NVidia 12GB VRAM card and system RAM of 48GB. However Image Grid size is intentionally limited to a maximum of 16 cells, any quantity in excess of that is omitted from the grid. On my system there is a significant delay while saving a grid with an Image Grid size of 16 although there has never been a failure.
 
-The remainder of this article demonstrates different grid layouts. 
+This warning would be equally valid for FooocusPlus, although I have not encountered any significant problems with an NVidia 12GB VRAM card and system RAM of 48GB. However the Image Grid size is intentionally limited to a maximum of 16 cells, any quantity in excess of that is omitted from the grid. On my system there is a significant delay while saving a grid with an Image Grid size of 16 but there has never been a failure.
+
+## Image Grid Optimization
+
+This table shows the grid configurations for each Image Quantity (batch size) from 2 to 16. Quantities of 11 and 13 are truncated to 10 and 12 respectively.
+
+| | Image Quantity | | Landscape          | | Portrait & Square  | |
+|-|----------------|-|--------------------|-|--------------------|-|
+| |       2        | | 1 Columns, 2 Rows  | | 3 Columns, 1 Row   | |
+| |       3        | | 1 Columns, 3 Rows  | | 3 Columns, 1 Row   | |
+| |       4        | | 2 Columns, 2 Rows  | | 2 Columns, 2 Rows  | |
+| |       5        | | 1 Column,  5 Rows  | | 5 Columns, 1 Row   | |
+| |       6        | | 2 Columns, 3 Rows  | | 3 Columns, 2 Rows  | |
+
+The remainder of this article demonstrates several of these grid layouts. 
 
 <img width="890" height="593" alt="2025-10-09_13-57-22_9896 -890" src="https://github.com/user-attachments/assets/d6c81e84-b328-475c-b1af-7dbc9f83c831" />
 
