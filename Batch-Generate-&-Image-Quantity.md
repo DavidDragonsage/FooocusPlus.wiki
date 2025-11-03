@@ -31,10 +31,12 @@ For example, if "Generate an Image Grid for Each Batch" is enabled - the control
 ## Image Batch Control with Prompt Arrays
 
 Prompt arrays allow alternative keywords to be inserted into a prompt string. A prompt array is created by surrounding two or more alternatives within pairs of opening and closing square brackets, as follows:
+
 `
 __ethnic__ [[man, woman]]
 `
-In this case the prompt array is preceded by the ethnic wildcard (included in FooocusPlus). The examples below combined the prompt array concept with image grids, but this is by no means necessary. The Image Quantity was again set to 2 with a Batch Count of 2:
+
+In this case the prompt array is preceded by the ethnic wildcard (included in FooocusPlus). The examples below combine the prompt array concept with image grids, but this is by no means necessary. The Image Quantity was again set to 2 with a Batch Count of 2:
 
 <img width="890" height="996" alt="Prompt Array 1" src="https://github.com/user-attachments/assets/2beecff7-3dd5-4996-8b37-18e248577244" />
 
