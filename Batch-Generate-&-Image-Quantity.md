@@ -10,12 +10,32 @@ If a batch of 50 images is not enough - perhaps the computer is intended to cont
 
 <img width="651" height="227" alt="Generate Forever" src="https://github.com/user-attachments/assets/0d0922a6-80a6-4888-a658-d9c82b08aff6" />
 
-## The Batch Control
+## The Batch Control as an Image Quantity Multiplier
 
-As a more controlled alternative, The Batch Control accordion contains the Batch Generate button which will automatically restart the generative process. If the Batch Count is set to 1, then pressing Batch Generate will create one batch of images - just like pressing the Generate button. However, if Batch Count is set to 10 for example, then 10 batches will be created automatically. If the Image Quantity is set to 50 and the Batch Count is set to its default maximum of 25 batches then its multiplier value will result in the creation of 1250 images.
+As a more controlled alternative, The Batch Control accordion contains the Batch Generate button which will automatically restart the generative process. If the Batch Count is set to 1, then pressing Batch Generate will create one batch of images - just like pressing the Generate button itself. However, if Batch Count is set to 10 for example, then 10 batches will be created automatically. If the Image Quantity is set to 50 and the Batch Count is set to its default maximum of 25 batches then its multiplier value will result in the creation of 1250 images.
 
-The maximum value of the Batch Count is relative to the config.txt "default_max_image_quantity": the Batch Count maximum value is always half the Image Quantity value.
+The maximum value of the Batch Count is relative to the config.txt "default_max_image_quantity": the Batch Count maximum value is always half the Image Quantity maximum.
 
 <img width="533" height="833" alt="Batch Control Accordion" src="https://github.com/user-attachments/assets/b875d50c-4cd8-4205-bed4-644e915cf91b" />
 
-## 
+## Using Batch Control with Image Grid
+
+Perhaps more importantly, the ability to create several batches at once can be used to create image sets of a certain size automatically - and the size of each set is always determined by the Image Quantity.
+
+For example, if "Generate an Image Grid for Each Batch" is enabled - the control located directly below the Batch Count slider - the set of images within the batch will be automatically grouped together to form one image that contains them all. Please see the [Image Grid](https://github.com/DavidDragonsage/FooocusPlus/wiki/Image-Grid) article for more details. In the example below, the Image Quantity was set to 2 (a grid size of 2) and the Batch Count was set to 2. This allowed two grids to be created automatically using the same prompt:
+
+<img width="890" height="593" alt="Image Grid 1" src="https://github.com/user-attachments/assets/c6999d42-d9c8-461e-bf7c-4e565f6c40ba" />
+
+<img width="890" height="593" alt="Image Grid 2" src="https://github.com/user-attachments/assets/a7cebe81-70c0-4160-9ef1-c12504e3cb01" />
+
+## Image Batch Control with Prompt Arrays
+
+Prompt arrays allow alternative keywords to be inserted into a prompt string. A prompt array is created by surrounding two or more alternatives within pairs of opening and closing square brackets, as follows:
+`
+__ethnic__ [[man, woman]]
+`
+In this case the prompt array is preceded by the ethnic wildcard (included in FooocusPlus). The examples below combined the prompt array concept with image grids, but this is by no means necessary. The Image Quantity was again set to 2 with a Batch Count of 2:
+
+<img width="890" height="996" alt="Prompt Array 1" src="https://github.com/user-attachments/assets/2beecff7-3dd5-4996-8b37-18e248577244" />
+
+<img width="890" height="996" alt="Prompt Array 2" src="https://github.com/user-attachments/assets/ec109a0c-9416-4794-a437-1e1da938f71d" />
