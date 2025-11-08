@@ -6,7 +6,7 @@ When a user clicks on the Generate button in FooocusPlus and similar programs, a
 
 The slider can vary the quantity from 1 and 50 images, with a default value of 4 images. The maximum and the default values can be changed in UserDir/config.txt using the "default_max_image_quantity" and "default_image_quantity" settings, respectively.
 
-If a batch of 50 images is not enough - perhaps the computer is intended to continue to generate through through the night for example - a _right-click_ on the Generate button will bring up the "Generate Forever" option, which will do that just that (within reason):
+If a batch of 50 images is not enough - perhaps the computer is intended to continue to generate through the night for example - a _right-click_ on the Generate button will bring up the "Generate Forever" option, which will do that just that (within reason):
 
 <img width="651" height="227" alt="Generate Forever" src="https://github.com/user-attachments/assets/0d0922a6-80a6-4888-a658-d9c82b08aff6" />
 
@@ -30,13 +30,13 @@ For example, if "Generate an Image Grid for Each Batch" is enabled - the control
 
 ## Image Batch Control with Prompt Arrays
 
-Prompt arrays allow alternative keywords to be inserted into a prompt string. A prompt array is created by surrounding two or more alternatives within pairs of opening and closing square brackets, as follows:
+Prompt arrays allow alternative keywords or phrases to be inserted into a prompt string. Each option will be processed in order within a batch of images. A prompt array is created by surrounding two or more alternatives within pairs of opening and closing square brackets. By default, each alternative is separated by a vertical bar, as follows:
 
 `
-__ethnic__ [[man, woman]]
+__ethnic__ [[man | woman]]
 `
 
-In this case the prompt array is preceded by the ethnic wildcard (included in FooocusPlus). The examples below combine the prompt array concept with image grids, but this is by no means necessary. The Image Quantity was again set to 2 with a Batch Count of 2:
+In this case the prompt array is preceded by the ethnic wildcard (included in FooocusPlus). An image of a man then an image of a woman will be created, each with a random ethnicity. The examples below combine the prompt array concept with image grids, but this is by no means necessary. The Image Quantity was again set to 2 with a Batch Count of 2:
 
 <img width="890" height="996" alt="Prompt Array 1" src="https://github.com/user-attachments/assets/2beecff7-3dd5-4996-8b37-18e248577244" />
 
