@@ -18,6 +18,12 @@ The maximum value of the Batch Count is relative to the config.txt "default_max_
 
 <img width="533" height="833" alt="Batch Control Accordion" src="https://github.com/user-attachments/assets/b875d50c-4cd8-4205-bed4-644e915cf91b" />
 
+## Was That Generate or Batch Generate?
+
+Through force of habit, I have found that it is very easy to press Generate when I really want Batch Generate. However, there is an Info message that appears in the top right corner of the FooocusPlus window, "Starting batch generate", as seen below. If I do not see that message I know that I did not press the correct button, so it is time to press Stop. 🙂
+
+<img width="700" height="675" alt="Batch Generate Message" src="https://github.com/user-attachments/assets/d4a545aa-89ec-4c88-b1cd-3430599bc5fd" />
+
 ## Using Batch Control with Image Grid
 
 Perhaps more importantly, the ability to create several batches at once can be used to create image sets of a certain size automatically - and the size of each set is always determined by the Image Quantity.
