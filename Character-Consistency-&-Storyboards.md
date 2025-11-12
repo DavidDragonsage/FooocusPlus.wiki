@@ -6,7 +6,7 @@ It is not uncommon for a generative AI user to want the same subject or characte
 
 1) Freeze a Specific Seed, selected from the Seed Control accordion (under the Settings tab), as shown above.
 
-2) Use the same prompt words to describe the subject. For convenience these words can be saved to a wildcard text file with a single entry. The file typically would be given the name of the subject.
+2) Use the same prompt words to describe the subject. For convenience these words could be saved to a wildcard text file with a single entry. The file typically would be given the name of the subject.
 
 3) Use Inpainting, with the same specific prompt words and seed, to maintain similar facial or other characteristics
 
