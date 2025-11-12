@@ -15,7 +15,7 @@ For convenient viewing of the example images, the [Image Grid](https://github.co
 
 ## Multiple Prompt Arrays
 
-A prompt can contain more than one prompt array, as shown in this example
+A prompt can contain more than one prompt array, as shown in this example.
 
 Each of the two arrays contains two options, so in combination there are four possible outcomes. Therefore the Image Quantity should be set to 4 (or a multiple of 4) to show all possible results:
 `a __ethnic__ [[man | woman]] wearing a [[red | blue]] jacket`
@@ -32,7 +32,9 @@ The resulting prompts are:
 
 Prompt Array: `write gold shiny text: [["comma, " | "bar ", vertical bar]]`
 
-In original Fooocus, the comma was used as the separator between elements of the array. Unfortunately this was a frustrating decision because standard punctuation is an important part of prompt writing that effects how the words will be interpreted. Effective with FooocusPlus 1.0.9 the default separator changed to the vertical bar, the original standard used in Automatic1111. This default can be changed using the config.txt option, "prompt_array_separator".
+In original Fooocus, the comma was used as the separator between elements of the array. Unfortunately this was a frustrating decision because standard punctuation is an important part of prompt writing that affects how the words will be interpreted. Effective with FooocusPlus 1.0.9 the default separator changed to the vertical bar, the original standard used in Automatic1111.
+
+This default can be changed using the config.txt option, "prompt_array_separator".
 
 <img width="890" height="890" alt="Woodroffe Stylesheet Prompt Array" src="https://github.com/user-attachments/assets/05ef6976-d56e-4d7b-906d-9a8b3213f28f" />
 
