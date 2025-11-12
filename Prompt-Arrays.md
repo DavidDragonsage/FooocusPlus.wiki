@@ -21,14 +21,14 @@ Each of the two arrays contains two options, so in combination there are four po
 `a __ethnic__ [[man | woman]] wearing a [[red | blue]] jacket`
 
 The resulting prompts are:
-a Lezgin man wearing a red jacket
-a Ogoni woman wearing a red jacket
-a Chinese man wearing a blue jacket
-a Algerian woman wearing a blue jacket
-
-## The Vertical Line Separator
+`a Lezgin man wearing a red jacket`
+`a Ogoni woman wearing a red jacket`
+`a Chinese man wearing a blue jacket`
+`a Algerian woman wearing a blue jacket`
 
 <img width="890" height="445" alt="Comma vs Bar" src="https://github.com/user-attachments/assets/c83c872e-7337-4d20-9214-09b19830908f" />
+
+## The Vertical Line Separator
 
 Prompt Array: `write gold shiny text: [["comma, " | "bar ", vertical bar]]`
 
