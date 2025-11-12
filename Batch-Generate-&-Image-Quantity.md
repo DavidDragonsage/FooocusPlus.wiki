@@ -30,8 +30,7 @@ For example, if "Generate an Image Grid for Each Batch" is enabled - the control
 
 ## Image Batch Control with Prompt Arrays
 
-Prompt arrays allow alternative keywords or phrases to be inserted into a prompt string. Each option will be processed in order within a batch of images. A prompt array is created by surrounding two or more alternatives within pairs of opening and closing square brackets. By default, each alternative is separated by a vertical bar, as follows:
-
+[Prompt Arrays](https://github.com/DavidDragonsage/FooocusPlus/wiki/Prompt-Arrays) allow alternative keywords or phrases to be inserted into a prompt string. Each option will be processed in order within a batch of images. A prompt array is created by surrounding two or more alternatives within pairs of opening and closing square brackets. By default, each alternative is separated by a vertical bar, as follows:
 `
 __ethnic__ [[man | woman]]
 `
