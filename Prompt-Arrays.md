@@ -9,7 +9,7 @@ In the main prompt box, a prompt array is surrounded by double square brackets w
 
 The keywords that are outside of the arrays are used with each possible combination, and the use of the __ethnic__ wildcard introduces some randomness into the results.
 
-For convenient viewing of the example images, the [Image Grid](https://github.com/DavidDragonsage/FooocusPlus/wiki/Batch-Generate-&-Image-Quantity) feature was enabled.
+For convenient viewing of the example images, the [Image Grid](https://github.com/DavidDragonsage/FooocusPlus/wiki/Image-Grid) feature was enabled.
 
 <img width="890" height="1483" alt="Two Prompt Arrays" src="https://github.com/user-attachments/assets/69d0d735-9ded-4adf-a177-5735f354ef65" />
 
