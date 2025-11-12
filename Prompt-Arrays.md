@@ -32,7 +32,7 @@ The resulting prompts are:
 
 Prompt Array: `write gold shiny text: [["comma, " | "bar ", vertical bar]]`
 
-In original Fooocus, the comma was used as the separator between elements of the array. Unfortunately this was a frustrating decision because standard punctuation is an important part of prompt writing that affects how the words will be interpreted. Effective with FooocusPlus 1.0.9 the default separator changed to the vertical bar, the original standard used in Automatic1111.
+In original Fooocus, the comma was used as the separator between elements of the array. Unfortunately this was a frustrating decision because standard punctuation is an important part of prompt writing that affects how the words will be interpreted. Starting with FooocusPlus 1.0.9, the default separator changed to the vertical bar, the original standard used in Automatic1111.
 
 This default can be changed using the config.txt option, "prompt_array_separator".
 
@@ -40,7 +40,7 @@ This default can be changed using the config.txt option, "prompt_array_separator
 
 ## Prompt Arrays in Depth
 
-When creating the sample images for The FooocusPlus Stylesheet, a prompt array is used for each style, as follows: `[[Redhead girl on sea shores | bedroom with big window | a futuristic transparent concrete bunker | little cute kitten outdoors]]`
+When creating the sample images for [The FooocusPlus Stylesheet](https://daviddragonsage-fooocusplus.static.hf.space/index.html), a prompt array is used for each style, as follows: `[[Redhead girl on sea shores | bedroom with big window | a futuristic transparent concrete bunker | little cute kitten outdoors]]`
 
 The example above is for the TC Patrick Woodroffe style, and at the bottom is TC Textural Oil Masterwork. 
 
