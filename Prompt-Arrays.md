@@ -44,6 +44,6 @@ When creating the sample images for [The FooocusPlus Stylesheet](https://daviddr
 
 The example above is for the TC Patrick Woodroffe style, and at the bottom is TC Textural Oil Masterwork. 
 
-Detailed longer prompts can be used in each element of the array. Please see the Storyboard article for an example (in progress). And [this article](https://github.com/DavidDragonsage/FooocusPlus/wiki/Image-Grid) has more information on creating Image Grids.
+Detailed longer prompts can be used in each element of the array. Please see the [Storyboard](https://github.com/DavidDragonsage/FooocusPlus/wiki/Character-Consistency-&-Storyboards) article for an example. And [this article](https://github.com/DavidDragonsage/FooocusPlus/wiki/Image-Grid) has more information on creating Image Grids.
 
 <img width="890" height="890" alt="Textural Oil Stylesheet Prompt Array" src="https://github.com/user-attachments/assets/1342bb73-17d0-4ea1-92a3-57de08c75bbe" />
