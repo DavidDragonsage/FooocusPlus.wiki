@@ -7,7 +7,7 @@ Prompt arrays combine several different prompts into one prompt statement. Foooc
 In the main prompt box, a prompt array is surrounded by double square brackets with each option or sub-prompt separated by a vertical bar:
 `__ethnic__ woman walking [[in the city | in the forest]]`
 
-The keywords that are outside of the arrays are used with each possible combination, and the use of the ____ethnic____ wildcard introduces some randomness into the results.
+The keywords that are outside of the arrays are used with each possible combination, and the use of the `__ethnic__` wildcard introduces some randomness into the results.
 
 For convenient viewing of the example images, the [Image Grid](https://github.com/DavidDragonsage/FooocusPlus/wiki/Image-Grid) feature was enabled.
 
