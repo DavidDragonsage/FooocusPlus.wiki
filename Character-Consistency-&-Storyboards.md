@@ -10,7 +10,7 @@ It is not uncommon for a generative AI user to want the same subject or characte
 
 3) Use Inpainting, with the same specific prompt words and seed, to maintain similar facial or other characteristics
 
-4) Use ControlNet tools such as ImagePrompt or FaceSwap - to maintain character consistency
+4) Use ControlNet tools such as ImagePrompt or FaceSwap to maintain character consistency
 
 In the case of storyboard creation, only the first two options - Freeze a Specific Seed and prompt consistency - are practical because the image grid must be created from a single batch of images.
 
