@@ -2,7 +2,7 @@
 
 # What's Behind the Preset?
 
-While it may be easy to use the Models tab to discovery which base model is used with a specific preset, it is also useful to have a table to display what each preset uses at a glance.
+A glance at the Models tab shows the base model assigned to a specific preset, but a table listing all the model assignments may be helpful.
 
 <img width="832" height="392" alt="Base Model Selection" src="https://github.com/user-attachments/assets/a8131dd6-db72-42b5-99b1-563ab2341055" />
 
