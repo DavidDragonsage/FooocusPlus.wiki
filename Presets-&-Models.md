@@ -8,41 +8,41 @@ While it may be easy to use the Models tab to discovery which base model is used
 
 ## Categories, Presets and Models
 
-| |Category      | |Preset           | | Base Model     | Code | |
-|-|--------------|-|-----------------|-|-------------|------|-|
-| | Alternative	 | | HyDit           | | Alternative/hunyuan_dit_1.2.safetensors |  az  | |
-| | Alternative	 | | Playground      | | Bulgarian   |  bg  | |
-| | Fantasy      | | Faetastic       | | Chinese (Traditional)|  zt  | |
-| | Fantasy      | | Magick          | | Dutch       |  nl  | |
-| | Favorite     | | Default         | | Estonian    |  et  | |
-| | Flux1Dev     | | Flux1D          | | Galician    |  gl  | |
-| | Flux1Dev     | | Flux1D_5GGUF    | | Hebrew      |  he  | |
-| | Flux1Dev     | | Flux1D_8GGUF    | | Indonesian  |  id  | |
-| | Flux1Krea    | | Flux1Krea_5GGUF | | Japanese    |  ja  | |
-| | Flux1Krea    | | Flux1Krea_8GGUF | | Latvian     |  lv  | |
-| | Flux1Krea    | | Flux1Krea_FP8   | | Norwegian   |  nb  | |
-| | Flux1Schnell | | Flux1S          | | Portuguese  |  pt  | |
-| | Flux1Schnell | | Flux1S_GGUF     | | Russian     |  ru  | |
-| | Flux1Schnell | | HyperFlux1S5    | | Spanish     |  es  | |
-| | Flux1Schnell | | HyperFlux1S8    | | Thai        |  th  | |
-| | General      | | Cheyenne18      | | Urdu        |  ur  | |
-| | General      | | Elsewhere       | | Urdu        |  ur  | |
-| | General      | | JuggernautXI    | | Urdu        |  ur  | |
-| | General      | | SDXL            | | Urdu        |  ur  | |
-| | General      | | TileJuggXI      | | Urdu        |  ur  | |
-| | HyperFlux1D  | | HyperFlux5      | | Urdu        |  ur  | |
-| | HyperFlux1D  | | HyperFlux5      | | Urdu        |  ur  | |
-| | HyperFlux1D  | | HyperFlux5      | | Urdu        |  ur  | |
-| | Illustrative | | HyperFlux5      | | Urdu        |  ur  | |
-| | Illustrative | | HyperFlux5      | | Urdu        |  ur  | |
-| | LowVRAM      | | HyperFlux5      | | Urdu        |  ur  | |
-| | LowVRAM      | | HyperFlux5      | | Urdu        |  ur  | |
-| | LowVRAM      | | HyperFlux5      | | Urdu        |  ur  | |
-| | LowVRAM      | | HyperFlux5      | | Urdu        |  ur  | |
-| | Pony         | | HyperFlux5      | | Urdu        |  ur  | |
-| | Pony         | | HyperFlux5      | | Urdu        |  ur  | |
-| | Realistic    | | HyperFlux5      | | Urdu        |  ur  | |
-| | Realistic    | | HyperFlux5      | | Urdu        |  ur  | |
-| | Realistic    | | HyperFlux5      | | Urdu        |  ur  | |
-| | Realistic    | | HyperFlux5      | | Urdu        |  ur  | |
-| | SD1.5        | | HyperFlux5      | | Urdu        |  ur  | |
+| |Category      | |Preset           | | Base Model                                        | |
+|-|--------------|-|-----------------|-|---------------------------------------------------|-|
+| | Alternative	 | | HyDit           | | Alternative/hunyuan_dit_1.2.safetensors | |
+| | Alternative	 | | Playground      | | Alternative/playground-v2.5-1024px-aesthetic.fp16.safetensors | |
+| | Fantasy      | | Faetastic       | | SDXLFaetastic_v24.safetensors                     | |
+| | Fantasy      | | Magick          | | magickXL_v10.safetensors                          | |
+| | Favorite     | | Default         | | elsewhereXL_v10.safetensors                       | |
+| | Flux1Dev     | | Flux1D          | | FluxDev/flux1-dev-bnb-nf4-v2.safetensors                  | |
+| | Flux1Dev     | | Flux1D_5GGUF    | | FluxDev/flux1-dev-Q5_K_S.gguf                             | |
+| | Flux1Dev     | | Flux1D_8GGUF    | | FluxDev/flux1-dev-Q8_0.gguf  | |
+| | Flux1Krea    | | Flux1Krea_5GGUF | | FluxKrea/flux1-krea-dev-Q5_1.gguf    | |
+| | Flux1Krea    | | Flux1Krea_8GGUF | | FluxKrea/flux1-krea-dev-Q8_0.gguf     | |
+| | Flux1Krea    | | Flux1Krea_FP8   | | FluxKrea/flux1KreaDevFP8_fp8E4m3fn.safetensors   | |
+| | Flux1Schnell | | Flux1S          | | FluxSchnell/flux1-schnell-bnb-nf4.safetensors  | |
+| | Flux1Schnell | | Flux1S_GGUF     | | FluxSchnell/flux1-schnell-Q8_0.gguf     | |
+| | Flux1Schnell | | HyperFlux1S5    | | FluxSchnell/hyperfluxSchnell_q5KS.gguf     | |
+| | Flux1Schnell | | HyperFlux1S8    | | FluxSchnell/hyperfluxSchnell_q80.gguf        | |
+| | General      | | Cheyenne18      | | CHEYENNE_v18.safetensors        | |
+| | General      | | Elsewhere       | | elsewhereXL_v10.safetensors        | |
+| | General      | | JuggernautXI    | | juggernautXL_juggXIByRundiffusion.safetensors        | |
+| | General      | | SDXL            | | sd_xl_base_1.0_0.9vae.safetensors        | |
+| | General      | | TileJuggXI      | | Urdu        | |
+| | HyperFlux1D  | | HyperFlux5      | | Urdu        | |
+| | HyperFlux1D  | | HyperFlux8      | | Urdu        | |
+| | HyperFlux1D  | | HyperFlux16     | | Urdu        | |
+| | Illustrative | | AnimaPencil     | | Urdu        | |
+| | Illustrative | | CheyenneAlt     | | Urdu        | |
+| | LowVRAM      | | 4GB_Default     | | Urdu        | |
+| | LowVRAM      | | 4GB_Pony        | | Urdu        | |
+| | LowVRAM      | | 4GB_SDXL        | | Urdu        | |
+| | LowVRAM      | | VegaRT          | | Urdu        | |
+| | Pony         | | Pony            | | Urdu        | |
+| | Pony         | | PonyFaeTality   | | Urdu        | |
+| | Realistic    | | Juggernaut8     | | Urdu        | |
+| | Realistic    | | Juggernaut9     | | Urdu        | |
+| | Realistic    | | RealisticPhoto  | | Urdu        | |
+| | Realistic    | | RealVisXL       | | Urdu        | |
+| | SD1.5        | | SD1.5_RealVis   | | Urdu        | |
