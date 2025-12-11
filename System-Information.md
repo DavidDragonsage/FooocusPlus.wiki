@@ -1,4 +1,4 @@
-<img width="890" height="1150" alt="System Information - Location" src="https://github.com/user-attachments/assets/bd4c68cf-0ccd-4691-b375-a6e58ada1e2c" />
+<img width="700" height="1110" alt="System Information - Location" src="https://github.com/user-attachments/assets/28547069-5512-4ad8-a281-fa8a9a9103b3" />
 
 # The System Information List
 
@@ -19,5 +19,5 @@ On the second line, Smart Memory is a feature that allows generative base models
 
 The remainder of the Information lists video card data, installed programs, Gradio User Interface version, Torch and Xformer information (used to support the video card) and the current FooocusPlus version. These lines can be helpful for troubleshooting, especially to confirm whether the video card is being properly supported.
 
-<img width="1380" height="253" alt="System Information - From Advanced Checkbox" src="https://github.com/user-attachments/assets/23c69a84-3204-40ed-bb33-f5dec0393794" />
+<img width="890" height="467" alt="System Information with Links" src="https://github.com/user-attachments/assets/1139178e-5573-4ec1-b567-7432f5250a79" />
 
