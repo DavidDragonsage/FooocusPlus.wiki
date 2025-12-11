@@ -48,7 +48,7 @@ A glance at the Models tab shows the base model assigned to a specific preset, b
 | | Realistic    | | RealVisXL       | | RealvisXLv40_v40Bakedvae.safetensors                          | |
 | | SD1.5        | | SD1.5_RealVis   | | SD1.5/realisticVisionV60B1_v51VAE.safetensors                 | |
 
-The final image displays an output from the HyperFlux1S5 example selected in the images above, with the addition of the High Fashion and Rossetti Science Fictions styles and the FluxDFaeTasticDetails LoRA.
+The final image displays an output from the HyperFlux1S5 preset selected in the images above, with the addition of the High Fashion and Rossetti Science Fictions styles and the FluxDFaeTasticDetails LoRA.
 
 <img width="890" height="707" alt="HyperFlux1S5 Sample Image" src="https://github.com/user-attachments/assets/df30b589-1797-428b-a2dd-e745790603b4" />
 
