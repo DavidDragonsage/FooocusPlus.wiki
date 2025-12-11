@@ -44,7 +44,7 @@ FooocusPlus version information is shown as an overlay in the bottom left corner
 
 The versioning system is tracked in the [FooocusPlus log](https://github.com/DavidDragonsage/FooocusPlus/blob/main/fooocusplus_log.md). When running FooocusPlus, a link to this log file is provided at the bottom of the Extras tab, underneath System Information.
 
-<img width="750" height="403" alt="Updates   Versions System Information" src="https://github.com/user-attachments/assets/49fea902-bf9e-4a95-96ca-cfbfc02b813b" />
+<img width="700" height="447" alt="Updates   Versions System Information" src="https://github.com/user-attachments/assets/9cce17b2-ff63-4b69-9339-26f2152db671" />
 
 ## Updating Messages
 
