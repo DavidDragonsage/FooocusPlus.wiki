@@ -19,7 +19,7 @@ On the second line, Smart Memory is a feature that allows generative base models
 
 The remainder of the Information lists video card data, installed programs, Gradio User Interface version, Torch and Xformer information (used to support the video card) and the current FooocusPlus version. These lines can be helpful for troubleshooting, especially to confirm whether the video card is being properly supported.
 
-And at the bottom there are links to this page, to the Wiki article [https://github.com/DavidDragonsage/FooocusPlus/wiki/Updates-&-Versions](https://github.com/DavidDragonsage/FooocusPlus/wiki/Updates-&-Versions) and to [Version Info](https://github.com/DavidDragonsage/FooocusPlus/blob/main/fooocusplus_log.md) (the FooocusPlus log).
+And at the bottom there are links to this page, to the Wiki article [Updates & Versions](https://github.com/DavidDragonsage/FooocusPlus/wiki/Updates-&-Versions) and to [Version Info](https://github.com/DavidDragonsage/FooocusPlus/blob/main/fooocusplus_log.md) (the FooocusPlus log).
 
 <img width="890" height="467" alt="System Information with Links" src="https://github.com/user-attachments/assets/1139178e-5573-4ec1-b567-7432f5250a79" />
 
