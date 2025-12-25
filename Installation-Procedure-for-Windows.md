@@ -33,7 +33,7 @@ If you were using a pre-release or Beta version of FooocusPlus, please be sure t
 
 6. Now double-click on the _run_FooocusPlus.bat_ file to load FooocusPlus for the first time. It will download some additional components automatically on the first run.
 
-## Language and Preset Startup Files
+## Language & Preset Startup Files
 
 Language and optional preset startup files are available in the FooocusPlus\UserDir\batch_startups folder. Please copy whatever you need to the FooocusPlus folder before using them.
 
