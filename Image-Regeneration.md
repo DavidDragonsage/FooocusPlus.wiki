@@ -18,7 +18,7 @@ FooocusPlus offers three methods to do so:
 
 ## Apply Metadata is Not Available
 
-To regenerate the example at the top of this article, we will try the first method: load the image into the Metadata window at the bottom of the Settings pane. But unfortunately the Apply Metadata button does not activate, so this seems to be a deadend.
+To regenerate the example at the top of this article, we will try the first method: load the image into the Metadata window at the bottom of the Settings pane. But unfortunately the "Apply Metadata" button cannot be activated, so this is a deadend.
 
 <img width="700" height="402" alt="A1111 Metadata" src="https://github.com/user-attachments/assets/3d43b7f5-a0e1-4dcf-b311-d3757b2a34cb" />
 
@@ -36,7 +36,7 @@ Fortunately the log is intact. Press "Copy to Clipboard" to retrieve the paramet
 
 ## Paste into the Prompt & Load Parameters
 
-If using Windows, use Control-V to paste the metadata into the main prompt. Then press Load Parameters.
+If using Windows, use Control-V to paste the metadata into the main prompt. Then press "Load Parameters".
 
 <img width="700" height="977" alt="Fooocus Metadata Scheme" src="https://github.com/user-attachments/assets/b179203b-e389-478e-8c81-e9eb81f8097e" />
 
@@ -54,13 +54,13 @@ The image can be successfully regenerated as shown.
 
 ## Apply Metadata from a Fooocus Image 
 
-The newly regenerated image contains Fooocus metadata, so it could be loaded as shown. This is not necessary at this point, but typically the Apply Metadata method saves a couple of steps.
+The newly regenerated image contains Fooocus metadata, so it could be loaded as shown. This is not necessary at this point, but typically the "Apply Metadata" method saves a couple of steps.
 
 <img width="890" height="428" alt="Regenerate from Catalog" src="https://github.com/user-attachments/assets/e52c273d-4dc7-406e-ba20-6fa2354750be" />
 
-## Regenerate from the Catalogue
+## Regenerate from Catalogue
 
-Or find the image in the catalogue and Regenerate.
+Or find the image in the catalogue and "Regenerate".
 
 ## Obsolete FooocusPlus Versions Prevent Regeneration
 
