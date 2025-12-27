@@ -1,0 +1,30 @@
+<img width="1344" height="752" alt="2025-09-18_22-08-56_2100" src="https://github.com/user-attachments/assets/4c94126b-9a19-480f-a878-db719a7f52a3" />
+
+# Image Regeneration
+
+There are times when you want to recreate a favourite image and perhaps use a different setting, have the subject do something else or interact with another character. There are several ways to do this, including Inpainting and Image Prompt, but sometimes the best way is to ensure you can regenerate the image using the original parameters, then alter the prompt to introduce alterations.
+
+FooocusPlus offers three methods to do so:
+
+1. The "Metadata" tab at the bottom of the Settings pane
+
+2. The "Regenerate" button accessed through the Generated Images Catalog
+
+3. The "Copy to Clipboard" button from the Image Log
+
+<img width="700" height="894" alt="Cannot Apply Metadata" src="https://github.com/user-attachments/assets/8d3e720e-6a8e-47da-8379-1a5b3cbd83a7" />
+
+To regenerate the example at the top of this article, we will try the first method: load the image into the Metadata window at the bottom of the Settings pane. But unfortunately the Apply Metadata button does not activate, so this seems to be a deadend.
+
+<img width="700" height="402" alt="A1111 Metadata" src="https://github.com/user-attachments/assets/3d43b7f5-a0e1-4dcf-b311-d3757b2a34cb" />
+
+By opening the "Preview Metadata" accordion and scrolling to the bottom, we see that the image was saved with A1111 metadata. This cannot be used for regeneration with FooocusPlus.
+
+<img width="890" height="991" alt="Copy from Log" src="https://github.com/user-attachments/assets/2b8e15a2-7d80-439e-a80e-c8625c3de8fa" />
+
+Fortunately the log is intact. Press "Copy to Clipboard" to retrieve the parameters.
+
+<img width="890" height="305" alt="Load Parameters" src="https://github.com/user-attachments/assets/1f878934-31e9-4bac-be50-cdd649cc87ed" />
+
+If using Windows, use Control-V to paste the metadata into the main prompt. Then press Load Parameters.
+
