@@ -15,10 +15,10 @@ It is not uncommon for a generative AI user to want the same subject or characte
 In the case of storyboard creation, only the first two options - Freeze a Specific Seed and prompt consistency - are practical because the image grid must be created from a single batch of images.
 
 <img width="890" height="750" alt="Image log for Chadian warrior" src="https://github.com/user-attachments/assets/4bab62c6-828b-48c9-92ec-c0e08b061049" />
-
+## Regenerate Image from Log
 
 While tuning the Rossetti Science Fiction style, I came across a subject that I thought would be interesting as a character in a story, the one shown above. To continue the story from the scene we will need to regenerate this image, as well as three new ones.
 
 Note that this image was saved using Automatic1111 metadata so we cannot regenerate it from the image. Fortunately we still have an intact log and can [Copy to Clipboard](https://github.com/DavidDragonsage/FooocusPlus/wiki/Image-Regeneration#copy-metadata-from-log-to-clipboard) and [Load Parameters](https://github.com/DavidDragonsage/FooocusPlus/wiki/Image-Regeneration#copy-metadata-from-log-to-clipboard).
 
-
+*** Under Construction
