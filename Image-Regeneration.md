@@ -1,4 +1,4 @@
-<img width="1344" height="752" alt="2025-09-18_22-08-56_2100" src="https://github.com/user-attachments/assets/4c94126b-9a19-480f-a878-db719a7f52a3" />
+<img width="890" height="498" alt="Original Image" src="https://github.com/user-attachments/assets/ce03654f-eca0-4ecb-929f-4f16551bee97" />
 
 # Image Regeneration
 
@@ -28,3 +28,6 @@ Fortunately the log is intact. Press "Copy to Clipboard" to retrieve the paramet
 
 If using Windows, use Control-V to paste the metadata into the main prompt. Then press Load Parameters.
 
+<img width="890" height="852" alt="Regenerate Image" src="https://github.com/user-attachments/assets/5b079642-a4a1-470e-8166-e61092624998" />
+
+The image can be successfully regenerated.
