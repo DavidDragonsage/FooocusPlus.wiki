@@ -54,7 +54,7 @@ The image can be successfully regenerated as shown.
 
 ## Apply Metadata from a Fooocus Image 
 
-The regenerated image now contains Fooocus metadata, so it could be loaded as shown. This is necessary at this point, but typically the Apply Metadata route saves a couple of steps.
+The newly regenerated image contains Fooocus metadata, so it could be loaded as shown. This is not necessary at this point, but typically the Apply Metadata method saves a couple of steps.
 
 <img width="890" height="428" alt="Regenerate from Catalog" src="https://github.com/user-attachments/assets/e52c273d-4dc7-406e-ba20-6fa2354750be" />
 
