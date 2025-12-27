@@ -2,7 +2,7 @@
 
 # Image Regeneration
 
-There are times when you want to recreate a favourite image and perhaps use a different setting, have the subject do something else or interact with another character. There are several ways to do this, including Inpainting and Image Prompt, but sometimes the best way is to ensure you can regenerate the image using the original parameters, then alter the prompt to introduce alterations.
+There are times when you want to recreate a favourite image and perhaps use a different setting, have the subject do something else or interact with another character. There are several ways to do this, including Inpainting and Image Prompt, but sometimes the best way is to ensure you can regenerate the image using the original parameters, then alter the prompt to make changes.
 
 ## Three Regenerative Methods
 
