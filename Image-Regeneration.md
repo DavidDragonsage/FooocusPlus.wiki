@@ -64,7 +64,7 @@ Or find the image in the catalogue and "Regenerate".
 
 ## Obsolete FooocusPlus Versions Prevent Regeneration
 
-But there are cases where regeneration is not possible, as with the log image shown below. Although the metadata loads perfectly, the same image cannot be recreated. The image was created with FooocusPlus 1.0.6 and in order to support new graphics card technologies the Python libraries involved in generation have been changed. Describe Image could be of some use in recreating a similar image but it would not be an exact copy.
+But there are cases where regeneration is not possible, as with the log image shown below. Although the metadata loads perfectly, the same image cannot be recreated. The image was created with FooocusPlus 1.0.6 and in order to support new graphics card technologies the Python libraries involved in generation have been changed. "Describe Image" could be of some use in recreating a similar image but it would not be an exact copy.
 
 <img width="890" height="745" alt="Not Recoverable" src="https://github.com/user-attachments/assets/4b417f6e-00ba-4608-977e-b3eb30f9b268" />
 
