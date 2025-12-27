@@ -28,6 +28,22 @@ Fortunately the log is intact. Press "Copy to Clipboard" to retrieve the paramet
 
 If using Windows, use Control-V to paste the metadata into the main prompt. Then press Load Parameters.
 
+<img width="700" height="977" alt="Fooocus Metadata Scheme" src="https://github.com/user-attachments/assets/b179203b-e389-478e-8c81-e9eb81f8097e" />
+
+For the purpose of this exercise, we will ensure that this time the image is created with Fooocus metadata.
+
 <img width="890" height="852" alt="Regenerate Image" src="https://github.com/user-attachments/assets/5b079642-a4a1-470e-8166-e61092624998" />
 
-The image can be successfully regenerated.
+The image can be successfully regenerated as shown.
+
+<img width="700" height="755" alt="Apply Metadata" src="https://github.com/user-attachments/assets/f2dd3c8e-a3ec-4b0a-b7ef-00b05255ccdf" />
+
+The regenerated image contains Fooocus metadata, so it could be loaded as shown. Not that it is necessary at this point, but typically the Apply Metadata route saves a couple of steps.
+
+<img width="890" height="428" alt="Regenerate from Catalog" src="https://github.com/user-attachments/assets/e52c273d-4dc7-406e-ba20-6fa2354750be" />
+
+Or find the image in the catalogue and Regenerate.
+
+But there are cases where regeneration is not possible, as with the log image shown below. Although the metadata loads perfectly, the same image cannot be recreated. This image was created with 
+
+
