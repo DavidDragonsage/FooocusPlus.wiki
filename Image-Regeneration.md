@@ -22,7 +22,7 @@ To regenerate the example at the top of this article, we will try the first meth
 
 <img width="700" height="402" alt="A1111 Metadata" src="https://github.com/user-attachments/assets/3d43b7f5-a0e1-4dcf-b311-d3757b2a34cb" />
 
-## Preview Metadata to Check for Fooocus Compatibility
+## Preview Metadata to Check Fooocus Compatibility
 
 By opening the "Preview Metadata" accordion and scrolling to the bottom, we see that the image was saved with A1111 metadata. This metadata cannot be used for regeneration with FooocusPlus.
 
