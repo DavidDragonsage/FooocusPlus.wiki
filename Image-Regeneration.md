@@ -14,7 +14,7 @@ FooocusPlus offers three methods to do so:
 
 3. The "Copy to Clipboard" button from the Image Log
 
-<img width="700" height="894" alt="Cannot Apply Metadata" src="https://github.com/user-attachments/assets/8d3e720e-6a8e-47da-8379-1a5b3cbd83a7" />
+<img width="700" height="764" alt="Cannot Apply Metadata" src="https://github.com/user-attachments/assets/1f7cfa14-ecc6-4e59-bc0d-5e5d6c9ccc3e" />
 
 ## Apply Metadata is Not Available
 
