@@ -18,7 +18,7 @@ In the case of storyboard creation, only the first two options - Freeze a Specif
 
 ## Regenerate Image from Log
 
-While tuning the Rossetti Science Fiction style, I came across a subject that I thought would be interesting as a character in a story, the one shown above. To continue the story from the scene we will need to regenerate this image, as well as three new ones.
+While tuning the Rossetti Science Fiction style, I came across a subject that I thought would be interesting as a character in a story, the one shown above. To continue the story from the scene we will need to regenerate this image, as well as create three new ones.
 
 Note that this image was saved using Automatic1111 metadata so we cannot regenerate it from the image. Fortunately we still have an intact log and can [Copy to Clipboard](https://github.com/DavidDragonsage/FooocusPlus/wiki/Image-Regeneration#copy-metadata-from-log-to-clipboard) and [Load Parameters](https://github.com/DavidDragonsage/FooocusPlus/wiki/Image-Regeneration#copy-metadata-from-log-to-clipboard).
 
