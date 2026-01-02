@@ -1,4 +1,4 @@
-<img width="1344" height="752" alt="Image Seed Control Header" src="https://github.com/user-attachments/assets/ce62a418-02fc-47b1-8a90-ae345d76909a" />
+<img width="890" height="498" alt="Image Seed Control Header" src="https://github.com/user-attachments/assets/0b3c1cb3-0df9-4176-b286-dcf0d5f7e93d" />
 
 #Image Seed Control
 
