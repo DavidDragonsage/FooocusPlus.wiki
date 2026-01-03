@@ -8,6 +8,7 @@ Using the same prompt (including styles) and the same image processing parameter
 
 To maximize diversity, it is important that the seed value is chosen in a truly random way. While personal computers typically use pseudo-random number generators that do not actually achieve perfect randomness, they are random enough for the generative process.
 
+<img width="1344" height="752" alt="Random Number Generator" src="https://github.com/user-attachments/assets/416e23d2-91f8-486f-b423-42cbc5886d94" />
 
 
 
