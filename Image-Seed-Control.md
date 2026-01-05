@@ -18,7 +18,7 @@ To maximize diversity, it is important that the seed value is chosen in a truly 
 
 By default, FooocusPlus starts with Random Seed selected, as shown above. In this mode a new random seed is chosen at the beginning of a generative batch. For each image created within the batch the seed is incremented by one. Adding one to the initial seed value should create a new and completely random image.
 
-<img width="2688" height="1504" alt="Batch of Four Random Images" src="https://github.com/user-attachments/assets/ea23a038-049e-4536-8f66-63ed35ac5d32" />
+<img width="890" height="498" alt="Batch of Four Random Images" src="https://github.com/user-attachments/assets/8e068a1f-568f-4030-911c-48fc126efbe9" />
 
 ## A Standard Batch of Random Images
 
@@ -35,7 +35,7 @@ When the Random Seed checkbox is deselected, the Specific Seed box appears. The 
 The first batch used this prompt:
 `a __canadian__ man and a __canadian__ woman smile in a New Year's greeting on the street of a __canadian_city__`
 
-<img width="2688" height="1504" alt="Same Subjects - Different City" src="https://github.com/user-attachments/assets/ae7d3dcb-d938-4f05-8d6f-08c442e2dfef" />
+<img width="890" height="498" alt="Same Subjects - Different City" src="https://github.com/user-attachments/assets/b3e2e341-1a1c-429a-93cc-b1fec9aa2d60" />
 
 ## Same Subjects, Different City
 
