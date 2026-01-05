@@ -37,6 +37,8 @@ The first batch used this prompt:
 `a __canadian__ man and a __canadian__ woman smile in a New Year's greeting on the street of a __canadian_city__
 `
 
+A simple prompt using three wildcards and the Default preset.
+
 <img width="890" height="498" alt="Same Subjects - Different City" src="https://github.com/user-attachments/assets/b3e2e341-1a1c-429a-93cc-b1fec9aa2d60" />
 
 ## Same Subjects, Different City
