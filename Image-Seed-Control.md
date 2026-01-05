@@ -33,6 +33,7 @@ What if we wanted to change the prompt and see how this batch turned out?
 When the Random Seed checkbox is deselected, the Specific Seed box appears. The seed number shown is the first number used in the last batch of images. In this case the number is 7509075761779731798 as revealed above. This number could be changed by typing a new 19 digit number into the box but in this case we will leave it as is.
 
 The first batch used this prompt:
+
 `a __canadian__ man and a __canadian__ woman smile in a New Year's greeting on the street of a __canadian_city__`
 
 <img width="890" height="498" alt="Same Subjects - Different City" src="https://github.com/user-attachments/assets/b3e2e341-1a1c-429a-93cc-b1fec9aa2d60" />
@@ -40,6 +41,7 @@ The first batch used this prompt:
 ## Same Subjects, Different City
 
 But using the same sequence of seeds, this example shows the results of changing the __canadian_city__ wildcard to the __nationality__ wildcard plus the word "city":
+
 `a __canadian__ man and a __canadian__ woman smile in a New Year's greeting on the street of a __nationality__ city`
 
 Our four sets of subjects have been transported elsewhere to celebrate New Year!
@@ -50,6 +52,7 @@ Our four sets of subjects have been transported elsewhere to celebrate New Year!
 
 Using a Specific Seed is the key to maintaining [Character Consistency](https://github.com/DavidDragonsage/FooocusPlus/wiki/Character-Consistency-&-Storyboards#character-consistency), the ability to use the same subject or subjects in different situations, with different clothing, or doing different things.
 
+<img width="2688" height="1504" alt="Same Pair - Different Activities" src="https://github.com/user-attachments/assets/94a4dce4-4f09-414c-b6ad-efe252da0e6f" />
 
 
 🚧👷
