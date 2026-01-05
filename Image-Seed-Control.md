@@ -34,7 +34,8 @@ When the Random Seed checkbox is deselected, the Specific Seed box appears. The 
 
 The first batch used this prompt:
 
-`a __canadian__ man and a __canadian__ woman smile in a New Year's greeting on the street of a __canadian_city__`
+`a __canadian__ man and a __canadian__ woman smile in a New Year's greeting on the street of a __canadian_city__
+`
 
 <img width="890" height="498" alt="Same Subjects - Different City" src="https://github.com/user-attachments/assets/b3e2e341-1a1c-429a-93cc-b1fec9aa2d60" />
 
@@ -60,9 +61,11 @@ In theory, a frozen seed should enable a batch of images to display the same sub
 
 <img width="700" height="662" alt="Extra Variation" src="https://github.com/user-attachments/assets/d10aa45a-3f67-49b9-bf6e-bf7f53a57a7a" />
 
-With the Extra Variation option, the seed for each image in a batch is not incremented by one. Instead a new nonconsecutive random number is chosen for each image. The big disadvantage to this is that it is impossible to automatically repeat the sequence if so desired. As to whether using a nonconsecutive number actually causes more randomness, that is the subject for debate. While I understand the arguments that this does not cause extra randomness - even though we are dealing with pseudo-random numbers rather than truly random ones - there are times when I have been pleased to use this option when I become impatient with seeing the same patterns repeat over and over again.
+## Extra Variation
 
-Like Frozen Seed, Extra Variation can be used with either the Random Seed or Specific Seed modes. In the final example, Extra Variation is used with the original prompt and the same specific seed. The first image is therefore identical to the original example, but the remaining three images are radically different.
+With the Extra Variation option, the seed for each image in a batch is not incremented by one. Instead a new nonconsecutive random number is chosen for each image. The big disadvantage to this is that it is impossible to automatically repeat the sequence if so desired. As to whether using a nonconsecutive number actually causes more randomness, that is a subject for debate. While I understand the arguments that this does not cause extra randomness - even though we are dealing with pseudo-random numbers rather than truly random ones - there are times when I have been pleased to use this option when I become impatient with seeing the same patterns repeat over and over again.
+
+Like Frozen Seed, Extra Variation can be used in either the Random Seed or Specific Seed modes. In the final example, Extra Variation is used with the original prompt and the same specific seed. The first image is therefore identical to the original example, but the remaining three images are quite different.
 
 <img width="890" height="498" alt="Batch of Four Extra Variations" src="https://github.com/user-attachments/assets/d8dec784-b3b4-4242-aa48-854071dfe872" />
 
