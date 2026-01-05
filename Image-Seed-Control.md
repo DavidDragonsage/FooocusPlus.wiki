@@ -34,8 +34,7 @@ When the Random Seed checkbox is deselected, the Specific Seed box appears. The 
 
 The first batch used this prompt:
 
-`a __canadian__ man and a __canadian__ woman smile in a New Year's greeting on the street of a __canadian_city__
-`
+`a __canadian__ man and a __canadian__ woman smile in a New Year's greeting on the street of a __canadian_city__`
 
 A simple prompt using three wildcards and the Default preset.
 
@@ -53,7 +52,7 @@ Our four sets of subjects have been transported elsewhere to celebrate New Year!
 
 ## Freeze Seed
 
-Using a Specific Seed is the key to maintaining [Character Consistency](https://github.com/DavidDragonsage/FooocusPlus/wiki/Character-Consistency-&-Storyboards#character-consistency). With Freeze Seed enabled the Specific Seed will not increment for each new image in a batch. By using wildcards or a prompt array, the same subject or subjects can be shown in different situations, with different clothing, or doing different things.
+Using a Specific Seed is the key to maintaining [Character Consistency](https://github.com/DavidDragonsage/FooocusPlus/wiki/Character-Consistency-&-Storyboards#character-consistency). With Freeze Seed enabled the Specific Seed will not increment for each new image in a batch. By using [wildcards](https://github.com/DavidDragonsage/FooocusPlus/wiki/Language-Interpretation-and-Wildcards#what-is-a-wildcard) or a [prompt array](https://github.com/DavidDragonsage/FooocusPlus/wiki/Prompt-Arrays), the same subject or subjects can be shown in different situations, with different clothing, or doing different things.
 
 <img width="890" height="498" alt="Same Pair - Different Activities" src="https://github.com/user-attachments/assets/9ee898b2-5d38-4384-b6ae-6b39eb0809f7" />
 
