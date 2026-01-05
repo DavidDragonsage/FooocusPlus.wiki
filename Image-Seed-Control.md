@@ -52,7 +52,7 @@ Our four sets of subjects have been transported elsewhere to celebrate New Year!
 
 Using a Specific Seed is the key to maintaining [Character Consistency](https://github.com/DavidDragonsage/FooocusPlus/wiki/Character-Consistency-&-Storyboards#character-consistency), the ability to use the same subject or subjects in different situations, with different clothing, or doing different things.
 
-<img width="2688" height="1504" alt="Same Pair - Different Activities" src="https://github.com/user-attachments/assets/94a4dce4-4f09-414c-b6ad-efe252da0e6f" />
+<img width="890" height="498" alt="Same Pair - Different Activities" src="https://github.com/user-attachments/assets/9ee898b2-5d38-4384-b6ae-6b39eb0809f7" />
 
 
 🚧👷
