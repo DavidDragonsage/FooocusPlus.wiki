@@ -59,7 +59,7 @@ Using a Specific Seed is the key to maintaining [Character Consistency](https://
 
 ## Same Pair, Different Activities
 
-In theory, a frozen seed should enable a batch of images to display the same subjects in different scenarios. However, we are using an SDXL model and the inconsistent results in the example show that character consistency typically requires the use of a more advanced model such as a model in the Flux1 Dev series, as demonstrated in [Character Consistency & Storyboards](https://github.com/DavidDragonsage/FooocusPlus/wiki/Character-Consistency-&-Storyboards).
+In theory, a frozen seed should enable a batch of images to display the same subjects in different scenarios. However, we are using an SDXL model and the inconsistent results in the example show that character consistency typically requires the use of a more advanced model such as a one in the Flux1 Dev series, as demonstrated in [Character Consistency & Storyboards](https://github.com/DavidDragonsage/FooocusPlus/wiki/Character-Consistency-&-Storyboards).
 
 <img width="700" height="662" alt="Extra Variation" src="https://github.com/user-attachments/assets/d10aa45a-3f67-49b9-bf6e-bf7f53a57a7a" />
 
