@@ -62,7 +62,7 @@ For this set we are using the description and seed for the initial pair with a p
 
 `a Multi-Ethnic Canadian man and a English Canadian woman [[run through the forest | walk across the desert | embrace on a mountain top | dance on the beach]]`
 
-In theory, a frozen seed should enable a batch of images to display the same subjects in different scenarios. However, we are using an SDXL model and the inconsistent results in the example show that character consistency typically requires the use of a more advanced model such as a one in the Flux1 Dev series, as demonstrated in [Character Consistency & Storyboards](https://github.com/DavidDragonsage/FooocusPlus/wiki/Character-Consistency-&-Storyboards).
+In theory, a frozen seed should enable a batch of images to display the same subjects in different scenarios. However, we are using an SDXL model and the inconsistent results in the example demonstrate that character consistency typically requires the use of a more advanced model such as a one in the Flux1 Dev series, as illustrated in [Character Consistency & Storyboards](https://github.com/DavidDragonsage/FooocusPlus/wiki/Character-Consistency-&-Storyboards).
 
 <img width="700" height="662" alt="Extra Variation" src="https://github.com/user-attachments/assets/d10aa45a-3f67-49b9-bf6e-bf7f53a57a7a" />
 
