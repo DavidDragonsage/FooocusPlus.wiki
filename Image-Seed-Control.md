@@ -50,10 +50,19 @@ Our four sets of subjects have been transported elsewhere to celebrate New Year!
 
 ## Freeze Seed
 
-Using a Specific Seed is the key to maintaining [Character Consistency](https://github.com/DavidDragonsage/FooocusPlus/wiki/Character-Consistency-&-Storyboards#character-consistency), the ability to use the same subject or subjects in different situations, with different clothing, or doing different things.
+Using a Specific Seed is the key to maintaining [Character Consistency](https://github.com/DavidDragonsage/FooocusPlus/wiki/Character-Consistency-&-Storyboards#character-consistency). With Freeze Seed enabled the Specific Seed will not increment for each new image in a batch. By using wildcards or a prompt array, the same subject or subjects can be shown in different situations, with different clothing, or doing different things.
 
 <img width="890" height="498" alt="Same Pair - Different Activities" src="https://github.com/user-attachments/assets/9ee898b2-5d38-4384-b6ae-6b39eb0809f7" />
 
+## Same Pair, Different Activities
 
-🚧👷
-*** UNDER CONSTRUCTION ***
+In theory, a frozen seed should enable a batch of images to display the same subjects in different scenarios. However, we are using an SDXL model and the inconsistent results in the example show that character consistency typically requires the use of a more advanced model such as a model in the Flux1 Dev series, as demonstrated in [Character Consistency & Storyboards](https://github.com/DavidDragonsage/FooocusPlus/wiki/Character-Consistency-&-Storyboards).
+
+<img width="700" height="662" alt="Extra Variation" src="https://github.com/user-attachments/assets/d10aa45a-3f67-49b9-bf6e-bf7f53a57a7a" />
+
+With the Extra Variation option, the seed for each image in a batch is not incremented by one. Instead a new nonconsecutive random number is chosen for each image. The big disadvantage to this is that it is impossible to automatically repeat the sequence if so desired. As to whether using a nonconsecutive number actually causes more randomness, that is the subject for debate. While I understand the arguments that this does not cause extra randomness - even though we are dealing with pseudo-random numbers rather than truly random ones - there are times when I have been pleased to use this option when I become impatient with seeing the same patterns repeat over and over again.
+
+Like Frozen Seed, Extra Variation can be used with either the Random Seed or Specific Seed modes. In the final example, Extra Variation is used with the original prompt and the same specific seed. The first image is therefore identical to the original example, but the remaining three images are radically different.
+
+<img width="890" height="498" alt="Batch of Four Extra Variations" src="https://github.com/user-attachments/assets/d8dec784-b3b4-4242-aa48-854071dfe872" />
+
