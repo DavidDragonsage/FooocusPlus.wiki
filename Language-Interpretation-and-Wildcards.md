@@ -2,9 +2,9 @@
 
 # Important Note: Wildcards Must be Used with English Text
 
-If you are running FooocusPlus in an alternative language, it interprets the names of the wildcards and their contents, as shown in Hindi above.
+If you are running FooocusPlus in an alternative language, it displays the names of the wildcards and their contents in that language, as demonstrated in Hindi text above.
 
-But if you are working in an alternate language, the prompt should be translated into English before inserting the wildcards. If you try to insert wildcards into non-English text the wildcard name will simply be translated and it will not be processed as a wildcard.
+But if you are working in an alternate language, the prompt must be translated into English if you are going to use wildcards. If you try to insert wildcards into non-English text the wildcard name will simply be translated and it will not be processed as a wildcard.
 
 <img width="511" height="333" alt="Language Wildcard Lines to Interpret" src="https://github.com/user-attachments/assets/7b37f9a9-5866-4250-89a2-ca155bdf7035" />
 
