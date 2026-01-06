@@ -1,19 +1,16 @@
-
-
-
-If you are running FooocusPlus in an alternative language, it interprets the names of the wildcards and their contents, as shown in Hindi below.
-
-### Important Note: Wildcards Must be Used with English Text
-
-If you are working in an alternate language, the prompt should be translated into English before inserting the wildcards. If you try to insert wildcards into non-English text the wildcard name will simply be translated and it will not be processed as a wildcard.
-
 <img width="1514" height="578" alt="Language wildcard translations in Hindi" src="https://github.com/user-attachments/assets/51cd30c9-dc08-4e74-8f6f-35bd8b43d24c" />
+
+# Important Note: Wildcards Must be Used with English Text
+
+If you are running FooocusPlus in an alternative language, it interprets the names of the wildcards and their contents, as shown in Hindi above.
+
+But if you are working in an alternate language, the prompt should be translated into English before inserting the wildcards. If you try to insert wildcards into non-English text the wildcard name will simply be translated and it will not be processed as a wildcard.
+
+<img width="511" height="333" alt="Language Wildcard Lines to Interpret" src="https://github.com/user-attachments/assets/7b37f9a9-5866-4250-89a2-ca155bdf7035" />
 
 ## Wildcard Interpretation Settings
 
 But the interpretation of Wildcard Contents can take a significant amount of time. Under the Extras tab, the number of "Wildcard Lines to Interpret" is adjustable. If set to 0, none of the Wildcard Contents will be translated.
-
-<img width="511" height="333" alt="Language Wildcard Lines to Interpret" src="https://github.com/user-attachments/assets/7b37f9a9-5866-4250-89a2-ca155bdf7035" />
 
 And this setting can be made semi-permanent by adjusting 
 
