@@ -11,7 +11,7 @@ _a grey traditional styled alien dressed as a garden gnome holding a piece of ch
 The following is a fairly comprehensive how-to guide on effective prompting for major SDXL-based models (including base SDXL, Juggernaut XL, Pony Diffusion, and other SDXL variants) versus Flux series models (Flux.1 dev/schnell/pro variants, including tuned ones like Flux.1 Krea dev or Z-Image-Turbo), with a focus on usage in Fooocus (or FooocusPlus/RuinedFooocus forks that support Flux).
 This guide highlights key differences in model architecture, prompt understanding, and best practices for success. Flux models represent a major leap in prompt adherence, natural language handling, and output quality compared to SDXL-era models, but they require adjusted techniques—especially since negative prompting is not supported (and often ineffective or ignored) in Flux, including in FooocusPlus implementations.
 
-**1. Core Differences Between SDXL-Family and Flux-Family Models**
+**Core Differences Between SDXL-Family and Flux-Family Models**
 <TABLE WIDTH=643 BORDER=3 BORDERCOLOR="#000000" CELLPADDING=2 CELLSPACING=0>
 	<COL WIDTH=98>
 	<COL WIDTH=258>
@@ -173,7 +173,7 @@ This guide highlights key differences in model architecture, prompt understandin
 --
 outperforms SDXL in raw quality and adherence, but SDXL-family models
 remain faster and more customisable via community fine-tunes.</FONT></P>
-<H3 CLASS="western"><FONT FACE="Arial, sans-serif">2. Best Practices
+<H3 CLASS="western"><FONT FACE="Arial, sans-serif">Best Practices
 for SDXL-Based Models (Including Juggernaut XL, Pony, etc.)</FONT></H3>
 <P CLASS="western"><FONT FACE="Arial, sans-serif">These models thrive
 on structured, weighted prompts. In Fooocus, use the prompt box +
