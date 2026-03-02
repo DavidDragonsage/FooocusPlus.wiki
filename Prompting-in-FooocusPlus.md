@@ -301,13 +301,13 @@ for comparison.</FONT></P>
 Fooocus auto-expansion (if enabled) for SDXL &mdash; it adds beauty
 boosters.</FONT></P>
 <LI><P CLASS="western" STYLE="margin-bottom: 0cm"><FONT FACE="Arial, sans-serif">For
-Flux: Rely on prompt alone more; avoid over-relying on styles/LoRAs
+Flux: Rely on prompt alone more; avoid over-relying on LoRAs
 (support varies).</FONT></P>
 <LI><P CLASS="western" STYLE="margin-bottom: 0cm"><FONT FACE="Arial, sans-serif">Test
 both families: SDXL for speed/customisation, Flux for superior
 quality/adherence.</FONT></P>
 <LI><P CLASS="western"><FONT FACE="Arial, sans-serif">Community
-resources if you get stuck: Ask at https://www.facebook.com/groups/fooocus (PureFooocus), or check Civitai
+resources if you get stuck: Ask at <A HREF="https://www.facebook.com/groups/fooocus" TARGET="_blank">PureFooocus</A>, or check Civitai
 for model-specific example prompts.</FONT></P>
 </UL>
 <P CLASS="western" STYLE="margin-bottom: 0cm"><BR>
