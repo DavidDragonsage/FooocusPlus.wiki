@@ -2,7 +2,11 @@
 
 **Prompting in FooocusPlus, basics and hints**.
 
-**NOTE:** This page is under construction
+The header image above was created with FooocusPlus, utilising Flux1.Dev with the following prompt along with the TC Coloured Pencil Full Art style.
+
+_a grey traditional styled alien dressed as a garden gnome holding a piece of chalk, standing in front of a large chalk board on a wall, covered in scribbled random chalk written gibberish words as if being punished in school_
+
+**NOTE:** This page is still under construction
 
 The following is a fairly comprehensive how-to guide on effective prompting for major SDXL-based models (including base SDXL, Juggernaut XL, Pony Diffusion, and other SDXL variants) versus Flux series models (Flux.1 dev/schnell/pro variants, including tuned ones like Flux.1 Krea dev or Z-Image-Turbo), with a focus on usage in Fooocus (or FooocusPlus/RuinedFooocus forks that support Flux).
 This guide highlights key differences in model architecture, prompt understanding, and best practices for success. Flux models represent a major leap in prompt adherence, natural language handling, and output quality compared to SDXL-era models, but they require adjusted techniques—especially since negative prompting is not supported (and often ineffective or ignored) in Flux, including in FooocusPlus implementations.
