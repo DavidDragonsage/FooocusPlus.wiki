@@ -307,7 +307,7 @@ Flux: Rely on prompt alone more; avoid over-relying on styles/LoRAs
 both families: SDXL for speed/customisation, Flux for superior
 quality/adherence.</FONT></P>
 <LI><P CLASS="western"><FONT FACE="Arial, sans-serif">Community
-resources if you get stuck: Ask here at PureFooocus, Check Civitai
+resources if you get stuck: Ask at https://www.facebook.com/groups/fooocus (PureFooocus), or check Civitai
 for model-specific example prompts.</FONT></P>
 </UL>
 <P CLASS="western" STYLE="margin-bottom: 0cm"><BR>
