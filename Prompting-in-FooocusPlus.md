@@ -162,8 +162,6 @@ This guide highlights key differences in model architecture, prompt understandin
 		</TR>
 	</TBODY>
 </TABLE>
-Flux generally outperforms SDXL in raw quality and adherence, but SDXL-family models remain faster and more customisable via community fine-tunes.
-
 <html>
 <body>
 <!--StartFragment-->
