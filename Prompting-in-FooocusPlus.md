@@ -2,11 +2,9 @@
 
 **Prompting in FooocusPlus, basics and hints**.
 
-The header image above was created with FooocusPlus, utilising Flux1.Dev with the following prompt along with the TC Coloured Pencil Full Art style.
+The header image above was created with FooocusPlus 1.0.9-13, utilising Flux1.Dev with the following prompt along with the TC Coloured Pencil Full Art style.
 
 _a grey traditional styled alien dressed as a garden gnome holding a piece of chalk, standing in front of a large chalk board on a wall, covered in scribbled random chalk written gibberish words as if being punished in school_
-
-**NOTE:** This page is still under construction
 
 The following is a fairly comprehensive how-to guide on effective prompting for major SDXL-based models (including base SDXL, Juggernaut XL, Pony Diffusion, and other SDXL variants) versus Flux series models (Flux.1 dev/schnell/pro variants, including tuned ones like Flux.1 Krea dev or Z-Image-Turbo), with a focus on usage in Fooocus (or FooocusPlus/RuinedFooocus forks that support Flux).
 This guide highlights key differences in model architecture, prompt understanding, and best practices for success. Flux models represent a major leap in prompt adherence, natural language handling, and output quality compared to SDXL-era models, but they require adjusted techniques—especially since negative prompting is not supported (and often ineffective or ignored) in Flux, including in FooocusPlus implementations.
@@ -183,10 +181,7 @@ styles + quality sliders.</FONT></P>
 Structure</FONT></STRONG><FONT FACE="Arial, sans-serif"> &mdash;
 Start with subject -- details -- style -- quality.</FONT></P>
 <UL>
-<LI><P CLASS="western" STYLE="margin-bottom: 0cm"><FONT FACE="Arial, sans-serif">Example
-base: &quot;1girl, solo, beautiful woman with long flowing red
-hair, blue eyes, wearing elegant Victorian dress, standing in misty
-forest at golden hour, highly detailed, masterpiece&quot;</FONT></P>
+<LI><P CLASS="western" STYLE="margin-bottom: 0cm"><FONT FACE="Arial, sans-serif">Example Prompt: "1girl, solo, beautiful woman with long flowing red hair, blue eyes, wearing elegant Victorian dress, standing in misty forest at golden hour, highly detailed, masterpiece"</FONT></P>
 <LI><P CLASS="western" STYLE="margin-bottom: 0cm"><FONT FACE="Arial, sans-serif">Add
 weights for emphasis: &quot;(masterpiece:1.3), (best quality:1.2),
 intricate details&quot;</FONT></P>
@@ -225,6 +220,11 @@ references sparingly.</FONT></P>
 <LI><P CLASS="western"><FONT FACE="Arial, sans-serif">For
 anime/Pony: Include &quot;anime style, detailed background&quot;
 and avoid realism boosters.</FONT></P>
+
+<img width="890" height="838" alt="sdxl" src="https://github.com/user-attachments/assets/adad4adb-9f97-4cce-a3de-40d45544cc06" />
+
+_Created with SDXL using the example prompt as shown above_
+
 </UL>
 </UL>
 <H3 CLASS="western"><FONT FACE="Arial, sans-serif">3. Best Practices
@@ -241,12 +241,8 @@ rephrase to exclude via inclusion of opposites).</FONT></P>
 Structure</FONT></STRONG><FONT FACE="Arial, sans-serif"> &mdash;
 Write naturally, like describing a scene to a director.</FONT></P>
 <UL>
-<LI><P CLASS="western" STYLE="margin-bottom: 0cm"><FONT FACE="Arial, sans-serif">Example:
-&quot;A cinematic portrait of a young woman with long wavy auburn
-hair and emerald green eyes, wearing a flowing white dress,
-standing confidently on a cliff-side at sunset with dramatic golden
-lighting and ocean waves crashing below, sharp focus, highly
-detailed, professional photography style&quot;</FONT></P>
+<LI><P CLASS="western" STYLE="margin-bottom: 0cm"><FONT FACE="Arial, sans-serif">Example Prompt:
+&quot;A cinematic portrait of a young woman with long wavy auburn hair and emerald green eyes, wearing a flowing white dress, standing confidently on a cliff-side at sunset with dramatic golden lighting and ocean waves crashing below, sharp focus, highly detailed, professional photography style&quot;</FONT></P>
 <LI><P CLASS="western" STYLE="margin-bottom: 0cm"><FONT FACE="Arial, sans-serif">Be
 explicit about placement/composition: &quot;foreground: woman
 facing camera, background: misty mountains, object A in front of
@@ -293,6 +289,11 @@ prioritise concise yet descriptive prompts.</FONT></P>
 <LI><P CLASS="western"><FONT FACE="Arial, sans-serif">Great for
 realism, complex scenes, hands/text &mdash; fewer fixes needed vs
 SDXL.</FONT></P>
+
+<img width="890" height="838" alt="flux1krea" src="https://github.com/user-attachments/assets/c07c898b-d299-4c22-87df-9c9b54c0d506" />
+
+_Created with Flux1Krea using the example prompt as shown above_
+
 </UL>
 </UL>
 <H3 CLASS="western" ALIGN=CENTER><FONT FACE="Arial, sans-serif">Final
