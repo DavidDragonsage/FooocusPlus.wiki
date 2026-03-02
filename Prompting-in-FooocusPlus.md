@@ -227,7 +227,7 @@ _Created with SDXL using the example prompt as shown above_
 
 </UL>
 </UL>
-<H3 CLASS="western"><FONT FACE="Arial, sans-serif">3. Best Practices
+<H3 CLASS="western"><FONT FACE="Arial, sans-serif">Best Practices
 for Flux Series Models (Flux.1 dev/schnell/pro, Krea dev,
 Z-Image-Turbo in Fooocus Plus)</FONT></H3>
 <P CLASS="western"><FONT FACE="Arial, sans-serif">Flux prefers
