@@ -23,7 +23,7 @@ Styles are grouped thematically on the stylesheet page. Here are key ones with w
 
 #### Core / Enhancement Styles
 - **No Style** — Raw prompt only (good for testing pure ideas).
-- **Fooocus V2** (if present) — Adds cinematic, detailed, emotional descriptors automatically (great base for realism).
+- **Fooocus V2** — Adds cinematic, detailed, emotional descriptors automatically (great base for realism).
 - **Fooocus Sharp** / **Fooocus Enhance** — Boosts sharpness, detail, and clarity (use for crisp final touches).
 
 #### Art Movements & Painting Styles
