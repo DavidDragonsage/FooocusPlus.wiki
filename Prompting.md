@@ -21,9 +21,9 @@ language handling, and output quality compared to SDXL-era models, but they
 require adjusted techniques—especially since </font><strong>
 <font FACE="Arial, sans-serif">negative prompting is not supported</font></strong><font FACE="Arial, sans-serif"> 
 (and often ineffective or ignored) in Flux.</font></p>
-<h3 CLASS="western" align="left"><font FACE="Arial, sans-serif">## 1. Core 
-## Differences<br>
-Core Differences Between SDXL-Family and Flux-Family Models</font></h3>
+## <b>1. Core Differences</b>
+
+<b>Core Differences Between SDXL-Family and Flux-Family Models</b>
 <table border="2" bordercolorlight="#000000" bordercolordark="#000000">
 	<tr>
 		<td align="center">
@@ -139,7 +139,7 @@ just as it does in the SDXL case <br>
 <span STYLE="font-weight: normal">Instead of reading text word-for-word, AI 
 breaks down input (prompts) and output into smaller chunks—such as characters, 
 partial words, or full words—known as tokens.</span></i></font></p>
-<h3 CLASS="western"><font FACE="Arial, sans-serif">2.Best Practices<br>
+<h3 CLASS="western"><font FACE="Arial, sans-serif">##2.Best Practices<br>
 Best Practices for SDXL-Based Models (Including Juggernaut XL, Pony, Elsewhere 
 etc.)</font></h3>
 <p CLASS="western"><font FACE="Arial, sans-serif">These models thrive on 
@@ -209,15 +209,11 @@ sliders.</font></p>
 <img width="890" height="838" alt="sdxl" src="https://github.com/user-attachments/assets/e7179270-c15e-43b7-9e87-3847ccbe4031" />
 	</ul>
 	</ul>
-<h3 CLASS="western"><font FACE="Arial, sans-serif">## 3. Best Practices<br>
-Best Practices for Flux Series Models (Flux.1 dev/schnell/pro, Krea dev in 
-Fooocus Plus)</font></h3>
-<p CLASS="western"><font FACE="Arial, sans-serif">Flux prefers human-like 
-descriptions. Negative prompts are not available at this point so do nothing (or 
-harm) — </font><strong><font FACE="Arial, sans-serif">avoid them entirely</font></strong><font FACE="Arial, sans-serif"> 
-in FooocusPlus for Flux. Instead, positively describe what you want (or rephrase 
-to exclude via inclusion of opposites).</font></p>
-<ul>
+## 3. Best Practices<br>
+Best Practices for Flux Series Models (Flux.1 dev/schnell/pro, Krea dev in FooocusPlus)
+Flux prefers human-like descriptions. Negative prompts are not available at this point so do nothing (or 
+harm) — **avoid them entirely** in FooocusPlus for Flux. Instead, positively describe what you want (or rephrase 
+to exclude via inclusion of opposites).
 	<li>
 	<p CLASS="western" STYLE="margin-bottom: 0cm"><strong>
 	<font FACE="Arial, sans-serif">Prompt Structure</font></strong><font FACE="Arial, sans-serif"> 
@@ -294,8 +290,7 @@ to exclude via inclusion of opposites).</font></p>
 	<p CLASS="western">
 	<img width="890" height="838" alt="flux" src="https://github.com/user-attachments/assets/37042f77-6338-47f0-8303-6f53a5349374" /></li>
 </ul>
-<h3 CLASS="western" ALIGN="left"><font FACE="Arial, sans-serif">## Final Tips to 
-## Succeed Across Models in FooocusPlus</font></h3>
+<h3 CLASS="western" ALIGN="left"><font FACE="Arial, sans-serif">### Final Tips to Succeed Across Models in FooocusPlus</font></h3>
 <ul>
 	<li>
 	<p CLASS="western" STYLE="margin-bottom: 0cm">
