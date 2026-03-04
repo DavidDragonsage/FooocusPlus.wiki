@@ -7,7 +7,7 @@ _a grey traditional styled alien dressed as a garden gnome holding a piece of ch
 
 The following is a fairly comprehensive how-to guide on effective prompting for major SDXL-based models (including base SDXL, Juggernaut XL, Pony Diffusion, and other SDXL variants) versus Flux series models (Flux.1 dev/schnell/pro variants, including tuned ones like Flux.1 Krea dev), with a focus on usage in FooocusPlus, a fork that supports Flux.
 This guide highlights key differences in model architecture, prompt understanding, and best practices for success. Flux models represent a major leap in prompt adherence, natural language handling, and output quality compared to SDXL-era models, but they require adjusted techniques—especially since negative prompting is not supported (and often ineffective or ignored) in Flux.
-## 1. Core Differences
+# 1. Core Differences
 
 Core Differences Between SDXL-Family and Flux-Family Models
 <table border="2" bordercolorlight="#000000" bordercolordark="#000000">
@@ -117,7 +117,7 @@ Flux generally outperforms SDXL in raw quality and adherence, but SDXL-family mo
 Fooocus auto-expansion: The Fooocus V2 style. Fooocus V2 works equally well for Flux models, but of course it has the potential to overwhelm the prompt or crowd out other styles, just as it does in the SDXL case
 *A beginners note on 'Tokens' - Instead of reading text word-for-word, AI breaks down input (prompts) and output into smaller chunks—such as characters, partial words, or full words—known as tokens.
 
-# 2.Best Practices
+# 2. Best Practices (SDXL)
 
 Best Practices for SDXL-Based Models (Including Juggernaut XL, Pony, Elsewhere etc.)
 These models thrive on structured, weighted prompts. In Fooocus, use the prompt box + styles + quality sliders
@@ -147,7 +147,7 @@ For anime/Pony: Include anime style, detailed background and avoid realism boost
 <img width="890" height="838" alt="sdxl" src="https://github.com/user-attachments/assets/e7179270-c15e-43b7-9e87-3847ccbe4031" />
 	
 	
-## 3. Best Practices
+# 3. Best Practices (Flux)
 Best Practices for Flux Series Models (Flux.1 dev/schnell/pro, Krea dev in FooocusPlus)
 Flux prefers human-like descriptions. Negative prompts are not available at this point so do nothing (or 
 harm) — **avoid them entirely** in FooocusPlus for Flux. Instead, positively describe what you want (or rephrase 
