@@ -75,4 +75,10 @@ For mood-heavy or trippy results:
 - **FooocusPlus extras**: This fork adds many advertising, food, and niche styles not in base Fooocus — experiment with the full list on the stylesheet page.
 
 ### Demonstration Images
+<img width="890" height="823" alt="2026-03-04_19-39-49_6428" src="https://github.com/user-attachments/assets/1ac99456-89f4-4e7f-ad06-5817be5e5dd6" />
+<img width="890" height="823" alt="2026-03-04_19-50-38_1737" src="https://github.com/user-attachments/assets/295d9b5f-48fa-4fa0-a8c4-b255896d5ffd" />
+<img width="890" height="823" alt="flux1" src="https://github.com/user-attachments/assets/19ce4658-fa02-46fb-b8e9-62b9e30e0a42" />
+<img width="890" height="823" alt="flux2" src="https://github.com/user-attachments/assets/381e5db8-ccdd-46f7-99e4-e3eaa246b193" />
+
+### Full Style List
 Head to https://daviddragonsage-fooocusplus.static.hf.space/index.html to browse every style with previews and exact prompt/negative additions.
