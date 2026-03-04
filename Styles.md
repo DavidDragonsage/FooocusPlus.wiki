@@ -7,7 +7,7 @@ Styles are one of the most powerful features in FooocusPlus (and original Fooocu
 - Many also add a **negative prompt** (things to avoid, like "ugly, deformed, blurry").
 - This lets you get professional, themed, or artistic results with minimal effort.
 - Some styles are very subtle (e.g., just adding realism or sharpness), while others are dramatic (e.g., turning a photo into full graffiti or surreal DMT art).
-- FooocusPlus includes **hundreds** of built-in styles — far more than base Fooocus — covering art history, advertising, 3D renders, fantasy, photography, and niche effects.
+- FooocusPlus includes **hundreds** of built-in styles — far more than base Fooocus — covering art history, advertising, 3D renders, fantasy, photography, and niche effects. A large number of styles were created with FooocusPlus in mind e.g. the **'TC'** series and as such are available only in FooocusPlus.
 
 ### How to Use Styles
 1. In the FooocusPlus interface, go to the **Style** section drop-down on the right side of your screen.
