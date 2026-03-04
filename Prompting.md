@@ -317,7 +317,7 @@ to exclude via inclusion of opposites).</font></p>
 	<p CLASS="western" STYLE="margin-bottom: 0cm">
 	<font FACE="Arial, sans-serif">Presets are an ideal way to get started, 
 	there is a Wiki page
-	<a href="https://github.com/DavidDragonsage/FooocusPlus/wiki/Preset-&-Model-Table">
+	<a href="https://github.com/DavidDragonsage/FooocusPlus/wiki/Presets-An-Introduction">
 	here</a> for your reference and guidance.</font></li>
 	<li>
 	<p CLASS="western" STYLE="margin-bottom: 0cm">
