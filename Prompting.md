@@ -1,6 +1,6 @@
 <img width="890" height="838" alt="header" src="https://github.com/user-attachments/assets/862ead95-c93a-458b-8d98-3ac2b719e88f" />
 
-**Prompting in FooocusPlus, basics and hints**.
+## Prompting in FooocusPlus: Basics & Hints
 
 The header image above was created with FooocusPlus 1.0.9-13, utilising Flux1.Dev with the following prompt along with the TC Coloured Pencil Full Art style.
 _a grey traditional styled alien dressed as a garden gnome holding a piece of chalk, standing in front of a large chalk board on a wall, covered in scribbled random chalk written gibberish words as if being punished in school_
@@ -15,8 +15,8 @@ Core Differences Between SDXL-Family and Flux-Family Models
 		<td align="center">
 		Base Model</font></td>
 		<td width="617" align="center">
-		SDXL-Family (SDXL, 
-		Juggernaut, Elsewhere, Pony, etc.)</font></td>
+		SDXL-Family: SDXL, Elsewhere (the Default),
+		Juggernaut, Pony, etc.</font></td>
 		<td width="548" align="center">
 		Flux-Family 
 		(Flux.1, Krea dev, etc.)</font></td>
@@ -115,7 +115,7 @@ Core Differences Between SDXL-Family and Flux-Family Models
 </table>
 Flux generally outperforms SDXL in raw quality and adherence, but SDXL-family models remain faster and more customisable via community fine-tunes.
 Fooocus auto-expansion: The Fooocus V2 style. Fooocus V2 works equally well for Flux models, but of course it has the potential to overwhelm the prompt or crowd out other styles, just as it does in the SDXL case
-*A beginners note on 'Tokens' - Instead of reading text word-for-word, AI breaks down input (prompts) and output into smaller chunks—such as characters, partial words, or full words—known as tokens.
+*A beginners note on 'Tokens' - Instead of reading text word-for-word, AI breaks down input (prompts) and output into smaller chunks—such as characters, partial words, or full words—known as tokens.<br><br>
 
 # 2. Best Practices (SDXL)
 
@@ -192,4 +192,4 @@ Presets are an ideal way to get started, there is a Wiki page <a href="https://g
 
 Styles are also another way to improve your image output, you can find more information and demonstrations of Styles, e.g. what they do etc <a href="https://github.com/DavidDragonsage/FooocusPlus/wiki/Styles">here</a> at this Wiki page.
 	
-Community resources if you get stuck: Ask here at <a href="https://www.facebook.com/groups/fooocus"> PureFooocus</a>, Check <a href="https://civitai.com/models">Civitai</a> for model-specific example prompts.
+Community resources if you get stuck: Ask here at <a href="https://www.facebook.com/groups/fooocus">Pure Fooocus AI</a> or check <a href="https://civitai.com/models">Civitai</a> for model-specific example prompts.
