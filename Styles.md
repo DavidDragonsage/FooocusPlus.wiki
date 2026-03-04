@@ -28,12 +28,12 @@ Styles are grouped thematically on the stylesheet page. Here are key ones with w
 
 #### Art Movements & Painting Styles
 These transform outputs into classic fine-art looks:
-- **Abstract Expressionism** — High contrast, colorful, dramatic brushwork (for emotional/abstract pieces).
-- **Art Deco** — Geometric, sleek, luxurious, symmetrical (1920s glamour vibe).
+- **Abstract Expressionism** — High contrast, colourful, dramatic brushwork (for emotional/abstract pieces).
+- **Art Deco** — Geometric, sleek, luxurious, symmetrical (1920's glamour vibe).
 - **Art Nouveau** — Organic, flowing lines, nature-inspired curves (elegant and decorative).
 - **Cubism** — Geometric fragmentation, multiple viewpoints (avant-garde/abstract).
 - **Impressionist** — Loose brushwork, vibrant light/shadow play (Monet-like softness).
-- **Pop Art** — Bright colors, bold outlines, comic-book feel (Warhol vibes).
+- **Pop Art** — Bright colours, bold outlines, comic-book feel (Warhol vibes).
 - **Surrealist** — Dreamlike, symbolic, bizarre elements (Dalí-inspired weirdness).
 - **Watercolor** — Soft, painterly, textured washes (gentle, artistic look).
 
@@ -47,7 +47,7 @@ Perfect for product shots, posters, or polished promo images:
 
 #### Character & 3D Styles
 Great for game assets, toys, or cute designs:
-- **Action Figure** — Plastic collectible toy look.
+- **Action Figure** — Plastic collectable toy look.
 - **Adorable 3D Character** / **Adorable Kawaii** — Cute, 3D-rendered, big-eyed charm.
 - **Cel Shaded Art** — Flat 2D toon shading (comic/anime style).
 - **Character Design Sheet** — Turnaround/reference sheet for characters.
@@ -61,7 +61,7 @@ For mood-heavy or trippy results:
 - **Graffiti** — Urban street art, tags, murals.
 
 #### Other Notable Ones
-- **Hyperrealism** — Extremely lifelike, photographic detail.
+- **Hyper-realism** — Extremely lifelike, photographic detail.
 - **Steampunk** — Brass, gears, Victorian machinery.
 - **Blueprint Schematic Drawing** — Technical line drawing.
 - **Cinematic Diva** — Ultra-detailed, film-like, moody composition.
