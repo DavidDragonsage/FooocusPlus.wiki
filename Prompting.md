@@ -113,8 +113,9 @@ Core Differences Between SDXL-Family and Flux-Family Models
 	</tr>
 </table>
 Flux generally outperforms SDXL in raw quality and adherence, but SDXL-family models remain faster and more customisable via community fine-tunes.
-Fooocus auto-expansion: The Fooocus V2 style. Fooocus V2 works equally well for Flux models, but of course it has the potential to overwhelm the prompt or crowd out other styles, just as it does in the SDXL case
-*A beginners note on 'Tokens' - Instead of reading text word-for-word, AI breaks down input (prompts) and output into smaller chunks—such as characters, partial words, or full words—known as tokens.<br><br>
+Fooocus auto-expansion: The Fooocus V2 style. Fooocus V2 works equally well for Flux models, but of course it has the potential to overwhelm the prompt or crowd out other styles, just as it does in the SDXL case.
+
+*_A beginners note on 'Tokens' - Instead of reading text word-for-word, AI breaks down input (prompts) and output into smaller chunks — such as characters, partial words, or full words — known as tokens._<br><br>
 
 # 2. Best Practices (SDXL)
 
