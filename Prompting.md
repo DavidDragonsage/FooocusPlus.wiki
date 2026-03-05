@@ -18,8 +18,7 @@ Core Differences Between SDXL-Family and Flux-Family Models
 		SDXL-Family: SDXL, Elsewhere (the Default),
 		Juggernaut, Pony, etc.</font></td>
 		<td width="548" align="center">
-		Flux-Family 
-		(Flux.1, Krea dev, etc.)</font></td>
+		Flux-Family: Flux.1, Krea dev, Schnell, etc.</font></td>
 	</tr>
 	<tr>
 		<td>
