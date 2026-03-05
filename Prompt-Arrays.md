@@ -2,7 +2,7 @@
 
 # Prompt Array Syntax
 
-Prompt arrays combine several different prompts into one prompt statement. FooocusPlus will process each of these sub-prompts in order, automatically. Provided that the Image Quantity equals or exceeds the number of these separate prompts, unique images will be created for each one of them.
+Prompt arrays combine several different [prompts](https://github.com/DavidDragonsage/FooocusPlus/wiki/Prompting) into one prompt statement. FooocusPlus will process each of these sub-prompts in order, automatically. Provided that the Image Quantity equals or exceeds the number of these separate prompts, unique images will be created for each one of them.
 
 In the main prompt box, a prompt array is surrounded by double square brackets with each option or sub-prompt separated by a vertical bar:
 `__ethnic__ woman walking [[in the city | in the forest]]`
