@@ -1,3 +1,8 @@
+
+<img width="890" height="838" alt="2026-03-13_17-31-56_4347" src="https://github.com/user-attachments/assets/0c33025d-3e82-46ce-a443-ab65233441fd" />
+
+<i>The above image prompt was 'a closeup of a beautiful realistic Indian woman with green eyes, wearing a mythical headdress'. Standard generations give of course a standard semi photographic image. When the style was added (**TC Airbrush Iridescent Hologram**) it gave the image as you see it above.</i>
+
 ## How To: Using Styles in FooocusPlus
 
 Styles are one of the most powerful features in FooocusPlus (and original Fooocus). They automatically modify your prompt behind the scenes to steer the AI toward a specific aesthetic, medium, mood, or technique — without you having to type long, repetitive keywords every time.
