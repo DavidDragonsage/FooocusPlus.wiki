@@ -178,6 +178,23 @@ Great for realism, complex scenes, hands/text — fewer fixes needed vs SDXL.
 
 <img width="890" height="838" alt="flux" src="https://github.com/user-attachments/assets/37042f77-6338-47f0-8303-6f53a5349374" />
 
+# 4. Camera Angles
+Eye-Level: Camera is at the subject's eye level, providing a neutral, standard viewpoint.
+
+High-Angle: Camera looks down on the subject, making them appear vulnerable, weak, or frightened.
+
+Low-Angle: Camera looks up at the subject, making them appear powerful, heroic, or intimidating.
+
+Bird's Eye / Aerial: Directly overhead, providing a top-down, panoramic view often used for context.
+
+Dutch Angle / Tilt: The camera is tilted, creating a disorienting, tense, or psychological effect.
+
+Over the Shoulder (OTS): Positioned behind one person, looking at another, ideal for dialogue.
+
+Point of View (POV): Captures the scene from a character's perspective.
+
+Ground/Knee/Hip Level: Placed very low to the ground, focusing on feet, action, or a dramatic upward view. 
+
 # Final Tips to Succeed Across Models in FooocusPlus
 	
 Start simple, iterate: Generate, tweak prompt, regenerate with same seed for comparison.
