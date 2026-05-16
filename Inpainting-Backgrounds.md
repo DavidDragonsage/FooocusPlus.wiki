@@ -20,7 +20,7 @@ The "u2net_human_seg" model can work really well with some human subjects and I 
 
 In this case, I allowed the mask to include part of the wall that the cat was sitting on because I thought it would add an interesting feature to the result.
 
-<img width="890" height="747" alt="Inpaint Background Setup" src="https://github.com/user-attachments/assets/bd40e183-b008-48f9-b67f-dee8dff6c29d" />
+<img width="877" height="687" alt="Inpaint Background Setup" src="https://github.com/user-attachments/assets/a7834ae8-201d-46ea-b476-56971f8d555e" />
 
 
 ## How to Enable Background Replacement
