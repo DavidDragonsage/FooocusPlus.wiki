@@ -14,9 +14,9 @@ In this case it would be difficult to preserve the cat's whiskers by trying to p
 
 So for this example, I selected the Enable Advanced Masking checkbox in the lower right of the Inpaint and Outpaint pane. This enables a selection of several Mask Generation Models that will be used to auto-generate a mask.
 
-The default Masking Model, isnet-general-use often gives good results, but try other models if the mask omits part of the subject or includes too much of the background. The Masking brush can be used to include areas that the automatic process has missed, but I typically acheive better results by using a using a different model.
+The default Masking Model, isnet-general-use often gives good results, but try other models if the mask omits part of the subject or includes too much of the background. The Masking brush can be used to include areas that the automatic process has missed, but instead I typically try a different Masking Model.
 
-The "u2net_human_seg" model can work really well with some human subjects and I have also had great results with "birefnet-general". And the "sam" model can be used with one of the Quick List prompts to produce some amazing results.
+The "u2net_human_seg" model can work really well with some human subjects and I have also had great results with "birefnet-general". And "sam", the Segment Anything model, can be used with one of the Quick List prompts to produce some amazing results.
 
 In this case, I allowed the mask to include part of the wall that the cat was sitting on because I thought it would add an interesting feature to the result.
 
