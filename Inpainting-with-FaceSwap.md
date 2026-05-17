@@ -21,7 +21,7 @@ Ensure that the "Mix Image Prompt & Inpaint" checkbox is selected. This ensures 
 
 ## The Auto-Masking Alternative
 
-Instead of Inpainting manually, if you select the Advance Options checkbox, automatic masking can be used. For selecting the face only, use the "sam" Mask Generation Model with the "face" detection prompt, as shown in the example above. But for facial masking the manual method is usually more efficient.
+Instead of Inpainting manually, if you select the Advance Options checkbox, automatic masking can be used. For selecting the face only, use the "sam" Segment Anything Model with the "face" detection prompt, as shown in the example above. But for facial masking the manual method is usually more efficient.
 
 <img width="890" height="498" alt="Inpaint Faceswap with Detail" src="https://github.com/user-attachments/assets/cc10bde3-1566-4716-9e9a-486749e72779" />
 
