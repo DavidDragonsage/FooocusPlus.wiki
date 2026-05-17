@@ -14,7 +14,7 @@ First, select the Input Image checkbox under the main canvas, then select the Im
 
 Select the Inpaint and Outpaint tab then load the destination image, containing the subject who will receive the new face, onto the canvas. Use the Inpaint brush to mask the subject's face, as shown above. In this example the "Improve Detail (face, hand, eyes, etc.)" Inpaint method is in use. 
 
-Ensure that the "Mix Image Prompt & Inpaint" checkbox is selected. This ensures that the reference image is actually used to change the face. Unless you want to modify the new face in some way, the prompt fields can be left blank.
+Make sure that the "Mix Image Prompt & Inpaint" checkbox is selected. This ensures that the reference image is actually used to change the face. Unless you want to modify the new face in some way, the prompt fields can be left blank.
 
 <img width="890" height="702" alt="Auto-Mask with Sam Face Detection" src="https://github.com/user-attachments/assets/0fe8253f-3912-4c7a-9ef0-23b30a587141" />
 
