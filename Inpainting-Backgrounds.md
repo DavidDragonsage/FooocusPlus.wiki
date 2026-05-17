@@ -38,4 +38,6 @@ In this case I chose to place the cat in a "tropical forest background".
 
 When ready, press Generate to make FooocusPlus produce one or more new images. I have included an example below.
 
+For an alternative approach to background replacement, see the [Image Editor Backgrounds](https://github.com/DavidDragonsage/FooocusPlus/wiki/Image-Editor-Backgrounds) article in this Wiki.
+
 <img width="890" height="498" alt="2025-06-15_13-23-18_3096" src="https://github.com/user-attachments/assets/32b52057-d838-414a-8e66-31d9ea638f2d" />
