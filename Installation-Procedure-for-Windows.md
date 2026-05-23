@@ -35,7 +35,7 @@ If you were using a pre-release or Beta version of FooocusPlus, please be sure t
 
 ## Language & Preset Startup Files
 
-Language and optional preset startup files are available in the FooocusPlus\UserDir\batch_startups folder. Please copy whatever you need to the FooocusPlus folder before using them.
+Language and optional preset startup files are available in the FooocusPlus\UserDir\batch_startups folder. __Please copy whatever you need to the FooocusPlus folder before using them.__
 
 The last attachment shows the installation of the customized Torch files the first time that _run_FooocusPlus.bat_ is executed. There will be a delay of at least a minute between the "Installing collected packages: torch, torchvision, torchaudio" and the "Successfully installed" console messages.
 
