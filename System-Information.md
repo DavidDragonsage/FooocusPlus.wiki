@@ -1,4 +1,4 @@
-<img width="700" height="1110" alt="System Information - Location" src="https://github.com/user-attachments/assets/28547069-5512-4ad8-a281-fa8a9a9103b3" />
+<img width="728" height="995" alt="System Information - Location" src="https://github.com/user-attachments/assets/758e2b16-0066-47c1-87ec-c02d8c3cdce2" />
 
 # The System Information List
 
