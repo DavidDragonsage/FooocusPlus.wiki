@@ -35,3 +35,27 @@ As listed in the image log, this is the Fooocus V2 Expansion for the image above
 This and all the other FooocusPlus substyles use 
 
 "Doukhobor adult man, urban exotic city, gorgeous atmosphere, perfect, cinematic, dynamic, wide, sharp focus, highly detailed, fine detail, intricate, elegant, complex, epic color, ambient, dramatic sky, professional, composed, vivid, beautiful, emotional, shiny, marvelous, awesome, creative, pure, wonderful, fancy, breathtaking, symmetry, amazing"
+
+<img width="890" height="498" alt="Lovecraftian Damnation" src="https://github.com/user-attachments/assets/833f24b4-db88-4a6a-9301-854910d4180d" />
+
+# The Fooocus V2 "Lovecraftian Damnation" Substyle
+
+"Doukhobor adult man, Lovecraftian Damnation, cosmic horror, monster, eerie, evil, mist, magic, dark, gloomy, crystal, golden, detailed, very complex, extremely advanced fog, wizard, witch, cinematic light, incredible colors, painted, fine detail, polished, intricate, powerful, stone, artifact, glowing, strong, epic, forest"
+
+<img width="890" height="498" alt="Sci-Fi" src="https://github.com/user-attachments/assets/0882a9ed-ba3c-4fe7-9e67-94cb1b7bfbb9" />
+
+# The Fooocus V2 "Sci-Fi" Substyle
+
+"Doukhobor adult man, Sci-Fi, surreal, majestic, dramatic, intricate, elegant, sharp, digital engine, steam, epic composition, android, detailed, cinematic, dynamic, full moon, New fascinating city, star, planet, metal, shiny, colorful, light, dark, determined, creative, amazing, beautiful, attractive, delicate, cool, charming"
+
+<img width="890" height="498" alt="Spellcasting Druid" src="https://github.com/user-attachments/assets/32fd7860-1222-435d-948b-a356f792723b" />
+
+# The Fooocus V2 "Spellcasting Druid" Substyle
+
+"Doukhobor adult man, Spellcasting Druid, Gold Ring, decorative magic crystal, field background, beautiful dynamic dramatic bright rainy atmosphere, cinematic lightning, storm, night, spring, realistic, golden, detailed, clay, focused, extremely, highly, majestic, artistic, nature, scenic, wool, rough, painted, pattern, light, legend, lore, wide open"
+
+<img width="890" height="498" alt="Victorian Steampunk" src="https://github.com/user-attachments/assets/38cff4ed-905b-4424-99a9-7e43cae23b75" />
+
+# The Fooocus V2 "Victorian Steampunk" Substyle
+
+"Doukhobor adult man, Victorian Steampunk, oil engineering intricate, metal, brass, leather, steam, gears, cart, glowing, dramatic, lens, detailed, excellent composition, cinematic dystopian vibrant colors, dynamic serious atmosphere, artistic, very inspirational, stunning, inspiring, creative, realistic, gorgeous, color, highly detail, incredible quality, inspired, rich vivid colorful"
