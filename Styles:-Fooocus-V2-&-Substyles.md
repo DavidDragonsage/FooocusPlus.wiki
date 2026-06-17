@@ -18,14 +18,20 @@ While Fooocus V2 can be effective in building a powerful image, it does have som
 
 <img width="890" height="498" alt="Default" src="https://github.com/user-attachments/assets/5f90bfbf-e18e-4247-a76a-3412c9ef8183" />
 
-# The Fooocus V2 Default Substyle
+# The Fooocus V2 "Default" Substyle
 
 The original or "Default" substyle was designed to be generic, and often that is exactly what an image needs.
 
 "Default" uses 642 words which represent 834 tokens. A token is a unique numeric code used in the GPT-2 master dictionary. For example, a word such as "towering" will cause the AI to search for all available variations on this word and supply them as tokens for processing. In the case of "towering" there are four variations in the master dictionary: "tower', "Tower", "towers" and "Towers". Including the actual word in the substyle that makes a total of five possible tokens. Most likely the listed word, "towering", will be chosen, but the other possibilities enrich the lexical resources available to the AI. This brings more diversity and flexibility to the prompt building process.
 
-As listed in the image log, this is the Fooocus V2 Expansion for this image:
+As listed in the image log, this is the Fooocus V2 Expansion for the image above:
 
 "Doukhobor adult man, dramatic light, gorgeous, amazing, delicate, elegant, highly detailed, complex, artistic, sharp focus, fine detail, professional, winning, singular, best, creative, cool, unique, awesome, epic, stunning, cute, perfect, colorful, illuminated, pretty, attractive, pure, smart, focused, positive, loving, excellent"
 
+<img width="890" height="498" alt="Unlit" src="https://github.com/user-attachments/assets/1a359b9f-7981-4244-9859-141ba0e01472" />
 
+# The Fooocus V2 "Unlit" Substyle
+
+This and all the other FooocusPlus substyles use 
+
+"Doukhobor adult man, urban exotic city, gorgeous atmosphere, perfect, cinematic, dynamic, wide, sharp focus, highly detailed, fine detail, intricate, elegant, complex, epic color, ambient, dramatic sky, professional, composed, vivid, beautiful, emotional, shiny, marvelous, awesome, creative, pure, wonderful, fancy, breathtaking, symmetry, amazing"
