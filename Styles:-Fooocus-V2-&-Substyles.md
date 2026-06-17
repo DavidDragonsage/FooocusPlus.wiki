@@ -44,24 +44,32 @@ In their place a lot of more influential words were added, bringing the total to
 
 # The Fooocus V2 _Lovecraftian Damnation_ Substyle
 
-_Lovecraftian Damnation_ includes words from the vocabulary of author [H. P. Lovecraft](https://en.wikipedia.org/wiki/H._P._Lovecraft), and to a lesser extent [Edgar Allan Poe](https://en.wikipedia.org/wiki/Edgar_Allan_Poe) and [Ambrose Bierce](https://en.wikipedia.org/wiki/Ambrose_Bierce). 
+_Lovecraftian Damnation_ includes words from the vocabulary of author [H. P. Lovecraft](https://en.wikipedia.org/wiki/H._P._Lovecraft), and to a lesser extent [Edgar Allan Poe](https://en.wikipedia.org/wiki/Edgar_Allan_Poe) and [Ambrose Bierce](https://en.wikipedia.org/wiki/Ambrose_Bierce). This substyle sets the stage for Lovecraft inspired insanity and horror, with even Arkham, Cerberus and Cthulhu putting in an appearance. And on Poe's behalf, the raven may say a word or two!
+
+Like all the custom substyles _Lovecraftian Damnation_ contains 700 words, in this case representing 984 tokens. This is the expansion associated with the Lovecraftian image above:
 
 "Doukhobor adult man, Lovecraftian Damnation, cosmic horror, monster, eerie, evil, mist, magic, dark, gloomy, crystal, golden, detailed, very complex, extremely advanced fog, wizard, witch, cinematic light, incredible colors, painted, fine detail, polished, intricate, powerful, stone, artifact, glowing, strong, epic, forest"
 
 <img width="890" height="498" alt="Sci-Fi" src="https://github.com/user-attachments/assets/0882a9ed-ba3c-4fe7-9e67-94cb1b7bfbb9" />
 
-# The Fooocus V2 "Sci-Fi" Substyle
+# The Fooocus V2 _Sci-Fi_ Substyle
+
+With an emphasis on space science fiction and an optimistic future, Star Trek is represented by words such as "borg", "Klingon", "shuttle", "Starfleet", "starship", "transporter" and "Vulcan", and Star Wars by "blaster", "droid", "Jedi", "lightsaber", "master", "pods" and "Sith". _Sci-Fi_ contains 984 tokens, with the image above guided by this GPT-2 expansion:
 
 "Doukhobor adult man, Sci-Fi, surreal, majestic, dramatic, intricate, elegant, sharp, digital engine, steam, epic composition, android, detailed, cinematic, dynamic, full moon, New fascinating city, star, planet, metal, shiny, colorful, light, dark, determined, creative, amazing, beautiful, attractive, delicate, cool, charming"
 
 <img width="890" height="498" alt="Spellcasting Druid" src="https://github.com/user-attachments/assets/32fd7860-1222-435d-948b-a356f792723b" />
 
-# The Fooocus V2 "Spellcasting Druid" Substyle
+# The Fooocus V2 _Spellcasting Druid_ Substyle
+
+In many ways the opposite of _Lovecraftian Damnation_, _Spellcasting Druid_ emphasizes the light side of natural magic, wild mystery and supernatural beauty - all words in the list. This is the richest of all the substyles, with its 700 words expressed in 1008 tokens. The image above is represented by this expansion:
 
 "Doukhobor adult man, Spellcasting Druid, Gold Ring, decorative magic crystal, field background, beautiful dynamic dramatic bright rainy atmosphere, cinematic lightning, storm, night, spring, realistic, golden, detailed, clay, focused, extremely, highly, majestic, artistic, nature, scenic, wool, rough, painted, pattern, light, legend, lore, wide open"
 
 <img width="890" height="498" alt="Victorian Steampunk" src="https://github.com/user-attachments/assets/38cff4ed-905b-4424-99a9-7e43cae23b75" />
 
-# The Fooocus V2 "Victorian Steampunk" Substyle
+# The Fooocus V2 _Victorian Steampunk_ Substyle
+
+While _Sci-Fi_ represents the imagined future of technology, _Victorian Steampunk_ depicts the technology of a reimagined past. 
 
 "Doukhobor adult man, Victorian Steampunk, oil engineering intricate, metal, brass, leather, steam, gears, cart, glowing, dramatic, lens, detailed, excellent composition, cinematic dystopian vibrant colors, dynamic serious atmosphere, artistic, very inspirational, stunning, inspiring, creative, realistic, gorgeous, color, highly detail, incredible quality, inspired, rich vivid colorful"
