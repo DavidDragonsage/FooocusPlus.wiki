@@ -21,7 +21,7 @@ Styles are one of the most powerful features in FooocusPlus (and original Fooocu
 2. Check one or more styles you want (you can combine 2–5 for interesting hybrids).
 3. Type your main prompt as normal (e.g., "beautiful woman in red dress dancing in abandoned ballroom").
 4. Generate — the selected styles will automatically blend their keywords into the final prompt.
-5. Tip: Start with **Fooocus V2** as a base — it uses lightweight GPT-2-style expansion for better coherence and realism, then layer other styles on top.
+5. Tip: Start with [**Fooocus V2**](https://github.com/DavidDragonsage/FooocusPlus/wiki/Styles:-Fooocus-V2-&-Substyles) as a base — it uses lightweight GPT-2-style expansion for better coherence and realism, then layer other styles on top.
 
 ### Popular / Useful Style Categories & Examples
 Styles are grouped thematically on the stylesheet page. Here are key ones with what they add and when to use them:
