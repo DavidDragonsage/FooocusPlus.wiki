@@ -6,7 +6,7 @@ Like the other [Styles](https://github.com/DavidDragonsage/FooocusPlus/wiki/Styl
 
 In contrast, Fooocus V2 uses [GPT-2](https://en.wikipedia.org/wiki/GPT-2) artificial intelligence (AI) to expand on the prompt by adding hopefully appropriate words from a dictionary of at least 642 entries. And in addition, randomness is introduced using the same seed used by the generative model. When using Fooocus V2, the generative process is actually functioning with two AI sources, the base model itself and the GPT-2 prompt expander.
 
-The images in shown in this article all use the HyperFlux5 preset with the same seed, using the prompt "Doukhobor adult man", derived from the wildcards "__ethnic__ __grownup__". At the top of the page is the control image that does not use Fooocus V2 - or any other styles. 
+The images shown in this article all use the HyperFlux5 preset with the same seed, using the prompt "Doukhobor adult man", derived from the wildcards "__ethnic__ __grownup__". At the top of the page is the control image that does not use Fooocus V2 - or any other styles. 
 
 <img width="700" height="955" alt="Fooocus V2 Substyle Selector" src="https://github.com/user-attachments/assets/4bd4563a-8b20-43e0-82a6-aafcbf4f3da1" />
 
@@ -24,7 +24,7 @@ The original or _Default_ substyle was designed to be generic, and often that is
 
 _Default_ uses 642 words which represent 834 tokens. A token is a unique numeric code used in the GPT-2 master dictionary. For example, a word such as "towering" will cause the AI to search for all available variations on this word and supply them as tokens for processing. In the case of "towering" there are four variations in the master dictionary: "tower', "Tower", "towers" and "Towers". Including the actual word in the substyle that makes a total of five possible tokens. Most likely the listed word, "towering", will be chosen, but the other possibilities enrich the lexical resources available to the AI. This brings more diversity and flexibility to the prompt building process.
 
-As listed in the image log, this is the Fooocus V2 Expansion for the image above:
+As found in the image log, this is the Fooocus V2 Expansion for the image above:
 
 "Doukhobor adult man, dramatic light, gorgeous, amazing, delicate, elegant, highly detailed, complex, artistic, sharp focus, fine detail, professional, winning, singular, best, creative, cool, unique, awesome, epic, stunning, cute, perfect, colorful, illuminated, pretty, attractive, pure, smart, focused, positive, loving, excellent"
 
@@ -54,7 +54,11 @@ Like all the custom substyles _Lovecraftian Damnation_ contains 700 words, in th
 
 # The Fooocus V2 _Sci-Fi_ Substyle
 
-With an emphasis on space science fiction and an optimistic future, Star Trek is represented by words such as "borg", "Klingon", "shuttle", "Starfleet", "starship", "transporter" and "Vulcan", and Star Wars by "blaster", "droid", "Jedi", "lightsaber", "master", "pods" and "Sith". _Sci-Fi_ contains 984 tokens, with the image above guided by this GPT-2 expansion:
+With an emphasis on space science fiction and an optimistic future, [Star Trek](https://en.wikipedia.org/wiki/Star_Trek) is represented by words such as "borg", "Klingon", "shuttle", "Starfleet", "starship", "transporter" and "Vulcan" (and most of the real planets in the solar system). [Star Wars](https://en.wikipedia.org/wiki/Star_Wars) is represented by "blaster", "droid", "Jedi", "lightsaber", "master", "pods" and "Sith".
+
+However _Sci-Fi_ avoids specific character references like Kirk or Skywalker. It is likely better to put character names in the prompt if you want them, rather than have them popup at random.
+
+_Sci-Fi_ contains 984 tokens, and the image above was guided by this GPT-2 expansion:
 
 "Doukhobor adult man, Sci-Fi, surreal, majestic, dramatic, intricate, elegant, sharp, digital engine, steam, epic composition, android, detailed, cinematic, dynamic, full moon, New fascinating city, star, planet, metal, shiny, colorful, light, dark, determined, creative, amazing, beautiful, attractive, delicate, cool, charming"
 
@@ -70,6 +74,10 @@ In many ways the opposite of _Lovecraftian Damnation_, _Spellcasting Druid_ emph
 
 # The Fooocus V2 _Victorian Steampunk_ Substyle
 
-While _Sci-Fi_ represents the imagined future of technology, _Victorian Steampunk_ depicts the technology of a reimagined past. 
+While _Sci-Fi_ represents the imagined future of technology, _Victorian Steampunk_ depicts the technology of a reimagined past. But not only is this the age of innovation and discovery, but the dystopian London of Dickens with its poverty and disease is included. From its collection of 985 tokens, this is the _Victorian Steampunk_ prompt expansion for the image above.
 
 "Doukhobor adult man, Victorian Steampunk, oil engineering intricate, metal, brass, leather, steam, gears, cart, glowing, dramatic, lens, detailed, excellent composition, cinematic dystopian vibrant colors, dynamic serious atmosphere, artistic, very inspirational, stunning, inspiring, creative, realistic, gorgeous, color, highly detail, incredible quality, inspired, rich vivid colorful"
+
+And to round out this picture album, I could not omit a Lovecraftian image of a monster, this one with a different seed:
+
+<img width="890" height="498" alt="Lovecraftian Bonus" src="https://github.com/user-attachments/assets/a55a2e02-ea68-4cdb-a37a-bca976d902d0" />
