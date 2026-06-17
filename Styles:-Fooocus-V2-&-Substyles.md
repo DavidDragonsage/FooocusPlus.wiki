@@ -12,17 +12,17 @@ The images in shown in this article all use the HyperFlux5 preset with the same 
 
 # Selecting & Using Fooocus V2 Substyles
 
-Fooocus V2 can use alternative word lists called substyles which make it prompt expansion more suitable for certain genres. Substyle selection is straightforward. If Fooocus V2 has been selected from the Styles tab, a Fooocus V2 Substyle dropdown menu overlays the bottom of the styles list to enable substyle selection. And a few presets are associated with specific substyles. For example, the Magick preset defaults to using "Spellcasting Druid". 
+Fooocus V2 can use alternative word lists called substyles which make it prompt expansion more suitable for certain genres. Substyle selection is straightforward. If Fooocus V2 has been selected from the Styles tab, a Fooocus V2 Substyle dropdown menu overlays the bottom of the styles list to enable substyle selection. And a few presets are associated with specific substyles. For example, the FaeTastic and Magick presets default to using _Spellcasting Druid_. 
 
 While Fooocus V2 can be effective in building a powerful image, it does have some drawbacks. While its purpose is to strengthen the main prompt there are times when it may take it in an undesirable direction. It can also reduce the effectiveness of other styles, although Fooocus V2 is always added to the prompt after any other styles so that its influence is somewhat reduced. 
 
 <img width="890" height="498" alt="Default" src="https://github.com/user-attachments/assets/5f90bfbf-e18e-4247-a76a-3412c9ef8183" />
 
-# The Fooocus V2 "Default" Substyle
+# The Fooocus V2 _Default_ Substyle
 
-The original or "Default" substyle was designed to be generic, and often that is exactly what an image needs.
+The original or _Default_ substyle was designed to be generic, and often that is exactly what an image needs.
 
-"Default" uses 642 words which represent 834 tokens. A token is a unique numeric code used in the GPT-2 master dictionary. For example, a word such as "towering" will cause the AI to search for all available variations on this word and supply them as tokens for processing. In the case of "towering" there are four variations in the master dictionary: "tower', "Tower", "towers" and "Towers". Including the actual word in the substyle that makes a total of five possible tokens. Most likely the listed word, "towering", will be chosen, but the other possibilities enrich the lexical resources available to the AI. This brings more diversity and flexibility to the prompt building process.
+_Default_ uses 642 words which represent 834 tokens. A token is a unique numeric code used in the GPT-2 master dictionary. For example, a word such as "towering" will cause the AI to search for all available variations on this word and supply them as tokens for processing. In the case of "towering" there are four variations in the master dictionary: "tower', "Tower", "towers" and "Towers". Including the actual word in the substyle that makes a total of five possible tokens. Most likely the listed word, "towering", will be chosen, but the other possibilities enrich the lexical resources available to the AI. This brings more diversity and flexibility to the prompt building process.
 
 As listed in the image log, this is the Fooocus V2 Expansion for the image above:
 
@@ -30,15 +30,19 @@ As listed in the image log, this is the Fooocus V2 Expansion for the image above
 
 <img width="890" height="498" alt="Unlit" src="https://github.com/user-attachments/assets/1a359b9f-7981-4244-9859-141ba0e01472" />
 
-# The Fooocus V2 "Unlit" Substyle
+# The Fooocus V2 _Unlit_ Substyle
 
-This and all the other FooocusPlus substyles use 
+The words in the _Default_ substyle that are associated lighting would be incompatible with [IC-Light](https://github.com/DavidDragonsage/FooocusPlus/wiki/IC%E2%80%90Light) feature. For _Unlit_ substyle was created to be compatible with IC-Light, and it is the only substyle that IC-Light can use.
+
+_Unlit_ was created from _Default_ by removing all lighting references, as well as other words that are unlikely to have an influence on generation, such as "trustworthy" - how would generative AI depict "trustworthy"?
+
+In their place a lot of more influential words were added, bringing the total to 700 words, representing 951 tokens. _Unlit_ provides a richer and potentially more interesting generic V2 substyle.
 
 "Doukhobor adult man, urban exotic city, gorgeous atmosphere, perfect, cinematic, dynamic, wide, sharp focus, highly detailed, fine detail, intricate, elegant, complex, epic color, ambient, dramatic sky, professional, composed, vivid, beautiful, emotional, shiny, marvelous, awesome, creative, pure, wonderful, fancy, breathtaking, symmetry, amazing"
 
 <img width="890" height="498" alt="Lovecraftian Damnation" src="https://github.com/user-attachments/assets/833f24b4-db88-4a6a-9301-854910d4180d" />
 
-# The Fooocus V2 "Lovecraftian Damnation" Substyle
+# The Fooocus V2 _Lovecraftian Damnation_ Substyle
 
 "Doukhobor adult man, Lovecraftian Damnation, cosmic horror, monster, eerie, evil, mist, magic, dark, gloomy, crystal, golden, detailed, very complex, extremely advanced fog, wizard, witch, cinematic light, incredible colors, painted, fine detail, polished, intricate, powerful, stone, artifact, glowing, strong, epic, forest"
 
