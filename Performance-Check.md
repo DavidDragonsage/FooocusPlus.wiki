@@ -15,7 +15,7 @@ Check Performance has several functions related to NVIDIA video interface suppor
 
 ## The Performance Check Report
 
-In the Performance Check image above, the Status line provides a quick summary of the graphics system. In this case the user has a non-Blackwell NVIDIA GPU but has used the run_FooocusPlus_cu130.bat file to override the automatic setup. The status is therefore reported as "Experimental Configuration Active".
+In the Performance Check image above, the Status line provides a quick summary of the graphics system. In this case the user has a non-Blackwell NVIDIA GPU but has used the [run_FooocusPlus_cu130.bat](https://github.com/DavidDragonsage/FooocusPlus/wiki/GPU%E2%80%90Type,-Torch-&-the-Command-Line) file to override the automatic setup. The status is therefore reported as "Experimental Configuration Active".
 
 If the video driver were outdated, the Status line would read "Video Driver Upgrade Recommended", with the details that "Your NVIDIA graphics driver is older than 580.65, the required version. Please upgrade your NVIDIA display driver to version 580.xx or newer to ensure maximum performance and stability."
 
