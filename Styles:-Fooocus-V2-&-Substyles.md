@@ -12,7 +12,7 @@ The images in shown in this article all use the HyperFlux5 preset with the same 
 
 # Selecting & Using Fooocus V2 Substyles
 
-Fooocus V2 can use alternative word lists called substyles which make it prompt expansion more suitable for certain genres. Substyle selection is straightforward. If Fooocus V2 has been selected from the Styles tab, a Fooocus V2 Substyle dropdown menu overlays the bottom of the styles list to enable substyle selection. And a few presets are associated with specific substyles. For example, the FaeTastic and Magick presets default to using _Spellcasting Druid_. 
+Fooocus V2 can use alternative word lists called substyles which make its prompt expansion more suitable for certain genres. Substyle selection is straightforward. If Fooocus V2 has been selected from the Styles tab, a Fooocus V2 Substyle dropdown menu overlays the bottom of the styles list to enable substyle selection. And a few presets are associated with specific substyles. For example, the FaeTastic and Magick presets default to using _Spellcasting Druid_. 
 
 While Fooocus V2 can be effective in building a powerful image, it does have some drawbacks. While its purpose is to strengthen the main prompt there are times when it may take it in an undesirable direction. It can also reduce the effectiveness of other styles, although Fooocus V2 is always added to the prompt after any other styles so that its influence is somewhat reduced. 
 
