@@ -32,17 +32,19 @@ As listed in the image log, this is the Fooocus V2 Expansion for the image above
 
 # The Fooocus V2 _Unlit_ Substyle
 
-The words in the _Default_ substyle that are associated lighting would be incompatible with [IC-Light](https://github.com/DavidDragonsage/FooocusPlus/wiki/IC%E2%80%90Light) feature. For _Unlit_ substyle was created to be compatible with IC-Light, and it is the only substyle that IC-Light can use.
+The words in the _Default_ substyle that are associated lighting would be incompatible with [IC-Light](https://github.com/DavidDragonsage/FooocusPlus/wiki/IC%E2%80%90Light) feature. The _Unlit_ substyle was created to be compatible with IC-Light, and it is the only substyle that IC-Light can use.
 
 _Unlit_ was created from _Default_ by removing all lighting references, as well as other words that are unlikely to have an influence on generation, such as "trustworthy" - how would generative AI depict "trustworthy"?
 
-In their place a lot of more influential words were added, bringing the total to 700 words, representing 951 tokens. _Unlit_ provides a richer and potentially more interesting generic V2 substyle.
+In their place a lot of more influential words were added, bringing the total to 700 words, representing 951 tokens. _Unlit_ provides a richer and potentially more interesting generic V2 substyle and, as shown in the image above, it does not actually exclude lighting objects.
 
 "Doukhobor adult man, urban exotic city, gorgeous atmosphere, perfect, cinematic, dynamic, wide, sharp focus, highly detailed, fine detail, intricate, elegant, complex, epic color, ambient, dramatic sky, professional, composed, vivid, beautiful, emotional, shiny, marvelous, awesome, creative, pure, wonderful, fancy, breathtaking, symmetry, amazing"
 
 <img width="890" height="498" alt="Lovecraftian Damnation" src="https://github.com/user-attachments/assets/833f24b4-db88-4a6a-9301-854910d4180d" />
 
 # The Fooocus V2 _Lovecraftian Damnation_ Substyle
+
+_Lovecraftian Damnation_ includes words from the vocabulary of author [H. P. Lovecraft](https://en.wikipedia.org/wiki/H._P._Lovecraft), and to a lesser extent [Edgar Allan Poe](https://en.wikipedia.org/wiki/Edgar_Allan_Poe) and [Ambrose Bierce](https://en.wikipedia.org/wiki/Ambrose_Bierce). 
 
 "Doukhobor adult man, Lovecraftian Damnation, cosmic horror, monster, eerie, evil, mist, magic, dark, gloomy, crystal, golden, detailed, very complex, extremely advanced fog, wizard, witch, cinematic light, incredible colors, painted, fine detail, polished, intricate, powerful, stone, artifact, glowing, strong, epic, forest"
 
