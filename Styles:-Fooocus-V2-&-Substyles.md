@@ -62,7 +62,7 @@ With an emphasis on space science fiction and an optimistic future, Star Trek is
 
 # The Fooocus V2 _Spellcasting Druid_ Substyle
 
-In many ways the opposite of _Lovecraftian Damnation_, _Spellcasting Druid_ emphasizes the light side of natural magic, wild mystery and supernatural beauty - all words in the list. This is the richest of all the substyles, with its 700 words expressed in 1008 tokens. The image above is represented by this expansion:
+In many ways the opposite of _Lovecraftian Damnation_, _Spellcasting Druid_ emphasizes the light side of natural magic, wild mystery and supernatural beauty - all words in the list. This is the richest of all the substyles, with its 700 words expressed in 1008 tokens. The image above represents this prompt expansion:
 
 "Doukhobor adult man, Spellcasting Druid, Gold Ring, decorative magic crystal, field background, beautiful dynamic dramatic bright rainy atmosphere, cinematic lightning, storm, night, spring, realistic, golden, detailed, clay, focused, extremely, highly, majestic, artistic, nature, scenic, wool, rough, painted, pattern, light, legend, lore, wide open"
 
