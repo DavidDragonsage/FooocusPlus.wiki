@@ -28,8 +28,6 @@ A glance at the Models tab shows the base model assigned to a specific preset, b
 | | General      | | Cheyenne18      | | CHEYENNE_v18.safetensors                                      | |
 | | General      | | Elsewhere       | | elsewhereXL_v10.safetensors                                   | |
 | | General      | | JuggernautXI    | | juggernautXL_juggXIByRundiffusion.safetensors                 | |
-| | General      | | SDXL            | | sd_xl_base_1.0_0.9vae.safetensors                             | |
-| |              | |                 | | REFINER: sd_xl_base_1.0_0.9vae.safetensors                    | |
 | | General      | | TileJuggXI      | | juggernautXL_juggXIByRundiffusion.safetensors                 | |
 | | HyperFlux1D  | | HyperFlux5      | | FluxDev/hyperfluxDiversity_q5KS.gguf                          | |
 | | HyperFlux1D  | | HyperFlux8      | | FluxDev/hyperfluxDiversity_q80.gguf                           | |
@@ -46,6 +44,14 @@ A glance at the Models tab shows the base model assigned to a specific preset, b
 | | Realistic    | | Juggernaut9     | | juggernautXL_v9Rundiffusionphoto2.safetensors                 | |
 | | Realistic    | | RealisticPhoto  | | realisticStockPhoto_v20.safetensors                           | |
 | | Realistic    | | RealVisXL       | | RealvisXLv40_v40Bakedvae.safetensors                          | |
+| | Refiner      | | Elsewhere-J9    | | elsewhereXL_v10.safetensors                                   | |
+| |              | |                 | | REFINER: juggernautXL_v9Rundiffusionphoto2.safetensors        | |
+| | Refiner      | | Elsewhere-SD1.5 | | elsewhereXL_v10.safetensors                                   | |
+| |              | |                 | | REFINER: SD1.5/realisticVisionV60B1_v51VAE.safetensors        | |
+| | Refiner      | | Magick-J9       | | elsewhereXL_v10.safetensors                                   | |
+| |              | |                 | | REFINER: juggernautXL_v9Rundiffusionphoto2.safetensors        | |
+| | Refiner      | | SDXL            | | sd_xl_base_1.0_0.9vae.safetensors                             | |
+| |              | |                 | | REFINER: sd_xl_base_1.0_0.9vae.safetensors                    | |
 | | SD1.5        | | SD1.5_RealVis   | | SD1.5/realisticVisionV60B1_v51VAE.safetensors                 | |
 
 The final image displays an output from the HyperFlux1S5 preset selected in the example above, with the addition of the High Fashion and Rossetti Science Fictions styles and the FluxDFaeTasticDetails LoRA.
