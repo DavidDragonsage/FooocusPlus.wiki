@@ -8,17 +8,17 @@ There are times when you want to recreate a favourite image and perhaps use a di
 
 FooocusPlus offers three methods to do so:
 
-1. The "Metadata" tab at the bottom of the Settings pane
+1. The "Image Metadata" tab at the bottom of the Settings pane
 
-2. The "Regenerate" button accessed through the Generated Images Catalog
+2. The "Load Log Info" button accessed through the Generated Images Catalog
 
 3. The "Copy to Clipboard" button from the Image Log
 
-<img width="700" height="764" alt="Cannot Apply Metadata" src="https://github.com/user-attachments/assets/1f7cfa14-ecc6-4e59-bc0d-5e5d6c9ccc3e" />
+<img width="700" height="647" alt="Cannot Apply Metadata" src="https://github.com/user-attachments/assets/5effc7e2-0f6f-406f-8b37-f988f3c823b7" />
 
 ## Apply Metadata is Not Available
 
-To regenerate the example at the top of this article, we will try the first method: load the image into the Metadata window at the bottom of the Settings pane. But unfortunately the "Apply Metadata" button cannot be activated, so this is a deadend.
+To regenerate the example at the top of this article, we will try the first method: load the image into the Image Metadata window at the bottom of the Settings pane. But from the image above we see that the "Apply Metadata" button cannot be activated, so this is a deadend.
 
 <img width="700" height="402" alt="A1111 Metadata" src="https://github.com/user-attachments/assets/3d43b7f5-a0e1-4dcf-b311-d3757b2a34cb" />
 
