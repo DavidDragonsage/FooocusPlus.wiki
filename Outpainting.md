@@ -42,7 +42,7 @@ Note that the range for each of the two sliders is 20% to 50%. The minimum value
 
 <img width="890" height="796" alt="Outpainting Extension Top Bottom 30%" src="https://github.com/user-attachments/assets/1f7f9a22-ef12-4797-a13c-2b886150cbc7" />
 
-## Fixed 30% Default in Two Directions
+## Fixed 30% Default Extension in Two Directions
 
 And for reference, the image above shows 30% extensions in the Top and Bottom directions.
 
