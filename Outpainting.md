@@ -32,6 +32,12 @@ In FooocusPlus it was realized that if only Outpainting in one direction there w
 
 To enable this feature click on the Apply Variable Outpaint Extension checkbox located below the directional controls. A slider will appear for each selected direction. In the case of one selected direction the range of the slider is 20% to 100%. The image above was created with a 100% extension in the Bottom direction.
 
+### IMPORTANT: Variable Extension Not Available for Oversized Images!
+
+To avoid disappointing distortions and potential out-of-memory errors, images that are already larger than 1,638,400 pixels in area - the equivalent of a 1280x1280 pixel image - cannot be used with Variable Extension. The checkbox will not be available.
+
+As a workaround, the image could be extended using the default 30% extension or the image could be reduced in size with the Image Editor.
+
 <img width="890" height="996" alt="Outpainting Extension Top Bottom 50%" src="https://github.com/user-attachments/assets/6f21f3c9-4c6b-49ce-8dbd-8bfc649a4c74" />
 
 ## Variable Extension in Two Directions
@@ -49,3 +55,32 @@ And for reference, the image above shows 30% extensions in the Top and Bottom di
 <img width="890" height="890" alt="Outpainting Extension Square" src="https://github.com/user-attachments/assets/d69e43ca-b884-4e40-8871-e8b938cfa1e8" />
 
 ## Variable Extension to Square an Image
+
+There may be times when you have a perfect looking image, but it needs to be presented in a particular aspect ratio. Most commonly, that aspect ratio is 1:1, or square. The Variable Extension feature can be used to square almost any image, as follows:
+
+1. Determine the dimensions of the original image. This information can be found in the HTML log file or from the Image Metadata tab.
+
+2. In this example the source image was 1344x752 pixels, expressed as width by height. We need to make the vertical dimension 1344 pixels to make it square.
+
+3. To make any image square, always divide the bigger number by the smaller. In this case 1344/752 = 1.787234.
+
+4. Subtract one from the result: 1.78723 -1 = 0.787234.
+
+5. Convert this number to a percentage by multiplying by 100%: 78.7234%.
+
+6. Round the fractional percentage up to one decimal place: 78.8%.
+
+7. Assuming that we are going to extend the image downwards, select the Bottom direction.
+
+8. Enable the Apply Variable Outpaint Extension checkbox.
+
+9. Set the % Bottom Extension slider to 78.8%.
+
+10. For the best results, ensure you are using the original image's preset and styles.
+
+11. Enter a prompt if desired. In this example we used "Filipino woman, temple background".
+
+12. Press Generate.
+
+13. Choose the best image from the results.
+
