@@ -36,7 +36,7 @@ To enable this feature click on the Apply Variable Outpaint Extension checkbox l
 
 To avoid disappointing distortions and potential out-of-memory errors, images that are already larger than 1,638,400 pixels in area - the equivalent of a 1280x1280 pixel image - cannot be used with Variable Extension. The checkbox will not be available.
 
-As a workaround, the image could be extended using the default 30% extension or the image could be reduced in size with the Image Editor.
+As a workaround, the image could be extended using the default 30% extension or the image could be reduced in size with the Image Editor and then extended.
 
 <img width="890" height="996" alt="Outpainting Extension Top Bottom 50%" src="https://github.com/user-attachments/assets/6f21f3c9-4c6b-49ce-8dbd-8bfc649a4c74" />
 
