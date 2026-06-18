@@ -28,7 +28,7 @@ In this case the image was created by with the "Bottom" direction selected to ma
 
 ## Variable Extension in One Direction
 
-In FooocusPlus it was realized that if only Outpainting in one directions there was no reason to be constrained by a fixed 30% extension. The design limits of SDXL imaging would not be exceeded by even full extension of 100%. Or if extending in two directions the extension could potentially total 100%.
+In FooocusPlus it was realized that if only Outpainting in one direction there was no reason to be constrained by a fixed 30% extension. The design limits of SDXL imaging would not be exceeded by even full extension of 100%. Or if extending in two directions the extension could potentially total 100%.
 
 To enable this feature click on the Apply Variable Outpaint Extension checkbox located below the directional controls. A slider will appear for each selected direction. In the case of one selected direction the range of the slider is 20% to 100%. The image above was created with a 100% extension in the Bottom direction.
 
