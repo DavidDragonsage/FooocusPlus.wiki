@@ -3,6 +3,27 @@
 
 # FreeU: Free Lunch in Diffusion U-Net
 
+FreeU is another possibility for image variation. FreeU is not really an open university but instead its full title is "FreeU: Free Lunch in Diffusion U-Net". Like the Fooocus Vary function, FreeU operates at the denoising level of Stable Diffusion, as detailed [here](https://stable-diffusion-art.com/freeu/).
+
+As shown in the image above, there are two pairs of settings for FreeU. Backbone Stages 1 and 2 (B1 and B2) adjust composition and colour while Skip Connections Stages 1 and 2 (S1 and S2) adjust texture and detail. There are no settings that are best for all images, and choosing the best - or using FreeU at all - is often a matter of taste. However, selection is made somewhat easier by a set of eight presets selected from the dropdown menu at the top left of the interface.
+
+The settings for any one of these presets can be adjusted manually with the sliders, but if you wish to return to the default values the Restore Preset Values button at the top right will do so.
+
+Most importantly, ensure that the Enabled checkbox is activated if you wish to use FreeU. The FreeU feature will apply to text-to-image (normal generation mode) as well as to all the Input Image functions.
+
+### Fantasy Landscape Examples
+
+The first set of test images use the following settings:
+
+* Prompt: a Congolese woman walks away towards a mystic mountain portal on a Dark and Stormy Night. Sharp background, deep depth of field
+* Negative Prompt: blurry background
+* Styles: Fooocus V2, Fooocus Semi Realistic
+* Substyle: Spellcasting Druid
+* LoRA: blur_control_xl_v1.safetensors, strength 1
+* Preset: Magick
+
+The first image shows the result without using FreeU, then the results for each FreeU preset is shown in alphabetical order:
+
 <img width="890" height="498" alt="No FreeU Landscape" src="https://github.com/user-attachments/assets/e6479196-491c-401b-a7b7-be0589d86b13" />
 
 <img width="890" height="498" alt="A - Automatic1111 Default" src="https://github.com/user-attachments/assets/8c12bb01-4d5a-4b74-9589-f3d1be4d4f0e" />
@@ -20,6 +41,12 @@
 <img width="890" height="498" alt="G - GreyScope Default" src="https://github.com/user-attachments/assets/985785e3-e765-4f87-aab5-277380b09a49" />
 
 <img width="890" height="498" alt="H - SD1 5 Default" src="https://github.com/user-attachments/assets/9b58e559-acae-4084-8ed7-0361592bd266" />
+
+## Fantasy Landscape Results
+
+All of the images satisfied the requirements of the very basic prompt, "a Congolese woman walks away towards a mystic mountain portal on a Dark and Stormy Night", but there were quite different levels of fantasy and detail between the images. 
+
+In the non-FreeU image there was just the hint of a castle at the mountain peak. All FreeU images expanded on these theme and even _F: Original Fooocus - Subtle_ . 
 
 ***
 
