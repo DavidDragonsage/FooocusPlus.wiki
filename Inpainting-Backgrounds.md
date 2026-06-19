@@ -1,6 +1,5 @@
 <img width="890" height="498" alt="2025-06-14_10-14-50_9419" src="https://github.com/user-attachments/assets/0f8240dc-562f-48da-b6a8-e2cc557f951e" />
 
-
 # Inpainting Background Setup
 
 Background replacement can be an artistic and enjoyable process. With a bit of practice, it can be accurate and relatively easy.
@@ -20,8 +19,7 @@ The "u2net_human_seg" model can work really well with some human subjects and I 
 
 In this case, I allowed the mask to include part of the wall that the cat was sitting on because I thought it would add an interesting feature to the result.
 
-<img width="877" height="687" alt="Inpaint Background Setup" src="https://github.com/user-attachments/assets/a7834ae8-201d-46ea-b476-56971f8d555e" />
-
+<img width="890" height="515" alt="Inpaint Background Setup" src="https://github.com/user-attachments/assets/4431f6bd-a83b-4bb5-9067-96627a13c652" />
 
 ## How to Enable Background Replacement
 
