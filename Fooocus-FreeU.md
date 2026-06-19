@@ -22,7 +22,7 @@ The first set of test images use the following settings:
 * LoRA: blur_control_xl_v1.safetensors, strength 1
 * Preset: Magick
 
-The first image shows the result without using FreeU, then the results for each FreeU preset is shown in alphabetical order:
+The first image shows the result without using FreeU, then the results for each FreeU preset are shown in alphabetical order:
 
 <img width="890" height="498" alt="No FreeU Landscape" src="https://github.com/user-attachments/assets/e6479196-491c-401b-a7b7-be0589d86b13" />
 
@@ -46,9 +46,29 @@ The first image shows the result without using FreeU, then the results for each 
 
 All of the images satisfied the requirements of the very basic prompt, "a Congolese woman walks away towards a mystic mountain portal on a Dark and Stormy Night", but there were quite different levels of fantasy and detail between the images. 
 
-In the non-FreeU image there was just the hint of a castle at the mountain peak. All FreeU images expanded on these theme and even _F: Original Fooocus - Subtle_ . 
+In the non-FreeU image there was just the hint of a castle at the mountain peak. All FreeU images expanded on the castle theme with _F: Original Fooocus - Subtle_ providing a nicely proportional building and a more convincing storm. Landscape work is typically not a strength for _B: Realistic Portraits_ but if did produce an interesting tower. And _C: Minimal_ produced a surprisingly detailed castle built into the mountain that went right down to its base.
+
+Next, _D: FooocusPlus Default - Realism_ and _G: GreyScope Default_ both produced well formed archways for the portal interpretation, as appropriate for their typically realistic bias.
+
+_A: Automatic1111 Default_ and _E: Creator's Default - Fantasy_ have gone more strongly into the fantasy realm, where the portal is a great illuminated gash in the castle/mountain.
+
+And lastly, _H: SD1.5 Default_, which is really designed for Stable Diffusion 1.5 base models, is probably the winner in terms of detail with a fully formed castle and a well built portal archway.
+
+The overall trend for this set is that all the FreeU processed images provided a higher level of detail than the non-FreeU rendering. The choice between any of them - including the original - is a matter of creative expression.
 
 ***
+
+### Portrait Examples & Prompt Fidelity
+
+This set of images use the following settings:
+
+* Prompt: Full body portrait: Faroese woman, gentle smile, (sunlight:1.4), clearly defined facial features, perfect hands. Sharp background, deep depth of field
+* Negative Prompt: blurry background
+* Styles: Fooocus V2, Fooocus Enhance
+* Substyle: Unlit
+* Preset: Default
+
+These tests give more opportunity to evaluate the accuracy of prompt interpretation. As before, the first image shows the result without using FreeU, then the results for each FreeU preset are shown in alphabetical order:
 
 <img width="890" height="498" alt="No FreeU Portrait" src="https://github.com/user-attachments/assets/4d6e973a-0683-47b1-99aa-aa64c515c678" />
 
@@ -67,3 +87,35 @@ In the non-FreeU image there was just the hint of a castle at the mountain peak.
 <img width="890" height="498" alt="G - GreyScope Default Portrait" src="https://github.com/user-attachments/assets/54f3a2fb-3d05-4fba-87e4-889bc4a13958" />
 
 <img width="890" height="498" alt="H - SD1 5 Default Portrait" src="https://github.com/user-attachments/assets/04669a7f-9ccc-4ca0-8bcf-601f85ea2127" />
+
+## Outdoor Portrait Results
+
+The prompt for these portraits was more specific than for the fantasy landscapes: "Full body portrait: Faroese woman, gentle smile, (sunlight:1.4), clearly defined facial features, perfect hands. Sharp background, deep depth of field". This provides an opportunity to measure prompt fidelity when using FreeU.
+
+First, unlike almost all the FreeU examples, the non-FreeU image did not depict the "perfect hands" described in the prompt. Also the sun rays seemed to be emerging from inside a rocky bluff and the ocean lacked detail.
+
+_A: Automatic1111 Default_ had nicely formed hands with convincing sun rays and a more details ocean.
+
+_B: Realistic Portraits_ had a nicely detailed face and good hands, but the ocean on the right side was a bit anemic.
+
+_C: Minimal_ had good hands and the interesting addition of some white birds, but I found the sun somewhat bland.
+
+_D: FooocusPlus Default - Realism_ had good hands and more detailed birds but, like the non-FreeU image, the sun rays were emerging from the cliff.
+
+_E: Creator's Default - Fantasy_ is perhaps my favourite of the set, with good hands, dramatic sun rays, ocean detail and an attractive use of colour in the grassy background.
+
+_F: Original Fooocus - Subtle_ had the faults of the non-FreeU image: no hands, a mushy ocean and sun rays emerging from the cliffside.
+
+_G: GreyScope Default_ had good hands and it was the only one with sheep! The sun however was lacking in impact.
+
+And lastly, _H: SD1.5 Default_ had distorted hands and I found the background rather bland.
+
+In conclusion, I felt that _A: Automatic1111 Default_, _B: Realistic Portraits_ and _E: Creator's Default - Fantasy_ were an improvement over the non-FreeU version, for prompt following, enhanced detail and creative impact.
+
+***
+
+## For Further Study
+
+I found that Rodney's [FreeU video](https://www.youtube.com/watch?v=Vao6QnBI_jQ) at the Kleebz Tech AI YouTube site was a great resource for learning about FreeU. The settings for the _B: Realistic Portraits_, _C: Minimal_ and _D: FooocusPlus Default - Realism_ presets all came from there. The _G: GreyScope Default_ settings are sourced from [Greyscope's article](https://www.reddit.com/r/fooocus/comments/1bouku2/fooocus_config_file/) at reddit.
+
+When watching the video, top left = _C: Minimal_, top right = _B: Realistic Portraits_, bottom left = _E: Creator's Default - Fantasy_ and bottom right = _D: FooocusPlus Default - Realism_.
