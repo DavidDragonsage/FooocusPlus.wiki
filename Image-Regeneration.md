@@ -42,25 +42,25 @@ If using Windows, use Control-V to paste the metadata into the main prompt. Then
 
 ## Save Images with Fooocus Metadata 
 
-For the purpose of this exercise, we will ensure that this time the image is created with Fooocus metadata.
+For the purpose of this exercise, we will ensure that this time the image is created with Fooocus metadata. Select the Advanced tab then open the Image Control accordion. Enable the Save Metadata to Images checkbox and select the Fooocus Metadata Scheme, as shown above.
 
-<img width="890" height="852" alt="Regenerate Image" src="https://github.com/user-attachments/assets/5b079642-a4a1-470e-8166-e61092624998" />
+<img width="890" height="852" alt="Regenerate Image" src="https://github.com/user-attachments/assets/5ef03c0b-733e-4e18-af62-174e1f8f7917" />
 
 ## Regenerate from Log Metadata
 
-The image can be successfully regenerated as shown.
+The image can be successfully regenerated as shown above.
 
-<img width="700" height="755" alt="Apply Metadata" src="https://github.com/user-attachments/assets/f2dd3c8e-a3ec-4b0a-b7ef-00b05255ccdf" />
+<img width="700" height="639" alt="Apply Metadata" src="https://github.com/user-attachments/assets/35f47446-1d1e-40fd-b90a-a8dc1a150881" />
 
 ## Apply Metadata from a Fooocus Image 
 
 The newly regenerated image contains Fooocus metadata, so it could be loaded as shown. This is not necessary at this point, but typically the "Apply Metadata" method saves a couple of steps.
 
-<img width="890" height="428" alt="Regenerate from Catalog" src="https://github.com/user-attachments/assets/e52c273d-4dc7-406e-ba20-6fa2354750be" />
+<img width="890" height="656" alt="Regenerate from Catalog" src="https://github.com/user-attachments/assets/3113144c-c4aa-4eba-b51e-3df7e0db026c" />
 
 ## Regenerate from Catalogue
 
-Or find the image in the catalogue and "Regenerate".
+Or find the image in the catalogue, load the log metadata from there and press Generate.
 
 ## Obsolete FooocusPlus Versions Prevent Regeneration
 
