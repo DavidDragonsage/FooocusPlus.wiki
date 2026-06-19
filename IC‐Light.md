@@ -1,4 +1,4 @@
-<img width="890" height="549" alt="IC-Light Controls" src="https://github.com/user-attachments/assets/6d3d3331-c52d-4536-9d8a-8ee97d502eab" />
+<img width="890" height="546" alt="IC-Light Controls" src="https://github.com/user-attachments/assets/5542785e-969c-44bf-a454-4f32381df274" />
 
 # The IC-Light Control Panel
 
