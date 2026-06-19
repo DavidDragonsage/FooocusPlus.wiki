@@ -122,6 +122,6 @@ When watching the video, top left = _C: Minimal_, top right = _B: Realistic Port
 
 ### The Final Image
 
-To close this article, I added an Outpainted version of my favourite image from the Fantasy Landscape set, _H: SD1.5 Default_. This image was extended to the Bottom by 78.8% to make it square, with FreeU _H: SD1.5 Default_ active.
+To close this article, I added an [Outpainted](https://github.com/DavidDragonsage/FooocusPlus/wiki/Outpainting) version of my favourite image from the Fantasy Landscape set, _H: SD1.5 Default_. This image was extended to the Bottom by 78.8% to [make it square](https://github.com/DavidDragonsage/FooocusPlus/wiki/Outpainting#variable-extension-to-square-an-image), with FreeU _H: SD1.5 Default_ active.
 
 <img width="890" height="890" alt="H - SD1 5 Default - Extended" src="https://github.com/user-attachments/assets/fc3c6cad-2e8f-4b84-8928-df33883e111d" />
