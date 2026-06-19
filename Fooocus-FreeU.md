@@ -23,21 +23,20 @@
 
 ***
 
-<img width="1344" height="752" alt="No FreeU Portrait" src="https://github.com/user-attachments/assets/1bc9644c-c7ff-433b-ae78-4203325e232c" />
+<img width="890" height="498" alt="No FreeU Portrait" src="https://github.com/user-attachments/assets/4d6e973a-0683-47b1-99aa-aa64c515c678" />
 
-<img width="1344" height="752" alt="A - Automatic1111 Default Portrait" src="https://github.com/user-attachments/assets/3f0f08de-004b-4ee3-bcbf-4f348cb090f3" />
+<img width="890" height="498" alt="A - Automatic1111 Default Portrait" src="https://github.com/user-attachments/assets/1a4963c5-f0a5-469b-8f93-89780ed1b20b" />
 
-<img width="1344" height="752" alt="B - Realistic Portraits Portrait" src="https://github.com/user-attachments/assets/3ec00f68-9298-4465-bd25-70b952635214" />
+<img width="890" height="498" alt="B - Realistic Portraits Portrait" src="https://github.com/user-attachments/assets/7f2e55bb-38e0-4a67-85bf-900b99b6e549" />
 
-<img width="1344" height="752" alt="C - Minimal Portrait" src="https://github.com/user-attachments/assets/4ea6e5f6-4cb1-4092-8952-67a0a124d440" />
+<img width="890" height="498" alt="C - Minimal Portrait" src="https://github.com/user-attachments/assets/f84bcecf-9497-4b0b-a4c4-717ccf04d518" />
 
-<img width="1344" height="752" alt="D - FooocusPlus Default - Realism Portrait" src="https://github.com/user-attachments/assets/dffde1e7-91ad-44b9-8482-54c040a4ddd5" />
+<img width="890" height="498" alt="D - FooocusPlus Default - Realism Portrait" src="https://github.com/user-attachments/assets/f3330233-7841-41e5-8567-9929a1996652" />
 
-<img width="1344" height="752" alt="E - Creator&#39;s Default - Fantasy Portrait" src="https://github.com/user-attachments/assets/1e69437f-b376-47f2-a9fc-3173a4d49d0e" />
+<img width="890" height="498" alt="E - Creator&#39;s Default - Fantasy Portrait" src="https://github.com/user-attachments/assets/e76e8914-d4fa-402a-9849-ca24325a5c34" />
 
-<img width="1344" height="752" alt="F - Original Fooocus - Subtle Portrait" src="https://github.com/user-attachments/assets/362bab1d-29d5-42f1-85d6-0d793e63a5d9" />
+<img width="890" height="498" alt="F - Original Fooocus - Subtle Portrait" src="https://github.com/user-attachments/assets/698c1cbb-6523-44e7-ad5c-3740b957bbf9" />
 
-<img width="1344" height="752" alt="G - GreyScope Default Portrait" src="https://github.com/user-attachments/assets/8606bfca-543a-485a-9e84-1667321237e8" />
+<img width="890" height="498" alt="G - GreyScope Default Portrait" src="https://github.com/user-attachments/assets/54f3a2fb-3d05-4fba-87e4-889bc4a13958" />
 
-<img width="1344" height="752" alt="H - SD1 5 Default Portrait" src="https://github.com/user-attachments/assets/29df7492-8906-4b4f-8760-ffaa639db7db" />
-
+<img width="890" height="498" alt="H - SD1 5 Default Portrait" src="https://github.com/user-attachments/assets/04669a7f-9ccc-4ca0-8bcf-601f85ea2127" />
