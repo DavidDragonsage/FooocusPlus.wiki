@@ -21,4 +21,23 @@
 
 <img width="890" height="498" alt="H - SD1 5 Default" src="https://github.com/user-attachments/assets/9b58e559-acae-4084-8ed7-0361592bd266" />
 
+***
+
+<img width="1344" height="752" alt="No FreeU Portrait" src="https://github.com/user-attachments/assets/1bc9644c-c7ff-433b-ae78-4203325e232c" />
+
+<img width="1344" height="752" alt="A - Automatic1111 Default Portrait" src="https://github.com/user-attachments/assets/3f0f08de-004b-4ee3-bcbf-4f348cb090f3" />
+
+<img width="1344" height="752" alt="B - Realistic Portraits Portrait" src="https://github.com/user-attachments/assets/3ec00f68-9298-4465-bd25-70b952635214" />
+
+<img width="1344" height="752" alt="C - Minimal Portrait" src="https://github.com/user-attachments/assets/4ea6e5f6-4cb1-4092-8952-67a0a124d440" />
+
+<img width="1344" height="752" alt="D - FooocusPlus Default - Realism Portrait" src="https://github.com/user-attachments/assets/dffde1e7-91ad-44b9-8482-54c040a4ddd5" />
+
+<img width="1344" height="752" alt="E - Creator&#39;s Default - Fantasy Portrait" src="https://github.com/user-attachments/assets/1e69437f-b376-47f2-a9fc-3173a4d49d0e" />
+
+<img width="1344" height="752" alt="F - Original Fooocus - Subtle Portrait" src="https://github.com/user-attachments/assets/362bab1d-29d5-42f1-85d6-0d793e63a5d9" />
+
+<img width="1344" height="752" alt="G - GreyScope Default Portrait" src="https://github.com/user-attachments/assets/8606bfca-543a-485a-9e84-1667321237e8" />
+
+<img width="1344" height="752" alt="H - SD1 5 Default Portrait" src="https://github.com/user-attachments/assets/29df7492-8906-4b4f-8760-ffaa639db7db" />
 
