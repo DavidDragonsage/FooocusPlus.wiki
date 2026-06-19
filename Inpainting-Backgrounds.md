@@ -19,7 +19,7 @@ The "u2net_human_seg" model can work really well with some human subjects and I 
 
 In this case, I allowed the mask to include part of the wall that the cat was sitting on because I thought it would add an interesting feature to the result.
 
-<img width="890" height="515" alt="Inpaint Background Setup" src="https://github.com/user-attachments/assets/4431f6bd-a83b-4bb5-9067-96627a13c652" />
+<img width="890" height="518" alt="Inpaint Background Setup" src="https://github.com/user-attachments/assets/5298c4bb-f710-46f7-a255-c4a834f88401" />
 
 ## How to Enable Background Replacement
 
@@ -30,7 +30,6 @@ The third Inpainting Method, "Modify Content (add objects, replace background, e
 Lastly, enter a prompt to describe the background, either in the Inpaint Additional Prompt textbox or in the main prompt field. Note that any words in the main prompt will affect the outcome, so make sure there are no leftovers in the prompt field that is directly below the canvas.
 
 In this case I chose to place the cat in a "tropical forest background".
-
 
 ## Background Replacement Results
 
