@@ -119,3 +119,9 @@ In conclusion, I felt that _A: Automatic1111 Default_, _B: Realistic Portraits_ 
 I found that Rodney's [FreeU video](https://www.youtube.com/watch?v=Vao6QnBI_jQ) at the Kleebz Tech AI YouTube site was a great resource for learning about FreeU. The settings for the _B: Realistic Portraits_, _C: Minimal_ and _D: FooocusPlus Default - Realism_ presets all came from there. The _G: GreyScope Default_ settings are sourced from [Greyscope's article](https://www.reddit.com/r/fooocus/comments/1bouku2/fooocus_config_file/) at reddit.
 
 When watching the video, top left = _C: Minimal_, top right = _B: Realistic Portraits_, bottom left = _E: Creator's Default - Fantasy_ and bottom right = _D: FooocusPlus Default - Realism_.
+
+### The Final Image
+
+To close this article, I added an Outpainted version of my favourite image from the Fantasy Landscape set, _H: SD1.5 Default_. This image was extended to the Bottom by 78.8% to make it square, with FreeU _H: SD1.5 Default_ active.
+
+<img width="890" height="890" alt="H - SD1 5 Default - Extended" src="https://github.com/user-attachments/assets/fc3c6cad-2e8f-4b84-8928-df33883e111d" />
