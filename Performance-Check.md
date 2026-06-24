@@ -27,13 +27,15 @@ If the video driver were outdated, the Status line would read "Video Driver Upgr
 
 The Details section elaborates on this configuration. The batch file has made CUDA 13.3 active instead of CUDA 12.8. CUDA, the [Compute Unified Device Architecture](https://en.wikipedia.org/wiki/CUDA), is a computer language that runs in the graphics system. CUDA 13 was designed to provide optimal generative performance with Blackwell 50xx GPUs. Testing so far has shown that CUDA 12.8 provides better overall performance when pre-Blackwell NVIDIA GPUs are used. Flux models may run from about 6% to 17% slower with CUDA 13 and SDXL models may operate from 3% faster to 9% slower.
 
-You may find different results when testing your own video hardware, and if so please contact the FooocusPlus team to let us know. When testing, I recommend that you generate one image first to ensure that system loading times do not affect the GPU performance results, then run a test batch of about ten images.
+You may have quite different results when testing your own video hardware, and if so please contact the FooocusPlus team to let us know. When testing, I recommend that you generate one image first to ensure that system loading times do not affect the GPU performance results, then run a test batch of about ten images.
+
+If you click on Reconfigure PyTorch the torch identification file will be removed.
  
 <img width="700" height="530" alt="Upgrade Unlocked" src="https://github.com/user-attachments/assets/27b69950-9b2f-4214-8ad5-e141a3c646f1" />
 
 ## Initialize Reconfiguration
 
-In this case, if you choose to restore the recommended CUDA 12.8 configuration, press OK. The message above will appear and CUDA 12.8 will be restored at the next startup.
+In this example, the user chose to Reconfigure Pytorch to restore the recommended CUDA 12.8 configuration. The message above will appear and CUDA 12.8 will be restored at the next startup.
 
 <img width="865" height="519" alt="Torch Installation" src="https://github.com/user-attachments/assets/ce05921d-b412-4367-b22f-337cc0519b14" />
 
