@@ -27,9 +27,11 @@ In the Performance Check image above, the Status line provides a quick summary o
 
 If the video driver were outdated, the Status line would read "Video Driver Upgrade Recommended", with the details that "Your NVIDIA graphics driver is older than 580.65, the required version. Please upgrade your NVIDIA display driver to version 580.xx or newer to ensure maximum performance and stability."
 
-The Details section elaborates on this configuration. The batch file has made CUDA 13.3 active instead of CUDA 12.8. CUDA, the [Compute Unified Device Architecture](https://en.wikipedia.org/wiki/CUDA), is a computer language that runs in the graphics system. CUDA 13 was designed to provide optimal generative performance with Blackwell 50xx GPUs. Testing so far has shown that CUDA 12.8 provides better overall performance when pre-Blackwell NVIDIA GPUs are used. Flux models may run from about 6% to 17% slower with CUDA 13 and SDXL models may operate from 3% faster to 9% slower.
+The Details section elaborates on this configuration. The batch file has made CUDA 13.3 active instead of CUDA 12.8. CUDA, the [Compute Unified Device Architecture](https://en.wikipedia.org/wiki/CUDA), is a computer language that runs in the graphics system. CUDA 13 was designed to provide optimal generative performance with Blackwell 50xx GPUs. FooocusPlus user tests have shown that Blackwell GPUs generate Flux images more than 12% faster using CUDA 13.
 
-If you click on Reconfigure PyTorch the torch identification file will be removed.
+But for pre-Blackwell NVIDIA GPUs, testing so far has shown that CUDA 12.8 provides better overall performance. Flux models may run from about 6% to 17% slower with CUDA 13 and SDXL models may operate from 3% faster to 9% slower.
+
+If you click on Reconfigure PyTorch the torch identification file will be removed, allowing FooocusPlus to automatically reconfigure PyTorch and its dependencies.
  
 <img width="700" height="530" alt="Upgrade Unlocked" src="https://github.com/user-attachments/assets/27b69950-9b2f-4214-8ad5-e141a3c646f1" />
 
