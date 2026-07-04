@@ -17,6 +17,8 @@ Check Performance has several functions related to NVIDIA video interface suppor
 
 For the purpose of testing, troubleshooting or just curiosity, the Metrics section shown above reports on the speed of the last generative batch. The Generation Time displays the duration in minutes and seconds for the last batch, and Image Quantity shows how many images were in the batch. Lastly, "Throughput" displays the generative speed in two standard metrics, images per minute and seconds per image.
 
+You may have quite different results when testing your own video hardware. When testing, I recommend that you generate one image first to ensure that system loading times do not affect the GPU performance results, then run a test batch of about ten images.
+
 <img width="700" height="716" alt="Experimental Configuration" src="https://github.com/user-attachments/assets/057d8e02-0867-4185-a711-38b2a9c77603" />
 
 ## The Performance Check Report
@@ -26,8 +28,6 @@ In the Performance Check image above, the Status line provides a quick summary o
 If the video driver were outdated, the Status line would read "Video Driver Upgrade Recommended", with the details that "Your NVIDIA graphics driver is older than 580.65, the required version. Please upgrade your NVIDIA display driver to version 580.xx or newer to ensure maximum performance and stability."
 
 The Details section elaborates on this configuration. The batch file has made CUDA 13.3 active instead of CUDA 12.8. CUDA, the [Compute Unified Device Architecture](https://en.wikipedia.org/wiki/CUDA), is a computer language that runs in the graphics system. CUDA 13 was designed to provide optimal generative performance with Blackwell 50xx GPUs. Testing so far has shown that CUDA 12.8 provides better overall performance when pre-Blackwell NVIDIA GPUs are used. Flux models may run from about 6% to 17% slower with CUDA 13 and SDXL models may operate from 3% faster to 9% slower.
-
-You may have quite different results when testing your own video hardware, and if so please contact the FooocusPlus team to let us know. When testing, I recommend that you generate one image first to ensure that system loading times do not affect the GPU performance results, then run a test batch of about ten images.
 
 If you click on Reconfigure PyTorch the torch identification file will be removed.
  
