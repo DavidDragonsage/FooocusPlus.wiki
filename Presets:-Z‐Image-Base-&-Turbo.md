@@ -52,7 +52,7 @@ The image below uses the "X" variant with the 8GGUF model. The embossing effect 
 
 While I have often seen minimal differences between the FP8 safetensors version and the 8GGUF quantization, the image below shows that in this case Z-Image Turbo rendition has noticeably more detail. However there is something strange going on with the subject's right forearm.
 
-A disadvantage of the FP8 versions is that due to their higher VRAM requirements, the use of LoRAs can slow down the generative cycle.
+A disadvantage of the FP8 versions is that due to their higher VRAM requirements, the use of LoRAs can slow down the generative cycle. In addition, the LoRA strength must be reduced to about half the normal value or the images will be very noisy and likely useless.
 
 <img width="890" height="509" alt="ZI-Turbo Preset" src="https://github.com/user-attachments/assets/355db02b-4593-4fa1-ba16-e25b84098af6" />
 
