@@ -61,7 +61,7 @@ A disadvantage of the FP8 versions is that due to their higher VRAM requirements
 
 ## The ZI-TurboX Preset
 
-The final image again uses the "X" (shift 6) option and the results are spectacular.
+The final image again uses the "X" (shift 6) option and the results are spectacular. For general information on presets, please see this Wiki article: [Presets An Introduction](https://github.com/DavidDragonsage/FooocusPlus/wiki/Presets-An-Introduction).
 
 <img width="890" height="509" alt="ZI-TurboX Preset" src="https://github.com/user-attachments/assets/d3b8feb4-341f-48b5-9623-fc40e76bbed2" />
 
