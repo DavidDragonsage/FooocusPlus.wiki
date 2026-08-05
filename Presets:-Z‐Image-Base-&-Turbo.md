@@ -4,9 +4,12 @@
 
 This collection of images from Z-Image all use the same seed and prompt, as follows:
 
-Prompt: "Eurasian goddess, captured in soft, unlit atmospheric lighting, with intricate, realistic skin textures, background field of flowers, sharp focus, 8k resolution"
-Negative Prompt: "(NSFW, naked, nude, nudity:1.8)" (Z-Image Base only)
-Styles: Fooocus V2, Fooocus Enhance (Z-Image Base only)
+Prompt: "Eurasian goddess, captured in soft, unlit atmospheric lighting, with intricate, realistic skin textures, background field of flowers, sharp focus, 8k resolution"<br>
+Negative Prompt: "(NSFW, naked, nude, nudity:1.8)" (Z-Image Base only)<br>
+Styles: Fooocus V2, Fooocus Enhance (Z-Image Base only)<br>
+Substyle: Unlit<br>
+Original Resolution: 1344*768<br>
+Seed: 5378081921406669728<br>
 
 ## The ZI-Base_5GGUF & ZI-Base_8GGUF Presets
 
