@@ -27,6 +27,19 @@ The presets take care of these settings without user intervention. The image bel
 
 <img width="890" height="509" alt="ZI-BaseX_8GGUF Preset" src="https://github.com/user-attachments/assets/287b34ff-1ecb-4bbf-9fe7-7ae237b85da6" />
 
+## Z-Image Base Preset
+
+This preset uses the FP8 base model to maximize image detail. But in practice I have found that the 8GGUF version typically gives equally good results and it runs faster in 12GB of VRAM. And a major disadvantage of FP8 versions is that due to their higher VRAM requirements, the use of LoRAs can significantly slow down the generative cycle. The image below displays the result for Z-Image Base with the standard test configuration.
+
+<img width="890" height="509" alt="ZI-Base Preset" src="https://github.com/user-attachments/assets/8016795c-d9e7-46ba-82ea-5731bbebaf59" />
+
+## Z-Image BaseX Preset
+
+And to round out the Z-Image Base collection, this image shows the Z-Image model with the "X" factor applied.
+
+<img width="890" height="509" alt="ZI-BaseX Preset" src="https://github.com/user-attachments/assets/e109441a-4ca1-497b-9c72-a0c025e4e049" />
+
+
 # Z-Image Turbo Presets
 
 Z-Image Turbo produces excellent results and runs in only 8 sampling steps. In all four of these images the prompt following was very good, responding well to the Eurasian ethnicity and skin texturing. Even with the heavily quantized model in the ZI-Turbo_4GGUF preset below, the image is beautiful and creative.
@@ -55,7 +68,7 @@ The image below uses the "X" variant with the 8GGUF model. The embossing effect 
 
 While I have often seen minimal differences between the FP8 safetensors version and the 8GGUF quantization, the image below shows that in this case Z-Image Turbo rendition has noticeably more detail. However there is something strange going on with the subject's right forearm.
 
-A disadvantage of the FP8 versions is that due to their higher VRAM requirements, the use of LoRAs can slow down the generative cycle. In addition, the LoRA strength must be reduced to about half the normal value or the images will be very noisy and likely useless.
+With this FP8 version, the LoRA strength must be reduced to about half the normal value or the images will be very noisy and likely useless.
 
 <img width="890" height="509" alt="ZI-Turbo Preset" src="https://github.com/user-attachments/assets/355db02b-4593-4fa1-ba16-e25b84098af6" />
 
