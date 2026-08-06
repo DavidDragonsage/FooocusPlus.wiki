@@ -27,13 +27,13 @@ The presets take care of these settings without user intervention. The image bel
 
 <img width="890" height="509" alt="ZI-BaseX_8GGUF Preset" src="https://github.com/user-attachments/assets/287b34ff-1ecb-4bbf-9fe7-7ae237b85da6" />
 
-## Z-Image Base Preset
+## The Z-Image Base Preset
 
 This preset uses the FP8 base model to maximize image detail. But in practice I have found that the 8GGUF version typically gives equally good results and it runs faster in 12GB of VRAM. And a major disadvantage of FP8 versions is that due to their higher VRAM requirements, the use of LoRAs can significantly slow down the generative cycle. The image below displays the result for Z-Image Base with the standard test configuration.
 
 <img width="890" height="509" alt="ZI-Base Preset" src="https://github.com/user-attachments/assets/8016795c-d9e7-46ba-82ea-5731bbebaf59" />
 
-## Z-Image BaseX Preset
+## The Z-Image BaseX Preset
 
 And to round out the Z-Image Base collection, this image shows the Z-Image model with the "X" factor applied.
 
