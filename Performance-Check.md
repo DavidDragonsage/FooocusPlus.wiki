@@ -1,4 +1,4 @@
-<img width="890" height="953" alt="Check Performance" src="https://github.com/user-attachments/assets/a22c3002-dd28-4a9a-b6f9-526ad91772a2" />
+<img width="555" height="700" alt="Check Performance" src="https://github.com/user-attachments/assets/c738cff4-0310-49f7-8ca1-0428e29b079e" />
 
 # The NVIDIA Check Performance Button
 
@@ -11,15 +11,15 @@ Check Performance has several functions related to NVIDIA video interface suppor
 * To enable optional GPU reconfiguration after FooocusPlus restart
 * To report the speed statistics for the last generative batch
 
-<img width="700" height="606" alt="Performance Metrics" src="https://github.com/user-attachments/assets/adf929c3-e8a1-4f77-b3c7-c8be870d6ec5" />
+<img width="700" height="868" alt="Performance Metrics" src="https://github.com/user-attachments/assets/faabea8d-8b80-48d6-9263-7cbe2a999885" />
 
 ## Performance Metrics
 
-For the purpose of testing, troubleshooting or just curiosity, the Metrics section shown above reports on the speed of the last generative batch. The Generation Time displays the duration in minutes and seconds for the last batch, and Image Quantity shows how many images were in the batch. Lastly, "Throughput" displays the generative speed in two standard metrics, images per minute and seconds per image.
+For the purpose of testing, troubleshooting or just curiosity, the Metrics section shown above reports on the speed of the last generative batch. First, Preset gives the name of the preset used to make the last batch, Generation Time displays the duration in minutes and seconds for that batch, and Image Quantity shows how many images were in the batch. Lastly, "Throughput" displays the generative speed in two standard metrics, images per minute and seconds per image.
 
 You may have quite different results when testing your own video hardware. When testing, I recommend that you generate one image first to ensure that system loading times do not affect the GPU performance results, then run a test batch of about ten images.
 
-<img width="700" height="716" alt="Experimental Configuration" src="https://github.com/user-attachments/assets/057d8e02-0867-4185-a711-38b2a9c77603" />
+<img width="700" height="772" alt="Experimental Configuration" src="https://github.com/user-attachments/assets/1f9f6813-2907-4f1b-9ca0-1c05310040c6" />
 
 ## The Performance Check Report
 
@@ -39,10 +39,11 @@ If you click on Reconfigure PyTorch the torch identification file will be remove
 
 In this example, the user chose to Reconfigure Pytorch to restore the recommended CUDA 12.8 configuration. The message above will appear and CUDA 12.8 will be restored at the next startup.
 
-<img width="865" height="519" alt="Torch Installation" src="https://github.com/user-attachments/assets/ce05921d-b412-4367-b22f-337cc0519b14" />
+<img width="890" height="482" alt="Torch Installation" src="https://github.com/user-attachments/assets/ac4ac05b-33dc-43c3-9eff-4e6e1ffdabae" />
 
 ## Installation of Video Components and Optimal Configuration
 
 As shown above, at FooocusPlus startup the Python console display will declare that "Torch needs to be installed" then PyTorch and six related libraries will be downloaded and installed. All being well the Performance Check box will list the Status as "Optimal", as shown in the final image.
 
-<img width="700" height="495" alt="Optimal Configuration" src="https://github.com/user-attachments/assets/e4a598ee-a841-4947-8517-b2654a7277fc" />
+<img width="700" height="560" alt="Optimal Configuration" src="https://github.com/user-attachments/assets/5048534a-85db-4e9f-937c-9b3a3e69771c" />
+
