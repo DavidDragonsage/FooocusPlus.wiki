@@ -11,7 +11,7 @@ Check Performance has several functions related to NVIDIA video interface suppor
 * To enable optional GPU reconfiguration after FooocusPlus restart
 * To report the speed statistics for the last generative batch
 
-<img width="700" height="868" alt="Performance Metrics" src="https://github.com/user-attachments/assets/faabea8d-8b80-48d6-9263-7cbe2a999885" />
+<img width="700" height="873" alt="Performance Metrics" src="https://github.com/user-attachments/assets/0f95f32a-473a-4cbd-acbf-ead489bde46a" />
 
 ## Performance Metrics
 
