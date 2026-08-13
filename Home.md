@@ -11,7 +11,7 @@ There are already many useful resources online in support of the original progra
 In the video realm, Rodney at [Kleebz Tech AI](https://www.youtube.com/playlist?list=PLSofK8pvSk5oHH9iNAAemQREADEY7CPp_) has produced a large collection of excellent guides, starting with installation and proceeding into several advanced topics. And lastly, I host the
  [Pure Fooocus AI](https://www.facebook.com/groups/fooocus) Facebook group, which not only has an extensive Discussion area on all things Fooocus, but hosts a large [Guide](https://www.facebook.com/groups/fooocus/learning_content) section containing both Fooocus information and base model reviews. The content is available to everyone but you need to join the group to post.
 
-There is also a brief [Introduction and Installation Guide](https://github.com/DavidDragonsage/FooocusPlus/blob/main/readme.md#fooocusplus--ai-art-made-simple) to FooocusPlus here at GitHub. Building this Wiki will take some time, but hopefully some of these other resources will help with your Fooocus related discoveries until more content is available in the Wiki. Welcome to the journey, and I hope you enjoy the Fooocus experience as much as I have! ❤️👍
+There is also a brief [Introduction](https://github.com/DavidDragonsage/FooocusPlus/blob/main/readme.md#fooocusplus--ai-art-made-simple) to FooocusPlus here at GitHub. Building this Wiki will take some time, but hopefully these articles will also help with your FooocusPlus related discoveries. Welcome to the journey, and I hope you enjoy the Fooocus experience as much as I have! ❤️👍
 
 <img width="890" height="692" alt="Welcome Home 2 0 9 6 Beta2 2025-02-17_22-44-52_6451" src="https://github.com/user-attachments/assets/eee384d4-81e6-47a0-bd74-dfd1b93fb635" />
 
