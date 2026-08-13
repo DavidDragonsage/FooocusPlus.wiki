@@ -1,6 +1,6 @@
 <img width="555" height="700" alt="Check Performance" src="https://github.com/user-attachments/assets/c738cff4-0310-49f7-8ca1-0428e29b079e" />
 
-# The NVIDIA Check Performance Button
+# The Check Performance Button
 
 Not to be confused with the Performance Options options that set the number of sampling steps used during image generation, the Check Performance button is located under the Extras tab, just above the [System Information](https://github.com/DavidDragonsage/FooocusPlus/wiki/System-Information) group. 
 
