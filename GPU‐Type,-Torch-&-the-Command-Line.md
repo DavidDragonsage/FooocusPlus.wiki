@@ -2,7 +2,7 @@
 
 # The GPU and the Torch Library
 
-The GPU (Graphics Processing Unit) is a microprocessor that is specifically designed to process and display computer video. The GPU may be integrated into the computer motherboard or come on its own discrete circuit board. Typically the discrete GPU systems are more suitable for creating generative AI images, and NVIDIA had become the standard for this work.
+The GPU (Graphics Processing Unit) is a microprocessor that is specifically designed to process and display computer video. The GPU may be integrated into the computer motherboard or come on its own discrete circuit board. Typically the discrete GPU systems are more suitable for creating generative AI images, and NVIDIA has become the standard for this work.
 
 Torch is a GPU support library written in C++ and PyTorch is the variant of Torch that has a Python interface. Python is the programming language used by many generative AI systems, including FooocusPlus. Because of its central role in the generative AI process, the Torch software system has a crucial role and it must be customized to support the installed GPU.
 
