@@ -25,13 +25,14 @@ If you were using a pre-release or Beta version of FooocusPlus, please be sure t
 
 <img width="890" height="245" alt="FooocusPlus Folder Structure" src="https://github.com/user-attachments/assets/6f87ff2e-22f8-4f50-8858-d1b8f0620123" />
 
-4. If you choose to use _Support Pack_ also extract it to the FooocusPlus folder. These files will be added to the UserDir\models subfolder, as shown below.
+4. If you choose to use _Support Pack_ also extract it to the FooocusPlus folder, as shown below.
 
-<img width="890" height="677" alt="Extracting the Support Pack" src="https://github.com/user-attachments/assets/1f3e7a5b-7d3c-4b06-a011-dc48b56889bd" />
+<img width="890" height="650" alt="Extracting the Support Pack" src="https://github.com/user-attachments/assets/3df05753-37b5-4eb4-bf43-899cfb7b8a2b" />
 
-5. If you decided to download the _Tiny Pack_, extract it to the FooocusPlus folder. Its contents will be added to the UserDir\models subfolder.
+5. If you decided to download the _Tiny Pack_, also extract it to the FooocusPlus folder. Its contents will be added to the UserDir\models subfolder.
 
 6. Now double-click on the _run_FooocusPlus.bat_ file to load FooocusPlus for the first time. It will download some additional components automatically on the first run.
+
 
 ## Language & Preset Startup Files
 
