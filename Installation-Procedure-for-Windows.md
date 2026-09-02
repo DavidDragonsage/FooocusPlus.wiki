@@ -9,9 +9,9 @@ If you were using a pre-release or Beta version of FooocusPlus, please be sure t
 ## First, Download the Following Archives
 
 - The _latest_ version of [7-Zip](https://7-zip.org/). The installation may fail if the version is not current.
+- The startup batch files and [Python library](https://huggingface.co/DavidDragonsage/FooocusPlus/resolve/main/python_embedded.7z) files required by Windows. Or in [East Asia](https://hf-mirror.com/DavidDragonsage/FooocusPlus/resolve/main/python_embedded.7z).
 - The [FooocusPlus](https://huggingface.co/DavidDragonsage/FooocusPlus/resolve/main/FooocusPlus.7z) program archive. For East Asian users, try the [FooocusPlus mirror](https://hf-mirror.com/DavidDragonsage/FooocusPlus/resolve/main/FooocusPlus.7z).
-- If you are using Windows, the [Python library](https://huggingface.co/DavidDragonsage/FooocusPlus/resolve/main/python_embedded.7z) files. Or in [East Asia](https://hf-mirror.com/DavidDragonsage/FooocusPlus/resolve/main/python_embedded.7z).
-- The FooocusPlus [Support Pack](https://huggingface.co/DavidDragonsage/FooocusPlus/resolve/main/SupportPack.7z). Or in [East Asia](https://hf-mirror.com/DavidDragonsage/FooocusPlus/resolve/main/SupportPack.7z). The Support Pack is optional but will save you a lot of time later.
+- The _optional_ FooocusPlus [Support Pack](https://huggingface.co/DavidDragonsage/FooocusPlus/resolve/main/SupportPack.7z). Or in [East Asia](https://hf-mirror.com/DavidDragonsage/FooocusPlus/resolve/main/SupportPack.7z). You may prefer not to install this pack, simply relying on the download-on-demand feature of FooocusPlus to install only the files you actually choose to use. 
 - The FooocusPlus [Tiny Pack](https://huggingface.co/DavidDragonsage/FooocusPlus/resolve/main/TinyPack.7z). Or in [East Asia](https://hf-mirror.com/DavidDragonsage/FooocusPlus/resolve/main/TinyPack.7z). The Tiny Pack is designed for those with graphics cards that have less than 6GB of video RAM (VRAM). The Tiny Pack is completely optional. If not installed now, its files will be downloaded later if needed by a preset.
 
 
@@ -19,13 +19,13 @@ If you were using a pre-release or Beta version of FooocusPlus, please be sure t
 
 1. After your downloads are complete, first install 7-Zip.
 
-2. Next, extract the _program archive_ to create a FooocusPlus folder in the root of the drive, E:\ for example. The FooocusPlus folder will contain the FooocusPlusAI folder, the UserDir folder and two batch files, as shown below.
+2. Next, extract the _python_embedded_ library archive to create the FooocusPlus folder with its contents python_embedded and the two startup batch files. For convenience, extract this archive to the root of the drive, E:\ for example.
+
+3. Next, extract the FooocusPlusAI _program archive_ into the FooocusPlus folder, as shown below.
 
 <img width="890" height="285" alt="FooocusPlus Folder Structure" src="https://github.com/user-attachments/assets/ed38919d-0d3e-43b0-89bb-d9240969c531" />
 
-3. Next, extract the _python_embedded_ library archive into the FooocusPlus folder.
-
-4. Next, extract the _Support Pack_ to the FooocusPlus folder. These files will be added to the UserDir\models subfolder, as shown below.
+4. If you choose to use _Support Pack_ also extract it to the FooocusPlus folder. These files will be added to the UserDir\models subfolder, as shown below.
 
 <img width="890" height="677" alt="Extracting the Support Pack" src="https://github.com/user-attachments/assets/1f3e7a5b-7d3c-4b06-a011-dc48b56889bd" />
 
