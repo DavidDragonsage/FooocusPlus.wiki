@@ -23,7 +23,7 @@ If you were using a pre-release or Beta version of FooocusPlus, please be sure t
 
 3. Next, extract the FooocusPlusAI _program archive_ into the FooocusPlus folder, as shown below.
 
-<img width="890" height="285" alt="FooocusPlus Folder Structure" src="https://github.com/user-attachments/assets/ed38919d-0d3e-43b0-89bb-d9240969c531" />
+<img width="890" height="245" alt="FooocusPlus Folder Structure" src="https://github.com/user-attachments/assets/6f87ff2e-22f8-4f50-8858-d1b8f0620123" />
 
 4. If you choose to use _Support Pack_ also extract it to the FooocusPlus folder. These files will be added to the UserDir\models subfolder, as shown below.
 
