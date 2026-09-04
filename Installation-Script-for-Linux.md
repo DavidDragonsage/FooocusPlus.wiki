@@ -12,6 +12,7 @@ Generative models and related components are downloaded on demand, when required
 > NOTE: The script has been tested on Ubuntu 22.04 LTS. To use the script on newer Ubuntu versions, please install the `python3.10-venv` package from the [Deadsnakes PPA](https://launchpad.net/~deadsnakes/+archive/ubuntu/ppa).
 
 
+```bash
 #!/bin/bash
 branch="main"
 venv="python_embedded"
