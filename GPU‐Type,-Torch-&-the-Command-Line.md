@@ -42,7 +42,9 @@ In this example, the gpu-type is set for "cu128", which uses Torch 2.7.1. This f
 
 ## Bypassing Comfy Lockout
 
-This particular file, run_FooocusPlus_cu128.bat, is a backdoor that will force legacy GPUs to run in Comfy compatible mode. Normally GPUs such as the NVIDIA GeForce GTX 1xxx (Pascal) series are locked out of Comfy unless they contain at least 11 GB of video RAM (VRAM). If anyone chooses to use this route to enable Comfy access, please be aware that this is entirely at their own risk. This method is unsupported and any bug reports filed for a system using run_FooocusPlus_cu128.bat or a similar file to bypass Comfy Lockout will be removed. At the very least, expect this method to cause image generation to be slower in both Comfy and SDXL modes, and indeed Comfy may still not work reliably using this option due to hardware limitations.
+This particular file, run_FooocusPlus_cu128.bat, is a backdoor that will force legacy GPUs to run in Comfy compatible mode. Normally GPUs such as the NVIDIA GeForce GTX 1xxx (Pascal) series are locked out of Comfy unless they contain at least 11 GB of video RAM (VRAM).
+
+If anyone chooses to use this route to enable Comfy access, please be aware that this is entirely at their own risk. This method is unsupported and any bug reports filed for a system using run_FooocusPlus_cu128.bat or a similar file to bypass Comfy Lockout will be removed. At the very least, expect this method to cause image generation to be slower in both Comfy and SDXL modes, and indeed Comfy may still not work reliably using this option due to hardware limitations.
 
 Note that these batch files were originally provided for hardware testing, long before Comfy Lockout became an necessity due to ComfyUI no longer supporting legacy video hardware.
 
