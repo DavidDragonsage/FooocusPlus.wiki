@@ -35,10 +35,18 @@ In this example, the command line argument, "--language en", configures FooocusP
 
 > @echo off<br/>
 > :: Please copy this file to the FooocusPlus directory to run it<br/>
-> .\python_embedded\python.exe -s FooocusPlusAI\entry_with_update.py --language en --gpu-type cu124 %*<br/>
+> .\python_embedded\python.exe -s FooocusPlusAI\entry_with_update.py --language en --gpu-type cu128 %*<br/>
 > pause
 
-In this example, the gpu-type is set for "cu124", which uses Torch 2.4.1. This file is available as run_FooocusPlus_cu124.bat in the FooocusPlus/UserDir/batch_startups directory. It needs to be copied  to the FooocusPlus directory to run it.
+In this example, the gpu-type is set for "cu128", which uses Torch 2.7.1. This file is available as run_FooocusPlus_cu128.bat in the FooocusPlus/UserDir/batch_startups directory. It needs to be copied  to the FooocusPlus directory to run it.
+
+## Bypassing Comfy Lockout
+
+This particular file, run_FooocusPlus_cu128.bat, is a backdoor that will force legacy GPUs to run in Comfy compatible mode. Normally GPUs such as the NVIDIA GeForce GTX 1xxx (Pascal) series are locked out of Comfy unless they contain at least 11 GB of video RAM (VRAM). If anyone chooses to use this route to enable Comfy access, please be aware that this is entirely at their own risk. This method is unsupported and any bug reports filed for a system using run_FooocusPlus_cu128.bat to bypass the Comfy lockout will be removed. At the very least, expect this method to cause image generation to be slower in both Comfy and SDXL modes, and indeed Comfy may still not work reliably using this option due to hardware limitations.
+
+Note that these batch files were originally provided for hardware testing, long before Comfy Lockout became an necessity due to ComfyUI no longer supporting legacy video hardware.
+
+## Further Information on Command Line Arguments
 
 This article lists all available [Command Line Arguments](https://github.com/DavidDragonsage/FooocusPlus/wiki/Command-Line-Arguments).
 
