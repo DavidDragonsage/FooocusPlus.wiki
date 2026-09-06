@@ -20,6 +20,7 @@ While the built-in Torchruntime module generally makes an optimal setup for Torc
 * "directml" uses Torch "2.4.1"
 * "rocm5.2" uses Torch 1.13.1
 * "rocm5.7" uses Torch 2.3.1
+* "none" is a special option used to support Pinokio installations
 
 <img width="890" height="498" alt="GPU-Type 2 2025-07-28_09-32-55_6948" src="https://github.com/user-attachments/assets/e7bf619d-8adf-4d8c-ae68-0da9f27fc771" />
 
