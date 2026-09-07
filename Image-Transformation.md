@@ -8,7 +8,9 @@ Transformation uses only the prompt, negative prompt, styles, substyle, resoluti
 
 Transformation is ideal for exploring and testing new presets and models (something I do a lot) and for playing with creative interpretations of any available AI subject.
 
-As shown in the screenshot above, if working in SDXL mode you can retrieve Comfy based images (in this case one created with Z-Image Turbo) and recreate them using an SDXL type model. The screenshot might be a little confusing. The Transform Image button - located under the Image Metadata tab - is used to revisualize a Z-Image Turbo creation using the Default preset. But the main canvas shows that the image has already been transformed. This is in a sense a composite image.
+### The Transform Image Button
+
+As shown in the screenshot above, even when working in SDXL mode you can have the option to retrieve Comfy based images (in this case one created with Z-Image Turbo) and recreate them using an SDXL type model. The screenshot might be a little confusing. The Transform Image button - located under the Image Metadata tab - is used to revisualize a Z-Image Turbo creation using the Default preset. But the main canvas shows that the image has already been transformed. This is in a sense a composite image.
 
 <img width="890" height="865" alt="Toolbox Transform Image" src="https://github.com/user-attachments/assets/6c405d6b-1807-4e42-b065-8bd9dab488d5" />
 
