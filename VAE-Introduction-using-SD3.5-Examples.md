@@ -13,14 +13,14 @@ The diffusion denoising process develops a random noise source into a coherent l
 ### Stage 3
 Once the denoising process is over the latent image is transferred to the VAE for final conversion into a high resolution pixel based image.
 
-All presets specify what VAE to use, even if the entry is simply "Default (model)" which indicates that the VAE is built-in to the model. 
-Whether built-in or not, FooocusPlus enables the user to select an external VAE from the dropdown selector, located in the Features section under the VAE Profiles tab. As the finishing stage in the generative process, VAE settings are considered to be a creative control.
+All presets specify which VAE to use, even if the entry is simply "Default (model)" which indicates that the VAE is built-in to the model. 
+Whether built-in or not, FooocusPlus enables the user to select an external VAE Profile from the dropdown selector, located in the Features section under the VAE Control tab. As the finishing stage in the generative process, VAE settings are considered to be a creative control.
 
 <img width="890" height="509" alt="SD3  Standard" src="https://github.com/user-attachments/assets/f45c2ffd-a17f-43bc-9fa5-3f5221cf3e13" />
 
 ## The Finishing Stage
 
-In its role of converting the latent image into it pixel form, the VAE has final control over colour, contrast and lighting. It cannot add detail or change the composition, but its influence over the result can be anywhere from a subtle tuneup to something more radical. The image above shows the use of the standard SD3x VAE, but the Greyscale and Sepia images below shows a more extreme VAE Profile. Unlike LoRAs, there is no additional overhead in creating these effects and the output is immune to colour contamination.
+In its role of converting the latent image into it pixel form, the VAE has final control over colour, contrast and lighting. It cannot add detail or change the composition, but its influence over the result can be anywhere from a subtle tuneup to something more radical. The image above shows the use of the standard SD3x VAE, but the Greyscale and Sepia images below shows more extreme VAE Profiles. Unlike LoRAs, there is no additional overhead in creating these effects and the output is immune to colour contamination.
 
 <img width="890" height="509" alt="SD3 Greyscale" src="https://github.com/user-attachments/assets/f84fa2f2-b241-40dd-8724-b01036b76c37" />
 
@@ -28,7 +28,7 @@ In its role of converting the latent image into it pixel form, the VAE has final
 
 ## VAE Softness / Sharpness Slider
 
-Each VAE Profile controls the softness or sharpness of the result, but in addition the Softness / Sharpness Slider allows for precise user control, independent of whatever profile is in use. Like the VAE name or profile, the VAE Sharpness settings are preserved in the log and image metadata so that they can be recalled during image regeneration or transformation. The VAE name and sharpness defaults are set in each Preset.
+Each VAE Profile controls the softness or sharpness of the result, but in addition the Softness / Sharpness Slider allows for precise user control, independent of whatever profile is in use. Like the VAE Profile, the VAE Sharpness settings are preserved in the log and image metadata so that they can be recalled during image regeneration or transformation. The VAE profile and sharpness defaults are set in each Preset.
 
 The sample images show the results with the Slider at the zero (neutral) position, then at 0.5 to increase image sharpness, and -0.5 to increase image softness. The effect of the slider varies according to the base model in use. For example, the effect with SD3.5 models is more subtle than with SDXL models.
 
