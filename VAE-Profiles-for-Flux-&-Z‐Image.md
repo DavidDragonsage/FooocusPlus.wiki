@@ -2,16 +2,20 @@
 
 # The Flux & Z-Image HighRes VAEs
 
-Flux and Z-Image both use the same [VAE Profiles](https://github.com/DavidDragonsage/FooocusPlus/wiki/VAE-Control,-with-SD3.5-Examples). The default for these models is UltraFlux.safetensors - the HighRes VAE - as demonstrated in the header image. The Greyscale and Sepia VAE Profiles (shown below) are adaptations of the default.
+Flux and Z-Image both use the same [VAE Profiles](https://github.com/DavidDragonsage/FooocusPlus/wiki/VAE-Control,-with-SD3.5-Examples). The default for these models is UltraFlux.safetensors - the HighRes VAE - as demonstrated in the header image.
 
-<img width="890" height="509" alt="Z-Image Greyscale" src="https://github.com/user-attachments/assets/49a331a3-c55d-430b-9a05-48ed6cf00297" />
-<img width="890" height="509" alt="Z-Image Sepia" src="https://github.com/user-attachments/assets/4b328775-e4a0-4856-b227-874a32c39f80" />
-
-## The Legacy VAE Option
+### The Legacy VAE Option
 
 To support accurate image regeneration, the original or Standard VAE is available for use with legacy images, as demonstrated below.
 
 <img width="890" height="509" alt="Z-Image Standard" src="https://github.com/user-attachments/assets/c1b05c80-21e7-4f7c-ad0c-8ec2d6737d68" />
+
+## The Greyscale & Sepia VAEs
+
+The Greyscale and Sepia VAE Profiles (shown below) are adaptations of the HighRes UltraFlux VAE, so there is no sacrifice of quality for these options.
+
+<img width="890" height="509" alt="Z-Image Greyscale" src="https://github.com/user-attachments/assets/49a331a3-c55d-430b-9a05-48ed6cf00297" />
+<img width="890" height="509" alt="Z-Image Sepia" src="https://github.com/user-attachments/assets/4b328775-e4a0-4856-b227-874a32c39f80" />
 
 ## Upgrading All-in-One Z-Image Models
 
