@@ -14,7 +14,7 @@ The diffusion denoising process which develops a random noise source into a cohe
 Once the denoising process is over the latent image is transferred to the VAE for final conversion into a high resolution pixel based image.
 
 All presets specify what VAE to use, even if the entry is simply "Default (model)" which indicates that the VAE is built-in to the model. 
-Whether built-in or not, FoooocusPlus enables the user to select an external VAE from the dropdown selector located in the Features section under the VAE Profiles tab. As the finishing stage in the generative process, VAE settings are considered to be a creative control.
+Whether built-in or not, FoooocusPlus enables the user to select an external VAE from the dropdown selector, located in the Features section under the VAE Profiles tab. As the finishing stage in the generative process, VAE settings are considered to be a creative control.
 
 <img width="890" height="509" alt="SD3  Standard" src="https://github.com/user-attachments/assets/f45c2ffd-a17f-43bc-9fa5-3f5221cf3e13" />
 
@@ -28,9 +28,9 @@ In its role of converting the latent image into it pixel form, the VAE has final
 
 ## VAE Softness / Sharpness Slider
 
-Each VAE profile controls the softness or sharpness of the result, but in addition the Softness / Sharpness Slider allow for precise user control, independent of whatever profile is in use. Like the VAE name or profile, the VAE Sharpness settings are preserved in the log and image metadata so that they can be recalled during image regeneration or transformation. The VAE name and sharpness defaults are set in each Preset.
+Each VAE profile controls the softness or sharpness of the result, but in addition the Softness / Sharpness Slider allows for precise user control, independent of whatever profile is in use. Like the VAE name or profile, the VAE Sharpness settings are preserved in the log and image metadata so that they can be recalled during image regeneration or transformation. The VAE name and sharpness defaults are set in each Preset.
 
-The sample images show the results with the Slider at the zero (neutral) position, then at 0.5 to increase image sharpness, and -0.5 to increase image softness. The effect of the slider varies according to the base model in use. The effect with SD3.5 models is more subtle than with SDXL models.
+The sample images show the results with the Slider at the zero (neutral) position, then at 0.5 to increase image sharpness, and -0.5 to increase image softness. The effect of the slider varies according to the base model in use. For example, the effect with SD3.5 models is more subtle than with SDXL models.
 
 <img width="890" height="509" alt="SD3 Sharpness 0 0" src="https://github.com/user-attachments/assets/c3c3db08-9218-4df7-b00c-60e61690d7e0" />
 
