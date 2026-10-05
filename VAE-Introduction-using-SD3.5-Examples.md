@@ -1,4 +1,4 @@
-<img width="890" height="645" alt="Features - VAE Profiles" src="https://github.com/user-attachments/assets/43d623f2-abe0-47ec-bd8f-ecb7bc811148" />
+<img width="890" height="554" alt="Features - VAE Profiles" src="https://github.com/user-attachments/assets/d5d92c38-daef-4a9e-aeb1-2d78bb0f3eb2" />
 
 # The Variational Autoencoder (VAE)
 
