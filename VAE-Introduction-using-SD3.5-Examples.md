@@ -14,7 +14,7 @@ The diffusion denoising process develops a random noise source into a coherent l
 Once the denoising process is over the latent image is transferred to the VAE for final conversion into a high resolution pixel based image.
 
 All presets specify which VAE to use, even if the entry is simply "Default (model)" which indicates that the VAE is built-in to the model. 
-Whether built-in or not, FooocusPlus enables the user to select an external VAE Profile from the dropdown selector, located in the Features section under the VAE Control tab. As the finishing stage in the generative process, VAE settings are considered to be a creative control.
+Whether built-in or not, FooocusPlus enables the user to select an external VAE Profile from the dropdown selector, located in the Features section under the VAE Control tab. As the finishing stage in the generative process, the VAE settings are considered to be creativity focused.
 
 <img width="890" height="509" alt="SD3  Standard" src="https://github.com/user-attachments/assets/f45c2ffd-a17f-43bc-9fa5-3f5221cf3e13" />
 
