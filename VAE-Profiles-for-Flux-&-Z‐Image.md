@@ -15,7 +15,7 @@ To support accurate image regeneration, the original or Standard VAE is availabl
 
 ## Upgrading All-in-One Z-Image Models
 
-FooocusPlus
+In comparison to modular Z-Image models, the performance of All-in-One (AIO) models is sub-optimal. There are several reasons for this but one of the most significant is that the built-in VAE is either overcompressed or already of minimal size. The FooocusPlus AIO presets ensure that the UltraFlux (HighRes) VAE overrides the default VAE included in an AIO model, as shown in the final two images.
 
 <img width="890" height="509" alt="Z-Image AIO Default" src="https://github.com/user-attachments/assets/595ffefe-7749-40ce-acb1-d1638b1a2d3d" />
 
