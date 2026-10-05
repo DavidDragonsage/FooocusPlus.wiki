@@ -5,10 +5,10 @@
 The generative process for diffusion based models consists of three stages:
 
 ### Stage 1
-CLIP text encoders that translate the prompts into references for the generative process.
+CLIP text encoders translate the prompts into references for the generative process.
 
 ### Stage 2
-The diffusion denoising process which develops a random noise source into a coherent latent image using a number of cycles or steps. A tiny VAE Approximator is used to provide provide low resolution previews at the end of each step.
+The diffusion denoising process develops a random noise source into a coherent latent image using a number of cycles or steps. A tiny VAE Approximator is used to provide provide low resolution previews at the end of each step.
 
 ### Stage 3
 Once the denoising process is over the latent image is transferred to the VAE for final conversion into a high resolution pixel based image.
