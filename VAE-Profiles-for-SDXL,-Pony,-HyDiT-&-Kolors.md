@@ -3,7 +3,7 @@
 # The SDXL VAE Collection
 
 SDXL and Pony compatible models, as well as the HyDiT and Kolors alternatives, have a very rich selection of choices for [VAEs](https://github.com/DavidDragonsage/FooocusPlus/wiki/VAE-Control,-with-SD3.5-Examples). This is largely thanks to the work of 
-[Felldude at CivitAI](https://civitai.com/search/models?baseModel=SDXL%201.0&baseModel=Pony&modelType=VAE&sortBy=models_v9&query=felldude). FooocusPlus uses six of his VAE Profiles in addition to the standard FooocusPlus Greyscale and Sepia options.
+[Felldude](https://civitai.com/search/models?baseModel=SDXL%201.0&baseModel=Pony&modelType=VAE&sortBy=models_v9&query=felldude) at CivitAI. FooocusPlus uses six of his VAE Profiles in addition to the standard FooocusPlus Greyscale and Sepia options.
 
 In FooocusPlus, when a preset specifies "Default (model)", this means that the VAE is included in the base model file. SDXL compatible models almost always contain the VAE and that VAE will very likely be sdxl_vae.safetensors. Some confusion exists because sdxl_vae.safetensors has been given several alternate filenames. The header image shows the sdxl_vae.safetensors VAE in use.
 
