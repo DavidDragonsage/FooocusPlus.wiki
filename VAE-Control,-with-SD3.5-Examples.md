@@ -22,7 +22,7 @@ Whether built-in or not, FooocusPlus enables the user to select an external VAE 
 
 In its role of converting the latent image into it pixel form, the VAE has final control over colour, contrast and lighting. It cannot add detail or change the composition, but its influence over the result can be anywhere from a subtle tuneup to something more radical. The image above shows the use of the standard SD3x VAE, but the Greyscale and Sepia images below shows more extreme VAE Profiles. Unlike LoRAs, there is no additional overhead in creating these effects and the output is immune to colour contamination.
 
-For information on the VAE Profiles available for other model groups, please see the articles for [Flux & Z-image](https://github.com/DavidDragonsage/FooocusPlus/wiki/VAE-Profiles-for-Flux-&-Z%E2%80%90Image), [SD1.5](https://github.com/DavidDragonsage/FooocusPlus/wiki/VAE-Profiles-for-SD1.5) and [SDXL, Pony, HyDiT & Kolors](https://github.com/DavidDragonsage/FooocusPlus/wiki/VAE-Profiles-for-SDXL,-Pony,-HyDiT-&-Kolors).
+To explore the VAE Profiles available for other model groups, please see the articles on [Flux & Z-image](https://github.com/DavidDragonsage/FooocusPlus/wiki/VAE-Profiles-for-Flux-&-Z%E2%80%90Image), [SD1.5](https://github.com/DavidDragonsage/FooocusPlus/wiki/VAE-Profiles-for-SD1.5) and [SDXL, Pony, HyDiT & Kolors](https://github.com/DavidDragonsage/FooocusPlus/wiki/VAE-Profiles-for-SDXL,-Pony,-HyDiT-&-Kolors).
 
 <img width="890" height="509" alt="SD3 Greyscale" src="https://github.com/user-attachments/assets/f84fa2f2-b241-40dd-8724-b01036b76c37" />
 
