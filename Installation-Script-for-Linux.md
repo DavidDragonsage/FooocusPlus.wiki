@@ -23,7 +23,7 @@ clear
 echo "======================================================"
 echo
 echo "            FooocusPlus Installer for Linux"
-echo "            Installer Version: 1.3"
+echo "            Installer Version: 1.4"
 echo
 echo "======================================================"
 echo
@@ -33,6 +33,7 @@ source $venv/bin/activate
 pip install -U pip 'setuptools<70' wheel packaging
 pip install pygit2 torchruntime requests cmake
 pip install -r $code/requirements_linux.txt
+pip install -r $code/requirements_versions.txt
 deactivate
 cat <<EOF > $entry
 #!/bin/bash
