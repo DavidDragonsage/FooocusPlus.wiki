@@ -1,6 +1,6 @@
 <img width="890" height="829" alt="Comfy Upscale UI" src="https://github.com/user-attachments/assets/d76ca269-311e-4fd6-a053-e89ee8bd23eb" />
 
-# Upscaling and Upsampling ComfyUI Models
+# Upscaling and Resampling ComfyUI Models
 
 The Comfy Upscale tab is available when the Input Image checkbox (located below the main canvas) is enabled and a Comfy preset is selected. The upscaler operates in two modes:
 
