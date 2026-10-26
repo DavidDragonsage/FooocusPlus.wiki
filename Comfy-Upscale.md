@@ -42,6 +42,14 @@ The creation of phantom subjects can go to an absurd level when the regenerative
 
 <img width="890" height="509" alt="Z-Image Turbo x4 Denoise 0 15" src="https://github.com/user-attachments/assets/6afeefd0-19de-4a88-9243-d3ffebb3689d" />
 
+## "Clarify Only" with x1 Regenerative Upscaling
+
+If the Upscaling Multiplier is set to 1, the image size is not increased. However, the 4x-UltraSharp model still processes the image at four times the size, then the current preset is used to regenerate the image, increasing detail, texturing and lighting effects. In the examples below, created with the HyperFluxFast_4G preset, the first image is the original and the second image shows the regeneration in "Clarify Only" mode at x1 Upscaling with Upscale Variation set to 0.35. Notice how the shoulder of the dress has been repaired, the skin textures are more subtle and the subject lighting is more natural.
+
+<img width="890" height="509" alt="HyperFluxFast_4G Source Image" src="https://github.com/user-attachments/assets/7541b2dd-fff0-4100-8f60-81a2468a6b9e" />
+
+<img width="890" height="509" alt="HyperFluxFast_4G Upscale x1 Denoise 0 35" src="https://github.com/user-attachments/assets/cfdf1f83-acae-4455-bae0-65e715b86934" />
+
 ## Examples of Fast Upscaling
 
 If you do not need to add extra details and texturing, Fast Upscaling may be all that you need. Using the same source image, the images below show the original image again, and then Fast Upscaling at x2 and then at x4. Notice that there is a very slight increase in clarity in the upscaled images due to the action of the 4x-UltraSharp model, prior to the Lanczos resampling.
