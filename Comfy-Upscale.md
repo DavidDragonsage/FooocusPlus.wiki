@@ -54,10 +54,11 @@ If you do not need to add extra details and texturing, Fast Upscaling may be all
 
 ## Stable Diffusion 1.5 (SD1.5) Dreamshaper Upscaling
 
-The final three images are examples of full regenerative upscaling using the SD1.5_DreamShaper Preset. The source image is followed by the results at x2 and lastly at x4 upscaling.
+The final three images are examples of full regenerative upscaling using the SD1.5_DreamShaper Preset. The source image is followed by the results at x2 and lastly at x4 upscaling with Upscale Variation set to 0.15.
 
 <img width="512" height="320" alt="SD1 5 Dreamshaper Source Image" src="https://github.com/user-attachments/assets/f6ad02d4-19ca-4498-a6d6-b6b48224bf92" />
 
 <img width="890" height="556" alt="SD1 5 Dreamshaper x2" src="https://github.com/user-attachments/assets/a8453b17-fd58-49fd-970b-7eba90cec142" />
 
-<img width="890" height="556" alt="SD1 5  Dreamshaper x4" src="https://github.com/user-attachments/assets/c3a178f2-c3e3-4290-bf40-7bfb5038c3c2" />
+<img width="2048" height="1280" alt="SD1 5  Dreamshaper x4 Denoise 0 15" src="https://github.com/user-attachments/assets/319de4df-7bef-48f3-b075-69cc9096d33c" />
+
