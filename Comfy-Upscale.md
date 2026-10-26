@@ -60,5 +60,5 @@ The final three images are examples of full regenerative upscaling using the SD1
 
 <img width="890" height="556" alt="SD1 5 Dreamshaper x2" src="https://github.com/user-attachments/assets/a8453b17-fd58-49fd-970b-7eba90cec142" />
 
-<img width="2048" height="1280" alt="SD1 5  Dreamshaper x4 Denoise 0 15" src="https://github.com/user-attachments/assets/319de4df-7bef-48f3-b075-69cc9096d33c" />
+<img width="890" height="556" alt="SD1 5  Dreamshaper x4 Denoise 0 15" src="https://github.com/user-attachments/assets/47f05f4c-9750-46d0-bceb-1091fa537164" />
 
