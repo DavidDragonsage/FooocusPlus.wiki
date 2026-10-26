@@ -1,4 +1,4 @@
-<img width="890" height="877" alt="Comfy Upscale UI" src="https://github.com/user-attachments/assets/0a1a5bf1-7ac7-4bc0-a909-5dd6f4cf0654" />
+<img width="890" height="934" alt="Comfy Upscale UI" src="https://github.com/user-attachments/assets/b9b506e8-70aa-4450-99fa-9ea41028e395" />
 
 # Upscaling and Resampling ComfyUI Models
 
@@ -12,7 +12,7 @@ By default, Comfy Upscale uses to the current preset to generate an image at the
 
 This regenerative process can easily take 10 to 16 times longer than it took to create the initial image, using the same Comfy model. For this reason, the most practical application of regenerative upscale is with models that already operate extremely quickly, such as the Stable Diffusion 1.5 (SD1.5) group.
 
-Additional details are added as part of the regenerative process, and the degree to which the image is changed is determined by setting the "Adjust the Strength of Upscale Variation" slider. The default slider value is 0.35 and the most useful values are in the range 0.25 and 0.40.
+Additional details are added as part of the regenerative process, and the degree to which the image is changed is determined by setting the "Adjust the Strength of Upscale Variation" slider. The default slider value is 0.25 and the most useful values are in the range 0.25 and 0.40.
 
 Alternatively, the Fast Upscale option takes about 2 seconds for a SD1.5 source, 16 seconds for a Z-Image source at x2 scaling, and 20 seconds at x4. First the 4x-UltraSharp model creates a 4 times larger intermediate image with increased detail. A Lanczos resampling algorithm then scales this image to the chosen size.
 
@@ -24,19 +24,19 @@ As an example, the image above was created with the Z-Image TurboX 8GGUF model u
 
 > "Eurasian goddess, captured in soft, unlit atmospheric lighting, with intricate, realistic skin textures, background field of flowers, sharp focus, 8k resolution"
 
-The image below was created using the Comfy upscaler and the ZI-TurboX_8GGUF Preset, with the Upscaling Multiplier set to x2 (twice the size) and Upscale Variation (Denoising) set to 0.35, the default. Note that due the limitations of the Wiki format, almost images in this article appear at the same size, even after upscaling. However, differences in quality and detail are in most cases readily visible.
-
-<img width="890" height="509" alt="Z-Image Trubo x2 Denoise 0 35" src="https://github.com/user-attachments/assets/84483130-d471-4c7a-a8cd-ab181bd39eb4" />
-
-## The Phantom Background Subject
-
-Notice that there is a phantom subject in the background, and this may be seen as a creative addition to the upscaled image. However, if desired the phantom can be easily suppressed by reducing the Upscale Variation from 0.35 to 0.25, as shown below.
+The image below was created using the Comfy upscaler and the ZI-TurboX_8GGUF Preset, with the Upscaling Multiplier set to x2 (twice the size) and Upscale Variation (Denoising) set to 0.25, the default. Note that due the limitations of the Wiki format, almost images in this article appear at the same size, even after upscaling. However, differences in quality and detail are in most cases readily visible.
 
 <img width="890" height="509" alt="Z-Image Turbo x2 Denoise 0 25" src="https://github.com/user-attachments/assets/59e5a82d-a2e9-415a-9f11-31e49444da1c" />
 
+## Phantom Background Subjects & Creative Effects
+
+An increase in Upscale Variation can introduce more detail and increased creative expression. In the example below the the Variation value was set to 0.35. Notice that there is a phantom subject in the background, and this may be seen as an interesting addition to the upscaled image. But if this is undesirable then lowering Upscale Variation eliminates unwanted details.
+
+<img width="890" height="509" alt="Z-Image Trubo x2 Denoise 0 35" src="https://github.com/user-attachments/assets/84483130-d471-4c7a-a8cd-ab181bd39eb4" />
+
 ## Phantoms Galore with x4 Upscaling
 
-The creation of phantom subjects can go to an absurd level when the regenerative Upscaling Multiplier is set to 4. In the first image below, the Upscale Variation (denoising) value is set to 0.35. But the phantoms can all be dispersed by reducing this value to 0.15, as shown in the second image.
+The creation of phantom subjects can go to an absurd level when the regenerative Upscaling Multiplier is set to 4. For demonstration purposes, the first image below was created with the Upscale Variation (denoising) value set to 0.35. But these phantoms can all be dispersed by reducing this value to 0.15, as shown in the second image.
 
 <img width="890" height="509" alt="Z-Image Turbo x4 Denoise 0 35" src="https://github.com/user-attachments/assets/2425055e-5488-4c24-9ad6-86c7bd6f5d04" />
 
