@@ -52,9 +52,9 @@ If you do not need to add extra details and texturing, Fast Upscaling may be all
 
 <img width="890" height="509" alt="Z-Image Turbo Fast 4x" src="https://github.com/user-attachments/assets/ff4f520d-91b5-437b-becb-bae12662157d" />
 
-## Stable Diffusion (SD1.5) Dreamshaper Upscaling
+## Stable Diffusion 1.5 (SD1.5) Dreamshaper Upscaling
 
-The final three images are examples of full regenerative upscaling using the SD1.5_DreamShaper Preset. The source image is followed by the results at x2 and lastly x4 upscaling.
+The final three images are examples of full regenerative upscaling using the SD1.5_DreamShaper Preset. The source image is followed by the results at x2 and lastly at x4 upscaling.
 
 <img width="512" height="320" alt="SD1 5 Dreamshaper Source Image" src="https://github.com/user-attachments/assets/f6ad02d4-19ca-4498-a6d6-b6b48224bf92" />
 
