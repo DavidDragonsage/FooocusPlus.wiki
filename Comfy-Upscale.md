@@ -10,7 +10,7 @@ The Comfy Upscale tab is available when the Input Image checkbox (located below 
 
 By default, Comfy Upscale uses to the current preset to generate an image at the desired size, as set by the "Adjust Upscaling Multiplier" slider. First the 4x-UltraSharp model is downloaded if necessary, then the UltimateSDUpscale node uses it to create an intermediate image at 4 times (4x) the size of the initial image. This intermediate image is downscaled to the desired image size if needed, then it is cut into several tiles. Each tile will be regenerated using the current preset before being assembled into the final image.
 
-This regenerative process can easily take 10 times longer than it took to create the initial image, using the same Comfy model. For this reason, the most practical application of regenerative upscale is with models that already operate extremely quickly, such as the Stable Diffusion 1.5 (SD1.5) group.
+This regenerative process can easily take 10 to 16 times longer than it took to create the initial image, using the same Comfy model. For this reason, the most practical application of regenerative upscale is with models that already operate extremely quickly, such as the Stable Diffusion 1.5 (SD1.5) group.
 
 Additional details are added as part of the regenerative process, and the degree to which the image is changed is determined by setting the "Adjust the Strength of Upscale Variation" slider. The default slider value is 0.35 and the most useful values are in the range 0.25 and 0.40.
 
@@ -24,12 +24,40 @@ As an example, the image above was created with the Z-Image TurboX 8GGUF model u
 
 > "Eurasian goddess, captured in soft, unlit atmospheric lighting, with intricate, realistic skin textures, background field of flowers, sharp focus, 8k resolution"
 
-The image below was created using the Comfy upscaler and the ZI-TurboX_8GGUF Preset, with the Upscaling Multiplier set to x2 (twice the size) and Upscale Variation (Denoising) set to 0.35, the default.
+The image below was created using the Comfy upscaler and the ZI-TurboX_8GGUF Preset, with the Upscaling Multiplier set to x2 (twice the size) and Upscale Variation (Denoising) set to 0.35, the default. Note that due the limitations of the Wiki format, almost images in this article appear at the same size, even after upscaling. However, differences in quality and detail are in most cases readily visible.
 
 <img width="890" height="509" alt="Z-Image Trubo x2 Denoise 0 35" src="https://github.com/user-attachments/assets/84483130-d471-4c7a-a8cd-ab181bd39eb4" />
 
 ## The Phantom Background Subject
 
-Notice that there is a phantom subject in the background, and this may be seen as a creative addition to the upscaled image. However, the phantom can also be suppressed by reducing the Upscale Variation from 0.35 to 0.25, as shown below.
+Notice that there is a phantom subject in the background, and this may be seen as a creative addition to the upscaled image. However, if desired the phantom can be easily suppressed by reducing the Upscale Variation from 0.35 to 0.25, as shown below.
 
 <img width="890" height="509" alt="Z-Image Turbo x2 Denoise 0 25" src="https://github.com/user-attachments/assets/59e5a82d-a2e9-415a-9f11-31e49444da1c" />
+
+## Phantoms Galore with x4 Upscaling
+
+The creation of phantom subjects can go to an absurd level when the regenerative Upscaling Multiplier is set to 4. In the first image below, the Upscale Variation (denoising) value is set to 0.35. But the phantoms can all be dispersed by reducing this value to 0.15, as shown in the second image.
+
+<img width="890" height="509" alt="Z-Image Turbo x4 Denoise 0 35" src="https://github.com/user-attachments/assets/2425055e-5488-4c24-9ad6-86c7bd6f5d04" />
+
+<img width="890" height="509" alt="Z-Image Turbo x4 Denoise 0 15" src="https://github.com/user-attachments/assets/6afeefd0-19de-4a88-9243-d3ffebb3689d" />
+
+## Examples of Fast Upscaling
+
+If you do not need to add extra details and texturing, Fast Upscaling may be all that you need. Using the same source image, the images below show the original image again, and then Fast Upscaling at x2 and then at x4. Notice that there is a very slight increase in clarity in the upscaled images due to the action of the 4x-UltraSharp model, prior to the Lanczos resampling.
+
+<img width="890" height="509" alt="Z-Image Turbo Source Image" src="https://github.com/user-attachments/assets/b1969419-d6c0-4f7a-b25a-ec601fe240e0" />
+
+<img width="890" height="509" alt="Z-Image Turbo Fast x2" src="https://github.com/user-attachments/assets/faae3d3e-7955-4720-8ce7-e9d0f904492e" />
+
+<img width="890" height="509" alt="Z-Image Turbo Fast 4x" src="https://github.com/user-attachments/assets/ff4f520d-91b5-437b-becb-bae12662157d" />
+
+## Stable Diffusion (SD1.5) Dreamshaper Upscaling
+
+The final three images are examples of full regenerative upscaling using the SD1.5_DreamShaper Preset. The source image is followed by the results at x2 and lastly x4 upscaling.
+
+<img width="512" height="320" alt="SD1 5 Dreamshaper Source Image" src="https://github.com/user-attachments/assets/f6ad02d4-19ca-4498-a6d6-b6b48224bf92" />
+
+<img width="890" height="556" alt="SD1 5 Dreamshaper x2" src="https://github.com/user-attachments/assets/a8453b17-fd58-49fd-970b-7eba90cec142" />
+
+<img width="890" height="556" alt="SD1 5  Dreamshaper x4" src="https://github.com/user-attachments/assets/c3a178f2-c3e3-4290-bf40-7bfb5038c3c2" />
