@@ -44,7 +44,7 @@ The creation of phantom subjects can go to an absurd level when the regenerative
 
 ## "Clarify Only" with x1 Regenerative Upscaling
 
-If the Upscaling Multiplier is set to 1, the image size is not increased. However, the 4x-UltraSharp model still processes the image at four times the size, then the current preset is used to regenerate the image, increasing detail, texturing and lighting effects. In the examples below, created with the HyperFluxFast_4G preset, the first image is the original and the second image shows the regeneration in "Clarify Only" mode at x1 Upscaling with Upscale Variation set to 0.35. Notice how the shoulder of the dress has been repaired, the skin textures are more subtle and the subject lighting is more natural.
+If the Upscaling Multiplier is set to 1, the image size is not increased. However, the 4x-UltraSharp model still processes the image at four times the size, then the current preset is used to regenerate the image, increasing detail, texture and lighting effects. In the examples below, created with the HyperFluxFast_4G preset, the first image is the original and the second image shows the regeneration in "Clarify Only" mode at x1 Upscaling with Upscale Variation set to 0.35. Notice how the shoulder of the dress has been repaired, the skin textures are more subtle and the subject's lighting is more natural.
 
 <img width="890" height="509" alt="HyperFluxFast_4G Source Image" src="https://github.com/user-attachments/assets/7541b2dd-fff0-4100-8f60-81a2468a6b9e" />
 
