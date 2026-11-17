@@ -1,16 +1,8 @@
 <img width="890" height="355" alt="FooocusPlus Preset Selection" src="https://github.com/user-attachments/assets/cb82fb3e-23f7-40df-b2d3-c08268ea597b" />
 
-# The Power of Presets
+# Preset Selection
 
 For mainline Fooocus, presets were one of the central features that made it an easy to use interface. By selecting a preset, the user automatically selected an specific base model, refiner and LoRAs, with all the appropriate setup details that were required to produce beautiful and artistic results. FooocusPlus continues with this helpful innovation. 
-
-All this preset information is stored in text files, as shown below.
-
-![Preset Default - Upper](https://github.com/user-attachments/assets/82e59b87-e891-462d-86e0-991b5ccb23df)
-
-![Preset Default - Lower](https://github.com/user-attachments/assets/f1742cab-2c8b-4fe8-9c3a-042c296a32f5)
-
-## Preset Selection
 
 One disadvantage of the original selection system was that all presets were collected into one dropdown list, which could become awkward and even overwhelming. FooocusPlus replaces this system with a Preset Bar located above the main canvas and a pair of preset dropdowns - one for Preset Categories and one for specific Presets.
 
@@ -27,3 +19,11 @@ The Preset Bar at the top of the main FooocusPlus window gives instant access to
 If you would prefer not to use the Preset Bar it can be removed using the Preset Bar checkbox located under the main canvas, or by setting the "enable_preset_bar" option to false in UserDir\config.txt.
 
 ![Preset Menu Bar](https://github.com/user-attachments/assets/b0d3f512-dbfb-42f4-adad-1a20b67c8215)
+
+## Tech. Note: Presets are Text Files
+
+All this preset information is stored in text files, as shown below.
+
+![Preset Default - Upper](https://github.com/user-attachments/assets/82e59b87-e891-462d-86e0-991b5ccb23df)
+
+![Preset Default - Lower](https://github.com/user-attachments/assets/f1742cab-2c8b-4fe8-9c3a-042c296a32f5)
