@@ -2,7 +2,7 @@
 
 # Preset Selection
 
-For mainline Fooocus, presets were one of the central features that made it an easy to use interface. By selecting a preset, the user automatically selected an specific base model, refiner and LoRAs, with all the appropriate setup details that were required to produce beautiful and artistic results. FooocusPlus continues with this helpful innovation. 
+For original Fooocus, presets were one of the central features that made it an easy to use interface. By selecting a preset, the user automatically selected an specific base model, refiner and LoRAs, with all the appropriate setup details that were required to produce beautiful and artistic results. FooocusPlus continues with this helpful innovation. 
 
 One disadvantage of the original selection system was that all presets were collected into one dropdown list, which could become awkward and even overwhelming. FooocusPlus replaces this system with a Preset Bar located above the main canvas and a pair of preset dropdowns - one for Preset Categories and one for specific Presets.
 
