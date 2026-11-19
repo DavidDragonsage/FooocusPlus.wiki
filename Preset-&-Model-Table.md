@@ -46,6 +46,16 @@ A glance at the Models tab shows the base model assigned to a specific preset, b
 | | LowVRAM      | | 4GB_SDXL        | | LowVRAM/sdxl4GB2GBImprovedFP8_fp8FullCheckpoint.safetensors   | |
 | | LowVRAM      | | IllustriousV4   | | LowVRAM/cineroIllustriousV4_fp8.safetensors                   | |
 | | LowVRAM      | | VegaRT          | | LowVRAM/segmind-vega.safetensors                              | |
+| | LowVRAM_Plus | | Flux1D_4GGUF    | | FluxDev/flux1-dev-Q4_K_S.gguf                                 | |
+| | LowVRAM_Plus | | Flux1DFast_4G   | | FluxDev/flux1-dev-Q4_K_S.gguf                                 | |
+| | LowVRAM_Plus | | Flux1Krea_4GGUF | | FluxKrea/flux1-krea-dev-Q4_K_M.gguf                           | |
+| | LowVRAM_Plus | | Flux1KreaFast_4G| | FluxKrea/flux1-krea-dev-Q4_K_M.gguf                           | |
+| | LowVRAM_Plus | | Flux1S_4GGUF    | | FluxSchnell/flux1-schnell-Q4_K_S.gguf                         | |
+| | LowVRAM_Plus | | HyperFlux1S4    | | FluxSchnell/hyperfluxSchnell_q4KS.gguf                        | |
+| | LowVRAM_Plus | | HyperFlux4      | | FluxDev/hyperfluxDiversity_q4KS.gguf                          | |
+| | LowVRAM_Plus | | HyperFluxFast   | | FluxDev/hyperfluxDiversity_q4KS.gguf                          | |
+| | LowVRAM_Plus | | Krea2-Base_4G   | | Krea2/krea2_raw-Q4_K_M.gguf                                   | |
+| | LowVRAM_Plus | | Krea2-Turbo_4G  | | Krea2/krea2_turbo-Q4_K_M.gguf                                 | |
 | | Pony         | | Pony            | | Pony/ponyDiffusionV6XL.safetensors                            | |
 | | Pony         | | PonyFaeTality   | | Pony/ponyFaetality_v11.safetensors                            | |
 | | Realistic    | | Juggernaut8     | | juggernautXL_v8Rundiffusion.safetensors                       | |
