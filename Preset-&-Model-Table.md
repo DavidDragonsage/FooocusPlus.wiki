@@ -56,6 +56,11 @@ A glance at the Models tab shows the base model assigned to a specific preset, b
 | | LowVRAM_Plus | | HyperFluxFast   | | FluxDev/hyperfluxDiversity_q4KS.gguf                          | |
 | | LowVRAM_Plus | | Krea2-Base_4G   | | Krea2/krea2_raw-Q4_K_M.gguf                                   | |
 | | LowVRAM_Plus | | Krea2-Turbo_4G  | | Krea2/krea2_turbo-Q4_K_M.gguf                                 | |
+| | LowVRAM_Plus | | ZI-Base_4GGUF   | | Z-Image/z_image-Q4_K_M.gguf                                   | |
+| | LowVRAM_Plus | | ZI-BaseX_4GGUF  | | Z-Image/z_image-Q4_K_M.gguf                                   | |
+| | LowVRAM_Plus | | ZI-Turbo_4GGUF  | | Z-Image/z_image_turbo-Q4_K_M.gguf                             | |
+| | LowVRAM_Plus | | ZI-TurboX_4GGUF | | Z-Image/z_image_turbo-Q4_K_M.gguf                             | |
+| | Pony         | | FinalCut_JOY    | | Pony/finalcutPony_hybridJOY.safetensors                       | |
 | | Pony         | | Pony            | | Pony/ponyDiffusionV6XL.safetensors                            | |
 | | Pony         | | PonyFaeTality   | | Pony/ponyFaetality_v11.safetensors                            | |
 | | Realistic    | | Juggernaut8     | | juggernautXL_v8Rundiffusion.safetensors                       | |
@@ -70,6 +75,7 @@ A glance at the Models tab shows the base model assigned to a specific preset, b
 | |              | |                 | | REFINER: juggernautXL_v9Rundiffusionphoto2.safetensors        | |
 | | Refiner      | | SDXL            | | sd_xl_base_1.0_0.9vae.safetensors                             | |
 | |              | |                 | | REFINER: sd_xl_base_1.0_0.9vae.safetensors                    | |
+| | SD1.5        | | SD1.5_DreamShaper | | SD1.5/SD1.5/dreamshaper_8.safetensors                       | |
 | | SD1.5        | | SD1.5_RealVis   | | SD1.5/realisticVisionV60B1_v51VAE.safetensors                 | |
 
 The final image displays an output from the HyperFlux1S5 preset selected in the example above, with the addition of the High Fashion and Rossetti Science Fictions styles and the FluxDFaeTasticDetails LoRA.
