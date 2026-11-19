@@ -8,6 +8,10 @@ The primary method of enabling "SDXL in Comfy Mode" is to select the Advanced ch
 
 Perhaps more importantly, "SDXL in Comfy Mode" give SDXL and Pony presets access to the Comfy Input Image functions, extending the options for image manipulation.
 
+If you prefer to always start FooocusPlus in Comfy SDXL mode, edit UserDir/config.txt to either edit or add this line:
+
+`"default_comfy_sdxl_checkbox": true`
+
 <img width="890" height="509" alt="Elsewhere in Fooocus" src="https://github.com/user-attachments/assets/71d594c0-969a-4fb8-9e2a-f421a294e799" />
 
 <img width="890" height="509" alt="Elsewhere in Comfy" src="https://github.com/user-attachments/assets/77932798-be9c-4d49-9e34-59185e5f4f5a" />
