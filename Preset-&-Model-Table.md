@@ -8,30 +8,30 @@ A glance at the Models tab shows the base model assigned to a specific preset, b
 
 ## Categories, Presets and Models
 
-| |Category      | |Preset           | | Base Model                                                    | |
-|-|--------------|-|-----------------|-|---------------------------------------------------------------|-|
-| | Alternative	 | | HyDit           | | Alternative/hunyuan_dit_1.2.safetensors                       | |
-| | Alternative	 | | Kolors          | | Alternative/kolors_unet_fp16.safetensors                      | |
-| | Alternative	 | | KolorsFast      | | Alternative/kolors_unet_fp16.safetensors                      | |
-| | Alternative	 | | Playground      | | Alternative/playground-v2.5-1024px-aesthetic.fp16.safetensors | |
-| | Fantasy      | | Faetastic       | | SDXLFaetastic_v24.safetensors                                 | |
-| | Fantasy      | | Magick          | | magickXL_v10.safetensors                                      | |
-| | Fantasy      | | OpenDalle       | | OpenDalleV1.1.safetensors                                     | |
-| | Favorite     | | Default         | | elsewhereXL_v10.safetensors                                   | |
-| | Flux1Dev     | | Flux1D_5GGUF    | | FluxDev/flux1-dev-Q5_K_S.gguf                                 | |
-| | Flux1Dev     | | Flux1D_8GGUF    | | FluxDev/flux1-dev-Q8_0.gguf                                   | |
-| | Flux1Dev     | | Flux1D_FP8      | | FluxDev/flux1-dev-bnb-nf4-v2.safetensors                      | |
-| | Flux1Dev     | | Flux1DFast      | | FluxDev/flux1-dev-Q8_0.gguf                                   | |
-| | Flux1Dev     | | Flux1Diverse    | | FluxDev/daiversityFluxDiverse_v10Fp8Checkpoint.safetensors    | |
-| | Flux1Krea    | | Flux1Krea_5GGUF | | FluxKrea/flux1-krea-dev-Q5_K_M.gguf                           | |
-| | Flux1Krea    | | Flux1Krea_8GGUF | | FluxKrea/flux1-krea-dev-Q8_0.gguf                             | |
-| | Flux1Krea    | | Flux1Krea_FP8   | | FluxKrea/flux1KreaDevFP8_fp8E4m3fn.safetensors                | |
-| | Flux1Krea    | | Flux1KreaFast   | | FluxKrea/flux1-krea-dev-Q8_0.gguf                             | |
-| | Flux1Schnell | | Flux1S_8GGUF    | | FluxSchnell/flux1-schnell-Q8_0.gguf                           | |
-| | Flux1Schnell | | Flux1S_FP8      | | FluxSchnell/flux1-schnell-fp8.safetensors                           | |
-| | Flux1Schnell | | HyperFlux1S5    | | FluxSchnell/hyperfluxSchnell_q5KS.gguf                        | |
-| | Flux1Schnell | | HyperFlux1S8    | | FluxSchnell/hyperfluxSchnell_q80.gguf                         | |
-| | General      | | Cheyenne18      | | CHEYENNE_v18.safetensors                                      | |
+| |Category      | |Preset             | | Base Model                                                    | |
+|-|--------------|-|-------------------|-|---------------------------------------------------------------|-|
+| | Alternative	 | | HyDit             | | Alternative/hunyuan_dit_1.2.safetensors                       | |
+| | Alternative	 | | Kolors            | | Alternative/kolors_unet_fp16.safetensors                      | |
+| | Alternative	 | | KolorsFast        | | Alternative/kolors_unet_fp16.safetensors                      | |
+| | Alternative	 | | Playground        | | Alternative/playground-v2.5-1024px-aesthetic.fp16.safetensors | |
+| | Fantasy      | | Faetastic         | | SDXLFaetastic_v24.safetensors                                 | |
+| | Fantasy      | | Magick            | | magickXL_v10.safetensors                                      | |
+| | Fantasy      | | OpenDalle         | | OpenDalleV1.1.safetensors                                     | |
+| | Favorite     | | Default           | | elsewhereXL_v10.safetensors                                   | |
+| | Flux1Dev     | | Flux1D_5GGUF      | | FluxDev/flux1-dev-Q5_K_S.gguf                                 | |
+| | Flux1Dev     | | Flux1D_8GGUF      | | FluxDev/flux1-dev-Q8_0.gguf                                   | |
+| | Flux1Dev     | | Flux1D_FP8        | | FluxDev/flux1-dev-bnb-nf4-v2.safetensors                      | |
+| | Flux1Dev     | | Flux1DFast        | | FluxDev/flux1-dev-Q8_0.gguf                                   | |
+| | Flux1Dev     | | Flux1Diverse      | | FluxDev/daiversityFluxDiverse_v10Fp8Checkpoint.safetensors    | |
+| | Flux1Krea    | | Flux1Krea_5GGUF   | | FluxKrea/flux1-krea-dev-Q5_K_M.gguf                           | |
+| | Flux1Krea    | | Flux1Krea_8GGUF   | | FluxKrea/flux1-krea-dev-Q8_0.gguf                             | |
+| | Flux1Krea    | | Flux1Krea_FP8     | | FluxKrea/flux1KreaDevFP8_fp8E4m3fn.safetensors                | |
+| | Flux1Krea    | | Flux1KreaFast     | | FluxKrea/flux1-krea-dev-Q8_0.gguf                             | |
+| | Flux1Schnell | | Flux1S_8GGUF      | | FluxSchnell/flux1-schnell-Q8_0.gguf                           | |
+| | Flux1Schnell | | Flux1S_FP8        | | FluxSchnell/flux1-schnell-fp8.safetensors                     | |
+| | Flux1Schnell | | HyperFlux1S5      | | FluxSchnell/hyperfluxSchnell_q5KS.gguf                        | |
+| | Flux1Schnell | | HyperFlux1S8      | | FluxSchnell/hyperfluxSchnell_q80.gguf                         | |
+| | General      | | Cheyenne18        | | CHEYENNE_v18.safetensors                                      | |
 | | General      | | Elsewhere         | | elsewhereXL_v10.safetensors                                   | |
 | | General      | | JuggernautXI      | | juggernautXL_juggXIByRundiffusion.safetensors                 | |
 | | General      | | TileJuggXI        | | juggernautXL_juggXIByRundiffusion.safetensors                 | |
@@ -75,8 +75,16 @@ A glance at the Models tab shows the base model assigned to a specific preset, b
 | |              | |                   | | REFINER: juggernautXL_v9Rundiffusionphoto2.safetensors        | |
 | | Refiner      | | SDXL              | | sd_xl_base_1.0_0.9vae.safetensors                             | |
 | |              | |                   | | REFINER: sd_xl_base_1.0_0.9vae.safetensors                    | |
-| | SD1.5        | | SD1.5_DreamShaper | | SD1.5/SD1.5/dreamshaper_8.safetensors                       | |
+| | SD1.5        | | SD1.5_DreamShaper | | SD1.5/SD1.5/dreamshaper_8.safetensors                         | |
 | | SD1.5        | | SD1.5_RealVis     | | SD1.5/realisticVisionV60B1_v51VAE.safetensors                 | |
+| | SD3x         | | SD3.5Large        | | SD3x/sd3.5_large_fp8_scaled.safetensors                       | |
+| | SD3x         | | SD3.5LgTurbo5     | | SD3x/sd3.5_large_turbo-q5_0.gguf                              | |
+| | SD3x         | | SD3.5LgTurbo8     | | SD3x/sd3.5_large_turbo-q8_0.gguf                              | |
+| | SD3x         | | SD3.5Medium       | | SD3x/sd3.5_medium_incl_clips_t5xxlfp8scaled.safetensors       | |
+| | SDXL_GGUF    | | 2GB_AniPencil_8G  | | SDXL_GGUF/AnimaPencil_FP_Q8_0.gguf                            | |
+| | SDXL_GGUF    | | 2GB_Cheyenne_8G   | | SDXL_GGUF/Cheyenne18_FP_Q8_0.gguf                             | |
+| | SDXL_GGUF    | | 2GB_CheynAlt_8G   | | SDXL_GGUF/CheyenneAlt_FP_Q8_0.gguf                            | |
+| | SDXL_GGUF    | | 2GB_CheynAlt_8G   | | SDXL_GGUF/CheyenneAlt_FP_Q8_0.gguf                            | |
 
 The final image displays an output from the HyperFlux1S5 preset selected in the example above, with the addition of the High Fashion and Rossetti Science Fictions styles and the FluxDFaeTasticDetails LoRA.
 
