@@ -11,18 +11,24 @@ A glance at the Models tab shows the base model assigned to a specific preset, b
 | |Category      | |Preset           | | Base Model                                                    | |
 |-|--------------|-|-----------------|-|---------------------------------------------------------------|-|
 | | Alternative	 | | HyDit           | | Alternative/hunyuan_dit_1.2.safetensors                       | |
+| | Alternative	 | | Kolors          | | Alternative/kolors_unet_fp16.safetensors                      | |
+| | Alternative	 | | KolorsFast      | | Alternative/kolors_unet_fp16.safetensors                      | |
 | | Alternative	 | | Playground      | | Alternative/playground-v2.5-1024px-aesthetic.fp16.safetensors | |
 | | Fantasy      | | Faetastic       | | SDXLFaetastic_v24.safetensors                                 | |
 | | Fantasy      | | Magick          | | magickXL_v10.safetensors                                      | |
+| | Fantasy      | | OpenDalle       | | OpenDalleV1.1.safetensors                                     | |
 | | Favorite     | | Default         | | elsewhereXL_v10.safetensors                                   | |
-| | Flux1Dev     | | Flux1D          | | FluxDev/flux1-dev-bnb-nf4-v2.safetensors                      | |
 | | Flux1Dev     | | Flux1D_5GGUF    | | FluxDev/flux1-dev-Q5_K_S.gguf                                 | |
 | | Flux1Dev     | | Flux1D_8GGUF    | | FluxDev/flux1-dev-Q8_0.gguf                                   | |
-| | Flux1Krea    | | Flux1Krea_5GGUF | | FluxKrea/flux1-krea-dev-Q5_1.gguf                             | |
+| | Flux1Dev     | | Flux1D_FP8      | | FluxDev/flux1-dev-bnb-nf4-v2.safetensors                      | |
+| | Flux1Dev     | | Flux1DFast      | | FluxDev/flux1-dev-Q8_0.gguf                                   | |
+| | Flux1Dev     | | Flux1Diverse    | | FluxDev/daiversityFluxDiverse_v10Fp8Checkpoint.safetensors    | |
+| | Flux1Krea    | | Flux1Krea_5GGUF | | FluxKrea/flux1-krea-dev-Q5_K_M.gguf                           | |
 | | Flux1Krea    | | Flux1Krea_8GGUF | | FluxKrea/flux1-krea-dev-Q8_0.gguf                             | |
 | | Flux1Krea    | | Flux1Krea_FP8   | | FluxKrea/flux1KreaDevFP8_fp8E4m3fn.safetensors                | |
-| | Flux1Schnell | | Flux1S          | | FluxSchnell/flux1-schnell-bnb-nf4.safetensors                 | |
-| | Flux1Schnell | | Flux1S_GGUF     | | FluxSchnell/flux1-schnell-Q8_0.gguf                           | |
+| | Flux1Krea    | | Flux1KreaFast   | | FluxKrea/flux1-krea-dev-Q8_0.gguf                             | |
+| | Flux1Schnell | | Flux1S_8GGUF    | | FluxSchnell/flux1-schnell-Q8_0.gguf                           | |
+| | Flux1Schnell | | Flux1S_FP8      | | FluxSchnell/flux1-schnell-fp8.safetensors                           | |
 | | Flux1Schnell | | HyperFlux1S5    | | FluxSchnell/hyperfluxSchnell_q5KS.gguf                        | |
 | | Flux1Schnell | | HyperFlux1S8    | | FluxSchnell/hyperfluxSchnell_q80.gguf                         | |
 | | General      | | Cheyenne18      | | CHEYENNE_v18.safetensors                                      | |
@@ -32,12 +38,14 @@ A glance at the Models tab shows the base model assigned to a specific preset, b
 | | HyperFlux1D  | | HyperFlux5      | | FluxDev/hyperfluxDiversity_q5KS.gguf                          | |
 | | HyperFlux1D  | | HyperFlux8      | | FluxDev/hyperfluxDiversity_q80.gguf                           | |
 | | HyperFlux1D  | | HyperFlux16     | | FluxDev/flux-hyp16-Q8_0.gguf                                  | |
+| | HyperFlux1D  | | HyperFluxFast   | | FluxDev/hyperfluxDiversity_q80.gguf                           | |
 | | Illustrative | | AnimaPencil     | | animaPencilXL_v500.safetensors                                | |
 | | Illustrative | | CheyenneAlt     | | CHEYENNE_ch01ALTCleanLineart.safetensors                      | |
 | | LowVRAM      | | 4GB_Default     | | LowVRAM/segmind-vega.safetensors                              | |
 | | LowVRAM      | | 4GB_Pony        | | LowVRAM/4gbPONY4STEP2GB_fp8FullCheckpoint.safetensors         | |
 | | LowVRAM      | | 4GB_SDXL        | | LowVRAM/sdxl4GB2GBImprovedFP8_fp8FullCheckpoint.safetensors   | |
-| | LowVRAM      | | VegaRT          | | LowVRAM/sdxl4GB2GBImprovedFP8_fp8FullCheckpoint.safetensors   | |
+| | LowVRAM      | | IllustriousV4   | | LowVRAM/cineroIllustriousV4_fp8.safetensors                   | |
+| | LowVRAM      | | VegaRT          | | LowVRAM/segmind-vega.safetensors                              | |
 | | Pony         | | Pony            | | Pony/ponyDiffusionV6XL.safetensors                            | |
 | | Pony         | | PonyFaeTality   | | Pony/ponyFaetality_v11.safetensors                            | |
 | | Realistic    | | Juggernaut8     | | juggernautXL_v8Rundiffusion.safetensors                       | |
