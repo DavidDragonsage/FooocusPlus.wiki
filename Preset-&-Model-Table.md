@@ -84,7 +84,28 @@ A glance at the Models tab shows the base model assigned to a specific preset, b
 | | SDXL_GGUF    | | 2GB_AniPencil_8G  | | SDXL_GGUF/AnimaPencil_FP_Q8_0.gguf                            | |
 | | SDXL_GGUF    | | 2GB_Cheyenne_8G   | | SDXL_GGUF/Cheyenne18_FP_Q8_0.gguf                             | |
 | | SDXL_GGUF    | | 2GB_CheynAlt_8G   | | SDXL_GGUF/CheyenneAlt_FP_Q8_0.gguf                            | |
-| | SDXL_GGUF    | | 2GB_CheynAlt_8G   | | SDXL_GGUF/CheyenneAlt_FP_Q8_0.gguf                            | |
+| | SDXL_GGUF    | | 2GB_Elsewhere_8G  | | SDXL_GGUF/elsewhereXL_FP_Q8_0.gguf                            | |
+| | SDXL_GGUF    | | 2GB_Jugg8_8G      | | SDXL_GGUF/Juggernaut8_FP_Q8_0.gguf                            | |
+| | SDXL_GGUF    | | 2GB_Jugg9_8G      | | SDXL_GGUF/Juggernaut9_FP_Q8_0.gguf                            | |
+| | SDXL_GGUF    | | 2GB_Magick_8G     | | SDXL_GGUF/magickXL_FP_Q8_0.gguf                               | |
+| | SDXL_GGUF    | | 2GB_Pony_8G       | | SDXL_GGUF/ponyDiffusionV6XL_FP_Q8_0.gguf                      | |
+| | SDXL_GGUF    | | 2GB_Pony_Turbo_8G | | SDXL_GGUF/4STEP_PONY-FP32-Q8_0.gguf                           | |
+| | SDXL_GGUF    | | 2GB_RealVisXL_8G  | | SDXL_GGUF/RealVisXL_FP_Q8_0.gguf                              | |
+| | SDXL_GGUF    | | 2GB_SDXL_8G       | | SDXL_GGUF/sdxl4GB2GBImprovedFP8_ggufFP32Q8.gguf               | |
+| | SDXL_GGUF    | | 2GB_SDXL_Turbo_8G | | SDXL_GGUF/sdxl4GB2GBImprovedFP8_4stepFP32GGUFQ8.gguf          | |
+| | Z-Image Base | | ZI-Base           | | Z-Image/z-img_fp8-e4m3fn.safetensors                          | |
+| | Z-Image Base | | ZI-Base_5GGUF     | | Z-Image/z_image-Q5_K_M.gguf                                   | |
+| | Z-Image Base | | ZI-Base_8GGUF     | | Z-Image/z_image-Q8_0.gguf                                     | |
+| | Z-Image Base | | ZI-BaseX          | | Z-Image/z-img_fp8-e4m3fn.safetensors                          | |
+| | Z-Image Base | | ZI-BaseX_8GGUF    | | Z-Image/z_image-Q8_0.gguf                                     | |
+| | Z-Image Turbo| | ZI-Turbo          | | Z-Image/z-image-turbo-fp8-e4m3fn.safetensors                  | |
+| | Z-Image Turbo| | ZI-Turbo_5GGUF    | | Z-Image/z_image_turbo-Q5_K_M.gguf                             | |
+| | Z-Image Turbo| | ZI-Turbo_8GGUF    | | Z-Image/z_image_turbo-Q8_0.gguf                               | |
+| | Z-Image Turbo| | ZI-Turbo_AIO      | | Z-Image/z-image-turbo-fp8-aio.safetensors                     | |
+| | Z-Image Turbo| | ZI-TurboX         | | Z-Image/z-image-turbo-fp8-e4m3fn.safetensors                  | |
+| | Z-Image Turbo| | ZI-TurboX_5GGUF   | | Z-Image/z_image_turbo-Q5_K_M.gguf                             | |
+| | Z-Image Turbo| | ZI-TurboX_8GGUF   | | Z-Image/z_image_turbo-Q8_0.gguf                               | |
+| | Z-Image Turbo| | ZI-TurboX_AIO     | | Z-Image/z-image-turbo-fp8-aio.safetensors                     | |
 
 The final image displays an output from the HyperFlux1S5 preset selected in the example above, with the addition of the High Fashion and Rossetti Science Fictions styles and the FluxDFaeTasticDetails LoRA.
 
