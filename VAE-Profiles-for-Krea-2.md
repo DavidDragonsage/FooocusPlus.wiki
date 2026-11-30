@@ -2,7 +2,7 @@
 
 # Krea 2 Optimal VAEs
 
-Compared to other popular large models such as Flux, SD3.5 and Z-Image, Krea 2 typically produces somewhat darkened images. All FooocusPlus Krea 2 presets default to Felldude's hdrVAEAnimaKrea2QWEN_bf16.safetensors VAE to sharpen the image, but in addition a Luminance adjustment is automatically applied to lift the shadows and midtones without clipping the highlights. An example of an optimized image (using the Krea2-Turbo_5G preset) is attached as the header, and for reference the image as it would be without luminance correction is shown below.
+Compared to other popular large models such as Flux, SD3.5 and Z-Image, Krea 2 typically produces somewhat darkened images. All FooocusPlus Krea 2 presets default to Felldude's hdrVAEAnimaKrea2QWEN_bf16.safetensors VAE to sharpen the image, but in addition a Luminance adjustment of +0.20 is automatically applied to lift the shadows and midtones without clipping the highlights. An example of an optimized image (using the Krea2-Turbo_5G preset) is attached as the header, and for reference the image as it would be without luminance correction is shown below.
 
 <img width="890" height="509" alt="Krea 2 HighRes" src="https://github.com/user-attachments/assets/bcefe726-77e4-4618-95ab-e33ffae56ede" />
 
