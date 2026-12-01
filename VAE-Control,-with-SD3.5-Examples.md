@@ -1,4 +1,4 @@
-<img width="890" height="554" alt="Features - VAE Profiles" src="https://github.com/user-attachments/assets/d5d92c38-daef-4a9e-aeb1-2d78bb0f3eb2" />
+<img width="890" height="767" alt="Features - VAE Profiles" src="https://github.com/user-attachments/assets/9d0b83b2-aefc-48ff-a05a-64e362301ace" />
 
 # The Variational Autoencoder (VAE)
 
@@ -39,3 +39,7 @@ The sample images show the results with the Slider at the zero (neutral) positio
 <img width="890" height="509" alt="SD3 Sharpness 0 5" src="https://github.com/user-attachments/assets/d2969747-9da3-4522-81d3-db47bbf09f97" />
 
 <img width="890" height="509" alt="SD3 Sharpness -0 5" src="https://github.com/user-attachments/assets/ab2e0ae9-df97-4abb-b769-7c451784636d" />
+
+## Luminance
+
+
