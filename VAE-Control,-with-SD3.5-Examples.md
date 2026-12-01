@@ -47,3 +47,18 @@ The Luminance control adjusts midtones, leaving the darkest and lightest areas o
 ### Technical Note on Luminance
 
 Luminance actually adjusts the gamma value of the image. A slider value of 0 represents an effective gamma of 1. At -1.0 the effective gamma is 0.33 and at +1.0 the gamma is 3.0. The slider uses an exponential curve to maintain consistent sensitivity across its entire range. 
+
+### Luminance Examples
+
+In the examples below, the test image is shown in Luminance values ranging from -0.5 to +0.5. In this particular case, I prefer the +0.5 setting because it reduces the subject's overly red complexion (as if she has applied to much rouge) bringing her skin to a more natural colour while preserving the rich pinks of the flowers and the dramatic blacks between the leaves.
+
+<img width="890" height="509" alt="SD3 Luminance -0 5" src="https://github.com/user-attachments/assets/408b278e-c614-4d35-b983-f7dcdfdd3701" />
+
+<img width="890" height="509" alt="SD3 Luminance -0 25" src="https://github.com/user-attachments/assets/9506b729-7303-4309-8c52-ad0aafd55240" />
+
+<img width="890" height="509" alt="SD3 Luminance 0 0" src="https://github.com/user-attachments/assets/4ad3bb87-db4c-4d1e-925f-11b7749b01ca" />
+
+<img width="890" height="509" alt="SD3 Luminance 0 25" src="https://github.com/user-attachments/assets/06851cd8-f8da-4dae-aeca-524455a23ba7" />
+
+<img width="890" height="509" alt="SD3 Luminance 0 5" src="https://github.com/user-attachments/assets/a279d29e-e0e5-4c00-9cee-ce671a88fae8" />
+
