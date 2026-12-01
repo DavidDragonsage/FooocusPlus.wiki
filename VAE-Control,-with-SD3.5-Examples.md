@@ -42,4 +42,8 @@ The sample images show the results with the Slider at the zero (neutral) positio
 
 ## Luminance
 
+The Luminance control adjusts midtones, leaving the darkest and lightest areas of the image untouched. This contrasts with the Image Editor's Brightness control which adjusts all tonal levels simultaneously. Similar to the VAE Sharpness setting, the Luminance value is saved to the log and image metadata, allowing an accurate reproduction using the image regeneration of transformation. The default Luminance is also set in each Preset.
 
+### Technical Note on Luminance
+
+Luminance actually adjusts the gamma value of the image. A slider value of 0 represents an effective gamma of 1. At -1.0 the effective gamma is 0.33 and at +1.0 the gamma is 3.0. The slider uses an exponential curve to maintain consistent sensitivity across its entire range. 
