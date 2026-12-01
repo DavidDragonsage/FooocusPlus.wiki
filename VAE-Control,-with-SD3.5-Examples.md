@@ -42,7 +42,7 @@ The sample images show the results with the Slider at the zero (neutral) positio
 
 ## Luminance
 
-The Luminance control adjusts midtones, leaving the darkest and lightest areas of the image untouched. This contrasts with the Image Editor's Brightness control which adjusts all tonal levels simultaneously. Similar to the VAE Sharpness setting, the Luminance value is saved to the log and image metadata, allowing an accurate reproduction using the image regeneration of transformation. The default Luminance is also set in each Preset.
+The Luminance control adjusts midtones, leaving the darkest and lightest areas of the image untouched. This contrasts with the Image Editor's Brightness control which adjusts all tonal levels simultaneously. Similar to the VAE Sharpness setting, the Luminance value is saved to the log and image metadata, allowing for an accurate reproduction using image regeneration or transformation. A default Luminance is also set in each Preset.
 
 ### Technical Note on Luminance
 
@@ -50,7 +50,7 @@ Luminance actually adjusts the gamma value of the image. A slider value of 0 rep
 
 ### Luminance Examples
 
-In the examples below, the test image is shown in Luminance values ranging from -0.5 to +0.5. In this particular case, I prefer the +0.5 setting because it reduces the subject's overly red complexion (as if she has applied to much rouge) bringing her skin to a more natural colour while preserving the rich pinks of the flowers and the dramatic blacks between the leaves.
+In the examples below, the test image is shown in Luminance values ranging from -0.5 to +0.5. In this particular case, I prefer the +0.5 setting because it reduces the subject's overly red complexion (as if she had applied to much rouge) bringing her skin to a more natural colour while preserving the rich pinks of the flowers and the dramatic blacks between the leaves.
 
 <img width="890" height="509" alt="SD3 Luminance -0 5" src="https://github.com/user-attachments/assets/408b278e-c614-4d35-b983-f7dcdfdd3701" />
 
