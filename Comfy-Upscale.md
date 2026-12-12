@@ -64,6 +64,8 @@ If you do not need to add extra details and texturing, Fast Upscaling may be all
 
 The final three images are examples of full regenerative upscaling using the SD1.5_DreamShaper Preset. The source image is followed by the results at x2 and lastly at x4 upscaling with Upscale Variation set to 0.15.
 
+SD1.5 defaults to the Auto-Upscale mode. This default is set by the "default_sd1_5_upscale" parameter in config.txt.
+
 <img width="512" height="320" alt="SD1 5 Dreamshaper Source Image" src="https://github.com/user-attachments/assets/f6ad02d4-19ca-4498-a6d6-b6b48224bf92" />
 
 <img width="890" height="556" alt="SD1 5 Dreamshaper x2" src="https://github.com/user-attachments/assets/a8453b17-fd58-49fd-970b-7eba90cec142" />
