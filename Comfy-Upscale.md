@@ -10,7 +10,7 @@ The Comfy Upscale tab is available when the Input Image checkbox (located below 
 
 By default, Comfy Upscale uses to the current preset to generate an image at the desired size, as set by the "Adjust Upscaling Multiplier" slider. First the 4x-UltraSharp model is downloaded if necessary, then the UltimateSDUpscale node uses it to create an intermediate image at 4 times (4x) the size of the initial image. This intermediate image is downscaled to the desired image size if needed, then it is cut into several tiles. Each tile will be regenerated using the current preset before being assembled into the final image.
 
-This regenerative process can easily take 10 to 16 times longer than it took to create the initial image, using the same Comfy model. For this reason, the most practical application of regenerative upscale is with models that already operate extremely quickly, such as the Stable Diffusion 1.5 (SD1.5) group.
+This regenerative process can easily take 10 to 16 times longer than it took to create the initial image, using the same Comfy model. For this reason, the most practical application of regenerative upscale is with models that already operate extremely quickly, such as the Stable Diffusion 1.5 (SD1.5) group. The upscaling of [SDXL compatible models in Comfy Mode](https://github.com/DavidDragonsage/FooocusPlus/wiki/SDXL-in-Comfy-Mode) is also quite useful.
 
 Additional details are added as part of the regenerative process, and the degree to which the image is changed is determined by setting the "Adjust the Strength of Upscale Variation" slider. The default slider value is 0.25 and the most useful values are in the range 0.25 and 0.40.
 
