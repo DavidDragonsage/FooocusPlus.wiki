@@ -17,7 +17,7 @@ Check Performance has several functions related to NVIDIA video interface suppor
 
 For the purpose of testing, troubleshooting or just curiosity, the Metrics section shown above reports on the speed of the last generation and the last generative batch. First, Preset gives the name of the preset used to make the last batch, Speed indicates how fast the last image was generated, Image Quantity shows how many images were in the batch, Batch Time displays the duration in minutes and seconds for that batch, and lastly, "Batch Throughput" displays the generative batch speed in two standard metrics, seconds per image and images per minute.
 
-You may have quite different results when testing your own video hardware. When testing, I recommend that you generate one image first to ensure that system loading times do not affect the GPU performance results, then run a test batch of about ten images.
+You may have quite different results when testing your own video hardware. When testing, I recommend that you generate one image first to ensure that system loading times do not affect the GPU performance results, then run a test batch of five or ten images.
 
 <img width="700" height="772" alt="Experimental Configuration" src="https://github.com/user-attachments/assets/1f9f6813-2907-4f1b-9ca0-1c05310040c6" />
 
