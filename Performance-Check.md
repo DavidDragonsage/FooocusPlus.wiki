@@ -11,11 +11,11 @@ Check Performance has several functions related to NVIDIA video interface suppor
 * To enable optional GPU reconfiguration after FooocusPlus restart
 * To report the speed statistics for the last generative batch
 
-<img width="700" height="873" alt="Performance Metrics" src="https://github.com/user-attachments/assets/0f95f32a-473a-4cbd-acbf-ead489bde46a" />
+<img width="700" height="871" alt="Performance Metrics" src="https://github.com/user-attachments/assets/a4dbaa0f-89b0-4333-97a6-e746a6c4a0dd" />
 
 ## Performance Metrics
 
-For the purpose of testing, troubleshooting or just curiosity, the Metrics section shown above reports on the speed of the last generative batch. First, Preset gives the name of the preset used to make the last batch, Generation Time displays the duration in minutes and seconds for that batch, and Image Quantity shows how many images were in the batch. Lastly, "Throughput" displays the generative speed in two standard metrics, images per minute and seconds per image.
+For the purpose of testing, troubleshooting or just curiosity, the Metrics section shown above reports on the speed of the last generation and the last generative batch. First, Preset gives the name of the preset used to make the last batch, Speed indicates how fast the last image was generated, Image Quantity shows how many images were in the batch, Batch Time displays the duration in minutes and seconds for that batch, and lastly, "Batch Throughput" displays the generative batch speed in two standard metrics, seconds per image and images per minute.
 
 You may have quite different results when testing your own video hardware. When testing, I recommend that you generate one image first to ensure that system loading times do not affect the GPU performance results, then run a test batch of about ten images.
 
