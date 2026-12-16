@@ -9,7 +9,7 @@ Check Performance has several functions related to NVIDIA video interface suppor
 * To determine if the video system ([GPU](https://github.com/DavidDragonsage/FooocusPlus/wiki/GPU%E2%80%90Type,-Torch-&-the-Command-Line)) configuration is optimal
 * To verify if the video driver fully supports FooocusPlus
 * To enable optional GPU reconfiguration after FooocusPlus restart
-* To report the speed statistics for the last generative batch
+* To report the speed statistics for the last image and the last generative batch
 
 <img width="700" height="871" alt="Performance Metrics" src="https://github.com/user-attachments/assets/a4dbaa0f-89b0-4333-97a6-e746a6c4a0dd" />
 
