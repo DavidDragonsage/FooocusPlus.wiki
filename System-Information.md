@@ -23,7 +23,7 @@ For further details on the video system, press the [Check Performance](https://g
 
 ## For Further Information
 
-And at the bottom there is a set of four links: to the Wiki article [Performance Check](https://github.com/DavidDragonsage/FooocusPlus/wiki/Performance-Check), to this page, to the Wiki article [Updates & Versions](https://github.com/DavidDragonsage/FooocusPlus/wiki/Updates-&-Versions), and to the FooocusPlus Version log: [Version Info](https://github.com/DavidDragonsage/FooocusPlus/blob/main/fooocusplus_log.md).
+At the bottom of the pane there is a set of four links: to the Wiki article [Performance Check](https://github.com/DavidDragonsage/FooocusPlus/wiki/Performance-Check), to this page, to the Wiki article [Updates & Versions](https://github.com/DavidDragonsage/FooocusPlus/wiki/Updates-&-Versions), and to the FooocusPlus Version log, [Version Info](https://github.com/DavidDragonsage/FooocusPlus/blob/main/fooocusplus_log.md).
 
 <img width="890" height="443" alt="System Information with Links" src="https://github.com/user-attachments/assets/545508b7-92ae-491a-a6c6-5398b0fef8bb" />
 
