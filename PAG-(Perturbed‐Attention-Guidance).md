@@ -12,15 +12,33 @@ Perturbed-Attention Guidance (PAG) is an image enhancement protocol designed for
 
 ## SDXL Results with Auto-PAG
 
-To use PAG with SDXL models, 
+To use PAG with SDXL models, FooocusPlus must be using [SDXL in Comfy Mode](https://github.com/DavidDragonsage/FooocusPlus/wiki/SDXL-in-Comfy-Mode) or using an SDXL_GGUF preset. Note that PAG is incompatible with Turbo or Fast presets and the PAG tab will be hidden in this case. 
+
+For the greatest effect, select the Auto-PAG checkbox under the Input Image PAG tab, as shown in the header image. Images can then be generated in the normal way, but with enhancements. For reference, the first example above shows a test image in standard (Fooocus) SDXL mode, the second example is with "SDXL in Comfy Mode" active, and the third show the results using Auto-PAG.
 
 <img width="890" height="498" alt="Elsewhere_Comfy-PAG" src="https://github.com/user-attachments/assets/b9071567-378a-4a1b-8bac-2a8d21743e06" />
+
+## SDXL Results with Canvas PAG
+
+If an image is placed on the PAG canvas, Auto-PAG is automatically disabled. Key parameters from the image are loaded if available - similar to the Transform Image function - then the image is ready for enhancement using Generate. In canvas mode, the degree to which the image is changed is set with the "Adjust the Strength of PAG Variation" slider, with a default value of 0.6.
+
+As with all PAG modes, the "PAG Strength" slider optimizes the effect of PAG. The default value for SDXL compatible models is 3.
+
+The example above is generated from the test image loaded on the PAG canvas.
 
 <img width="890" height="498" alt="Elsewhere_Comfy-PAG_Auto-Upscale" src="https://github.com/user-attachments/assets/e606d1b2-14fd-4a19-84cc-82903b74af38" />
 
 <img width="890" height="498" alt="Elsewhere_Upscale_Auto-PAG" src="https://github.com/user-attachments/assets/5acf8f5f-7bad-4d65-9793-482d720a316a" />
 
+## Canvas PAG with Auto-Upscale vs. Canvas Upscale with Auto-PAG
 
+The first example is of a Canvas PAG image with [Auto-Upscale](https://github.com/DavidDragonsage/FooocusPlus/wiki/Comfy-Upscale) enabled, and the second is generated from the Comfy Upscale canvas loaded with the test image and with Auto-PAG enabled.
+
+There are differences between the two modes - Canvas PAG with Auto-Upscale and Canvas Upscale with Auto-PAG - as follows:
+
+1.  Canvas PAG with Auto-Upscale allows the user to easily vary the PAG Variation slider. The Upscale Variation
+
+2.  
 
 <img width="890" height="501" alt="SD1 5_Upscale" src="https://github.com/user-attachments/assets/6d877f05-faf5-4842-ab1e-8c9baa4f0c5e" />
 
