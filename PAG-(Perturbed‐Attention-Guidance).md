@@ -14,7 +14,9 @@ Perturbed-Attention Guidance (PAG) is an image enhancement protocol designed for
 
 To use PAG with SDXL models, FooocusPlus must be using [SDXL in Comfy Mode](https://github.com/DavidDragonsage/FooocusPlus/wiki/SDXL-in-Comfy-Mode) or using an SDXL_GGUF preset. Note that PAG is incompatible with all Turbo and Fast presets and the PAG tab will be hidden in that case. 
 
-For the greatest PAG effect, use Auto-PAG by selecting the checkbox under the Input Image PAG tab, as shown in the header image. Images can then be generated in the normal way, but with enhancements. For reference, the first example above shows a test image in standard (Fooocus) SDXL mode, the second example is with "SDXL in Comfy Mode" active, and the third shows the results using Auto-PAG.
+For the greatest PAG effect, use Auto-PAG by selecting the checkbox under the Input Image PAG tab, as shown in the header image. However, any image present on the PAG Canvas will disable the Auto-PAG checbox.
+
+Images using Auto-PAG can be generated in the usual way, but with enhancements. For reference, the first example above shows a test image in standard (Fooocus) SDXL mode, the second example is with "SDXL in Comfy Mode" active, and the third shows the results using Auto-PAG.
 
 <img width="890" height="498" alt="Elsewhere_Comfy-PAG" src="https://github.com/user-attachments/assets/b9071567-378a-4a1b-8bac-2a8d21743e06" />
 
