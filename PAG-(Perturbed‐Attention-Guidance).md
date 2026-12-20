@@ -70,7 +70,7 @@ One of the guidance passes is the positive one, based on the positive prompt. Th
 
 With "Pertubed-Attention Guidance" (PAG) enabled, a third guidance pass is executed during each sampling step. A deliberately distorted ("perturbed") interpretation of the positive prompt is made and the developing image is guided away from that perturbed version. This process can produce cleaner anatomy, firmer structure and sharper details but at the expense of about 40% to 50% more generation time, due to the inclusion of this extra guidance pass in every sampling step.
 
-FooocusPlus test results showed that PAG slowed generation times by 41% for SDXL models through to the worst case of 51% for Kolors.
+FooocusPlus test results showed that PAG slowed generation times by about 41% for SDXL, 42% for SD1.5 and 51% for Kolors models.
 
 ### PAG and DiT Models
 
