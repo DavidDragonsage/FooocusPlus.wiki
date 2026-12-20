@@ -58,6 +58,8 @@ All the same PAG modes are available with SD1.5 and with Kolors, but for SD1.5 a
 
 The workflow for Kolors presets is similar enough to SDXL that they are PAG compatible. However, the effects of PAG tend to be fairly drastic, making significant structural and detail changes. The first Kolors image was generated without PAG and the second was with Auto-PAG enabled.
 
+<img width="890" height="509" alt="Elsewhere_Auto-PAG Demo" src="https://github.com/user-attachments/assets/b89a9fdc-5b84-4373-be67-6593f5ae5db3" />
+
 ## Technical Notes on PAG
 
 During image generation, SD1.5 and SDXL compatible models conduct _two guidance passes_ during each sampling step. During each of the sampling steps, comparisons are made with the image created in the previous step and the proposed image refinements to be developed in the current step. This part of the guidance process is called "Self-Attention" and it ensures the structural integrity and symmetry of the developing image.
