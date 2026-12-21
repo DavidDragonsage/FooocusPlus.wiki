@@ -60,6 +60,8 @@ The workflow for Kolors presets is similar enough to SDXL that they are PAG comp
 
 <img width="890" height="509" alt="Elsewhere_Auto-PAG Demo" src="https://github.com/user-attachments/assets/b89a9fdc-5b84-4373-be67-6593f5ae5db3" />
 
+<img width="890" height="509" alt="Elsewhere No PAG" src="https://github.com/user-attachments/assets/5681b0bb-c732-4acd-8641-1e9dd0757fdb" />
+
 ## Technical Notes on PAG
 
 During image generation, SD1.5 and SDXL compatible models conduct _two guidance passes_ during each sampling step. During each of the sampling steps, comparisons are made with the image created in the previous step and the proposed image refinements to be developed in the current step. This part of the guidance process is called "Self-Attention" and it ensures the structural integrity and symmetry of the developing image.
