@@ -13,7 +13,7 @@ Generative models and related components are downloaded on demand, when required
 
 > **NOTE:** This script has been tested on Ubuntu 22.04 LTS and Linux Mint 22.3. If `python3.10` (`python3.10-venv`) is already available on your system, the installer uses it directly. On newer Ubuntu/Mint releases and other Linux distributions where Python 3.10 is not included, the script automatically uses [uv](https://docs.astral.sh/uv/) to download a standalone Python 3.10.11 environment—no Deadsnakes PPA is required.
 
-
+```bash
 #!/bin/bash
 set -e
 
@@ -77,3 +77,4 @@ chmod +x "$entry"
 echo
 echo "Running FooocusPlus for the first time..."
 ./"$entry"
+'''
