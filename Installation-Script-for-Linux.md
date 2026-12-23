@@ -77,4 +77,3 @@ chmod +x "$entry"
 echo
 echo "Running FooocusPlus for the first time..."
 ./"$entry"
-'''
