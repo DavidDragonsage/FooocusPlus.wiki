@@ -27,8 +27,6 @@ echo "======================================================"
 echo
 echo "            FooocusPlus Installer for Linux"
 echo "            Installer Version: 1.5"
-echo "            Created by iwr-redmond"
-echo "            Updated by DavidDragonsage & TaffyCarl"
 echo
 echo "======================================================"
 echo
