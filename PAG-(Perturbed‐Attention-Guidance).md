@@ -80,4 +80,4 @@ Standard PAG methods are not compatible with Diffusion Transformer (DiT) models 
 
 ## Another Take on PAG
 
-@6Morpheus6 at Pinokio has a great article on [PAG and VAE Control](https://pinokio.co/posts/01maqz58jmj9s5xf273s5yn77p).
+@6Morpheus6 @6Morpheus6 at Pinokio has a great article on [PAG and VAE Control](https://pinokio.co/posts/01maqz58jmj9s5xf273s5yn77p).
