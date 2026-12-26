@@ -77,3 +77,7 @@ FooocusPlus test results showed that PAG slowed generation times by about 41% fo
 ### PAG and DiT Models
 
 Standard PAG methods are not compatible with Diffusion Transformer (DiT) models such as HyDiT, Flux, Krea 2 and Z-Image. The images created with DiT models using PAG vary from very slight improvement at best to significantly degradation at worst. FooocusPlus disables PAG for all presets except SDXL, SD1.5 and Kolors.
+
+## Another Take on PAG
+
+@6Morpheus6 at Pinokio has a great article on [PAG and VAE Control](https://pinokio.co/posts/01maqz58jmj9s5xf273s5yn77p).
