@@ -62,3 +62,6 @@ In the examples below, the test image is shown in Luminance values ranging from 
 
 <img width="890" height="509" alt="SD3 Luminance 0 5" src="https://github.com/user-attachments/assets/a279d29e-e0e5-4c00-9cee-ce671a88fae8" />
 
+## Another Take on VAE Control
+
+Morpheus at Pinokio has a great article on [VAE Control and PAG](https://pinokio.co/posts/01maqz58jmj9s5xf273s5yn77p).
